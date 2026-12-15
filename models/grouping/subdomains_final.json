@@ -1,0 +1,2709 @@
+{
+ "AudioCaps__AudioCaptionMatching": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Everyday sound-event captions; speech only appears as \"a man talking\" among other events.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioCaps__AudioToTextRetrieval": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Everyday sound-event captions; speech only appears as \"a man talking\" among other events.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioCaps__TextToAudioRetrieval": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Everyday sound-event captions; speech only appears as \"a man talking\" among other events.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioSet-Strong__TimeAwareTextToAudioRetrieval": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture",
+   "music/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Named AudioSet event plus coarse timing; speech/music only as event classes.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioSet__AudioCaptionMatching": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture",
+   "music/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Long AudioSet descriptions of mixed scenes; speech and music appear as present/absent sources.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioSet__AudioToTextRetrieval": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture",
+   "music/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Long AudioSet descriptions of mixed scenes; speech and music appear as present/absent sources.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioSet__TextToAudioRetrieval": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture",
+   "music/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Long AudioSet descriptions of mixed scenes; speech and music appear as present/absent sources.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "Clotho__AudioCaptionMatching": {
+  "subdomains": [
+   "environmental/sound-events"
+  ],
+  "confidence": "high",
+  "why": "Freesound captions verify named sound events."
+ },
+ "Clotho__AudioToTextRetrieval": {
+  "subdomains": [
+   "environmental/sound-events"
+  ],
+  "confidence": "high",
+  "why": "Freesound captions verify named sound events."
+ },
+ "Clotho__TextToAudioRetrieval": {
+  "subdomains": [
+   "environmental/sound-events"
+  ],
+  "confidence": "high",
+  "why": "Freesound captions verify named sound events."
+ },
+ "JamendoMaxCap__AudioCaptionMatching": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation",
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Music descriptions combine genre/mood/scenario, instruments, key and BPM; all three are probed.",
+  "levels_by_subdomain": {
+   "music/style-mood": [
+    "mid",
+    "high"
+   ],
+   "music/instrumentation": [
+    "mid"
+   ],
+   "music/theory": [
+    "low",
+    "mid"
+   ]
+  }
+ },
+ "JamendoMaxCap__AudioToTextRetrieval": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation",
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Music descriptions combine genre/mood/scenario, instruments, key and BPM; all three are probed.",
+  "levels_by_subdomain": {
+   "music/style-mood": [
+    "mid",
+    "high"
+   ],
+   "music/instrumentation": [
+    "mid"
+   ],
+   "music/theory": [
+    "mid"
+   ]
+  }
+ },
+ "JamendoMaxCap__TextToAudioRetrieval": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation",
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Music descriptions combine genre/mood/scenario, instruments, key and BPM; all three are probed.",
+  "levels_by_subdomain": {
+   "music/style-mood": [
+    "mid",
+    "high"
+   ],
+   "music/instrumentation": [
+    "mid"
+   ],
+   "music/theory": [
+    "mid"
+   ]
+  }
+ },
+ "MusicEval__TextToMusicRetrieval": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Descriptions name genre, mood, occasion and instruments.",
+  "levels_by_subdomain": {
+   "music/style-mood": [
+    "mid",
+    "high"
+   ],
+   "music/instrumentation": [
+    "mid"
+   ]
+  }
+ },
+ "ParaSpeechCaps__AudioCaptionMatching": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Speaking-style captions: pitch, pace, loudness, style (paralinguistic) plus gender/accent (speaker).",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low",
+    "mid"
+   ],
+   "speech/speaker": [
+    "mid"
+   ]
+  }
+ },
+ "ParaSpeechCaps__AudioToTextRetrieval": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Speaking-style captions: pitch, pace, loudness, style (paralinguistic) plus gender/accent (speaker).",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low",
+    "mid"
+   ],
+   "speech/speaker": [
+    "mid"
+   ]
+  }
+ },
+ "ParaSpeechCaps__TextToAudioRetrieval": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Speaking-style captions: pitch, pace, loudness, style (paralinguistic) plus gender/accent (speaker).",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low",
+    "mid"
+   ],
+   "speech/speaker": [
+    "mid"
+   ]
+  }
+ },
+ "VocalSound__TextToVocalSoundRetrieval": {
+  "subdomains": [
+   "environmental/vocalisations"
+  ],
+  "confidence": "high",
+  "why": "Match a described cough/laugh/sniff; human non-speech vocal sound."
+ },
+ "EasyCall__DysarthriaSeverityComparison": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "EasyCall__DysarthriaSeverityEstimation": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "EasyCall__DysarthriaTypeClassification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "EasyCall__DysarthricSpeechDetection": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "SEP28K__MultiUtteranceStutteringDetection": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Stuttering as a speaker fluency disorder; could also be read as delivery (paralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "SEP28K__StutteringTypeClassification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Stuttering as a speaker fluency disorder; could also be read as delivery (paralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "SEP28K__UtteranceLevelStutteringDetection": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Stuttering as a speaker fluency disorder; could also be read as delivery (paralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "UASpeech__DysarthriaSeverityComparison": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "UASpeech__DysarthriaSeverityEstimation": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "UASpeech__DysarthriaTypeClassification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "UASpeech__DysarthricSpeechDetection": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Dysarthria = long-term speaker health trait (extralinguistic).",
+  "decision": "D1",
+  "decided": "user 2026-12-02: accepted lean for D1"
+ },
+ "DurationComparison__AudioSegmentLocalization": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Timing of unnamed sounds/silence in mixed-domain stimuli; content-agnostic.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "DurationComparison__DurationLoudnessJointComparison": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Clip/sound duration (and level) on mixed speech, scene and music stimuli; content-agnostic.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "DurationComparison__MultipleAudio": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Clip/sound duration (and level) on mixed speech, scene and music stimuli; content-agnostic.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "DurationComparison__SingleAudio": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Clip/sound duration (and level) on mixed speech, scene and music stimuli; content-agnostic.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "LoudnessComparison__AudioSegmentLocalization": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Timing of unnamed sounds/silence in mixed-domain stimuli; content-agnostic.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "LoudnessComparison__LoudnessPattern": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Loudness contour/ranking of unnamed sounds from all domains.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "LoudnessComparison__MultipleAudio": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "\"Playback loudness\" of AVID speech files; file level, not vocal effort."
+ },
+ "LoudnessComparison__PitchLoudnessTempoContourDescription": {
+  "subdomains": [
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "Synthetic tone sequences; pitch/loudness/tempo contour."
+ },
+ "LoudnessComparison__SingleAudio": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Loudness contour/ranking of unnamed sounds from all domains.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "PitchComparison__AudioSegmentLocalization": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Timing of unnamed sounds/silence in mixed-domain stimuli; content-agnostic.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "PitchComparison__MultipleAudio": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Pitch height of notes, voices, vocal sounds, tones; content-agnostic comparison.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "PitchComparison__PitchLoudnessTempoContourDescription": {
+  "subdomains": [
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "Synthetic tone sequences; pitch/loudness/tempo contour."
+ },
+ "PitchComparison__PitchPattern": {
+  "subdomains": [
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "Synthetic tone sequences; pitch/loudness/tempo contour."
+ },
+ "PitchComparison__SingleAudio": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Pitch height of notes, voices, vocal sounds, tones; content-agnostic comparison.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "TempoComparison__MultiAudio": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Beat/syllable rate (and level) across music, speech, pulse trains.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "TempoComparison__PitchLoudnessTempoContourDescription": {
+  "subdomains": [
+   "environmental/signal",
+   "music/theory"
+  ],
+  "confidence": "low",
+  "why": "Tempo change of music excerpts (rhythm = music theory) and pulse-train timing (synthetic).",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "TempoComparison__SingleAudio": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Beat/syllable rate (and level) across music, speech, pulse trains.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "TempoComparison__TempoLoudnessJointComparison": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Beat/syllable rate (and level) across music, speech, pulse trains.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "CS-FLEURS__LanguagePairIdentification": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Which language is spoken: a property of the linguistic code.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "FLEURS__LanguageGroupClassification": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Region of the spoken language = coarse LID.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "FLEURS__LanguageIdentification": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Which language is spoken: a property of the linguistic code.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "MulJam2__SungLanguageIdentification": {
+  "subdomains": [
+   "speech/linguistic",
+   "music/singing"
+  ],
+  "confidence": "low",
+  "why": "Language of sung lyrics: linguistic code in singing voice.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "SpeakAndImprove2025__ProficiencyComparison": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Examiner proficiency score: grammar, vocabulary, fluency, task fulfilment; mainly language use.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "SpeakAndImprove2025__ProficiencyEstimation_ByParts": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Examiner proficiency score: grammar, vocabulary, fluency, task fulfilment; mainly language use.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "SpeakAndImprove2025__SpokenGrammaticalErrorUnderstanding": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Rewrite/match learner answer by content."
+ },
+ "SpeakAndImprove2025__SpokenQuestionMatching": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Rewrite/match learner answer by content."
+ },
+ "GiantStepKeys__GenreClassification": {
+  "subdomains": [
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Genre or mood/theme tags."
+ },
+ "GiantStepKeys__HarmonicMixCompatibility": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Key/harmony."
+ },
+ "GiantStepKeys__MusicalKeyDetection": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Key/harmony."
+ },
+ "HarmonixSet__BeatAndDownbeatTracking": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Rhythm: beats, tempo, meter."
+ },
+ "HarmonixSet__GenreClassification": {
+  "subdomains": [
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Genre or mood/theme tags."
+ },
+ "HarmonixSet__MusicExcerptLocalization": {
+  "subdomains": [
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Find where an identical excerpt starts in the full track; audio matching plus timing, no musical concept named.",
+  "decision": "D10",
+  "decided": "user 2026-12-02: accepted lean for D10"
+ },
+ "HarmonixSet__TempoEstimation": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Rhythm: beats, tempo, meter."
+ },
+ "HarmonixSet__TimeSignatureClassification": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Rhythm: beats, tempo, meter."
+ },
+ "JamendoMaxCap__MusicExcerptLocalization": {
+  "subdomains": [
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Find where an identical excerpt starts in the full track; audio matching plus timing, no musical concept named.",
+  "decision": "D10",
+  "decided": "user 2026-12-02: accepted lean for D10"
+ },
+ "JamendoMaxCap__TempoEstimation": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Rhythm: beats, tempo, meter."
+ },
+ "JamendoQA__LyricLineVerification": {
+  "subdomains": [
+   "music/singing",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Is a quoted lyric sung: words recognised in singing voice."
+ },
+ "MTG-Jamendo__MusicGenreClassification": {
+  "subdomains": [
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Genre or mood/theme tags."
+ },
+ "MTG-Jamendo__MusicGenreInstrumentAndMoodClassification": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Genre + mood tags and instrument tags in one select-all."
+ },
+ "MTG-Jamendo__MusicMoodThemeClassification": {
+  "subdomains": [
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Genre or mood/theme tags."
+ },
+ "MTG-Jamendo__MusicalInstrumentClassification": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Instrument identity, production method or timbre contrast."
+ },
+ "MagnaTagATune__MusicCharacterClassification": {
+  "subdomains": [
+   "music/style-mood"
+  ],
+  "confidence": "low",
+  "why": "Character tags (fast, slow, loud, soft, strong beat, weird, solo); descriptive style tags, but several are tempo/loudness.",
+  "decision": "D12",
+  "decided": "user 2026-12-02: accepted lean for D12"
+ },
+ "MagnaTagATune__MusicGenreClassification": {
+  "subdomains": [
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Genre or mood/theme tags."
+ },
+ "MagnaTagATune__MusicGenreInstrumentAndMoodClassification": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Genre + mood tags and instrument tags in one select-all."
+ },
+ "MagnaTagATune__MusicalInstrumentClassification": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Instrument identity, production method or timbre contrast."
+ },
+ "MulJam2__LyricToSongRetrieval": {
+  "subdomains": [
+   "music/singing",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Is a quoted lyric sung: words recognised in singing voice."
+ },
+ "NSynth__CompositionalNoteClassification": {
+  "subdomains": [
+   "music/instrumentation",
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Production method + instrument family (timbre) + pitch name (theory)."
+ },
+ "NSynth__MelodyExtraction": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Note/pitch naming."
+ },
+ "NSynth__MultiLabelMusicalNoteClassification": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Note/pitch naming."
+ },
+ "NSynth__MusicNoteClassification": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Note/pitch naming."
+ },
+ "NSynth__MusicalInstrumentClassification": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Instrument identity, production method or timbre contrast."
+ },
+ "NSynth__MusicalNoteComparison": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Instrument identity, production method or timbre contrast."
+ },
+ "NSynth__NoteBrightnessComparison": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Instrument identity, production method or timbre contrast."
+ },
+ "NSynth__SoundProductionMethodClassification": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Instrument identity, production method or timbre contrast."
+ },
+ "NewSynthetic__ConsonanceDetection": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Interval consonance/roughness: harmony."
+ },
+ "NewSynthetic__MistuningDetection": {
+  "subdomains": [
+   "music/theory",
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "Tuning of notes/intervals (music) and mistuned partials of synthetic complex tones (signal)."
+ },
+ "Slakh2100__BeatAndDownbeatTracking": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Rhythm: beats, tempo, meter."
+ },
+ "Slakh2100__ChordTranscription": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Key/harmony."
+ },
+ "Slakh2100__KeyDetection": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Key/harmony."
+ },
+ "Slakh2100__MelodyExtraction": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Note/pitch naming."
+ },
+ "Slakh2100__RemovedInstrumentIdentification": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Instrument identity, production method or timbre contrast."
+ },
+ "VocalSet__MelodyExtraction": {
+  "subdomains": [
+   "music/theory",
+   "music/singing"
+  ],
+  "confidence": "high",
+  "why": "Sung note sequence: pitch naming on singing voice."
+ },
+ "VocalSet__VocalDynamicsClassification": {
+  "subdomains": [
+   "music/singing"
+  ],
+  "confidence": "high",
+  "why": "Sung dynamics markings (pp..f, messa di voce) and tempo of vocal exercises."
+ },
+ "VocalSet__VocalTechniqueClassification": {
+  "subdomains": [
+   "music/singing",
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Vocal technique (belt, vibrato, fry, breathy): how the voice is produced."
+ },
+ "ASVspoof2024__SyntheticSpeechDetection": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "low",
+  "why": "Real vs synthetic/manipulated speech: signal origin/integrity.",
+  "decision": "D2",
+  "decided": "user 2026-12-02: accepted lean for D2"
+ },
+ "AVID__SoundPressureLevelEstimation": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Vocal effort / calibrated speech level: how loudly the person speaks.",
+  "decision": "D13",
+  "decided": "user 2026-12-02: accepted lean for D13"
+ },
+ "AVID__VocalIntensityClassification": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Vocal effort / calibrated speech level: how loudly the person speaks.",
+  "decision": "D13",
+  "decided": "user 2026-12-02: accepted lean for D13"
+ },
+ "MELD__EmotionAwareASR": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Transcript conditioned on, or paired with, an emotion label."
+ },
+ "MELD__EmotionChangeDetection": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "MELD__EmotionRecognition": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "MELD__EmotionStructureUnderstanding": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "MELD__SentimentClassification": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "MUStARD++__EmotionRecognitionInSarcasticSpeech": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "MUStARD++__SarcasmDetection": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Sarcasm = attitude conveyed by delivery and content incongruity.",
+  "decision": "D5",
+  "decided": "user 2026-12-02: accepted lean for D5"
+ },
+ "MUStARD++__SarcasmTypeClassification": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Sarcasm = attitude conveyed by delivery and content incongruity.",
+  "decision": "D5",
+  "decided": "user 2026-12-02: accepted lean for D5"
+ },
+ "ParaSpeechCaps__EmotionAwareASR": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Transcript conditioned on, or paired with, an emotion label."
+ },
+ "ParaSpeechCaps__EmotionChangeDetection": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "ParaSpeechCaps__F0Estimation": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Prosody: pitch, loudness, duration/pace of utterances or words."
+ },
+ "ParaSpeechCaps__SleepySpeechDetection": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "ParaSpeechCaps__SpeechEmotionRecognition": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "ParaSpeechCaps__StressDetectionInSpeech": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Emotion, sentiment or speaker state (short/medium-term paralinguistic state)."
+ },
+ "ParaSpeechCaps__UtteranceLevelDurationAnalysis": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Prosody: pitch, loudness, duration/pace of utterances or words."
+ },
+ "ParaSpeechCaps__UtteranceLevelLoudnessAnalysis": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Prosody: pitch, loudness, duration/pace of utterances or words."
+ },
+ "ParaSpeechCaps__UtteranceLevelPitchAnalysis": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Prosody: pitch, loudness, duration/pace of utterances or words."
+ },
+ "ParaSpeechCaps__WordLevelDurationAnalysis": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Prosody: pitch, loudness, duration/pace of utterances or words."
+ },
+ "ParaSpeechCaps__WordLevelLoudnessAnalysis": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Prosody: pitch, loudness, duration/pace of utterances or words."
+ },
+ "ParaSpeechCaps__WordLevelPitchAnalysis": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Prosody: pitch, loudness, duration/pace of utterances or words."
+ },
+ "PodSarc__SarcasmDetection": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Sarcasm = attitude conveyed by delivery and content incongruity.",
+  "decision": "D5",
+  "decided": "user 2026-12-02: accepted lean for D5"
+ },
+ "PodSarc__SarcasmExplanation": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Pick description matching topic (content) and sarcasm (attitude).",
+  "decision": "D5",
+  "decided": "user 2026-12-02: accepted lean for D5"
+ },
+ "PodSarc__SarcasmLocalization": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Sarcasm = attitude conveyed by delivery and content incongruity.",
+  "decision": "D5",
+  "decided": "user 2026-12-02: accepted lean for D5"
+ },
+ "JamendoQA__ReasoningQA": {
+  "subdomains": [
+   "music/theory",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Tempo and key (theory) plus track duration (signal).",
+  "levels_by_subdomain": {
+   "music/theory": [
+    "low",
+    "mid"
+   ],
+   "music/signal": [
+    "low"
+   ]
+  }
+ },
+ "SpatialAudio__SpatialReasoningQA": {
+  "subdomains": [
+   "environmental/spatial"
+  ],
+  "confidence": "high",
+  "why": "Left/right/farther relation between named sources."
+ },
+ "Spoken-DREAM__ReasoningQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Dialogue comprehension (what will he do, where are they); answers come from content; some items reference \"the woman/man\".",
+  "decision": "D7",
+  "decided": "user 2026-12-02: accepted lean for D7"
+ },
+ "BVCC__QualityPreferencePair": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Speech quality ratings or degradation."
+ },
+ "BVCC__SpeechQualityAssessment": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Speech quality ratings or degradation."
+ },
+ "MusicEval__MusicQualityAndAlignmentEstimation": {
+  "subdomains": [
+   "music/signal",
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Quality MOS (signal) plus prompt match with genre/mood/occasion phrases.",
+  "levels_by_subdomain": {
+   "music/signal": [
+    "mid"
+   ],
+   "music/style-mood": [
+    "mid",
+    "high"
+   ]
+  }
+ },
+ "MusicEval__MusicQualityAssessment": {
+  "subdomains": [
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Music quality ratings or degradation."
+ },
+ "MusicEval__MusicQualityComparison": {
+  "subdomains": [
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Music quality ratings or degradation."
+ },
+ "MusicEval__TextMusicAlignmentComparison": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Text-music alignment: genre/mood/occasion and instruments in the prompt.",
+  "levels_by_subdomain": {
+   "music/style-mood": [
+    "mid",
+    "high"
+   ],
+   "music/instrumentation": [
+    "mid"
+   ]
+  }
+ },
+ "MusicEval__TextMusicAlignmentEstimation": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Text-music alignment: genre/mood/occasion and instruments in the prompt.",
+  "levels_by_subdomain": {
+   "music/style-mood": [
+    "mid",
+    "high"
+   ],
+   "music/instrumentation": [
+    "mid"
+   ]
+  }
+ },
+ "NSynth__DegradedCopyDetection": {
+  "subdomains": [
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Music quality ratings or degradation."
+ },
+ "PAM__AudioQualityAndAlignmentEstimation": {
+  "subdomains": [
+   "environmental/signal",
+   "music/signal",
+   "environmental/sound-events",
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Quality MOS plus caption match of generated sound (events) or music (style)."
+ },
+ "PAM__AudioQualityAssessment": {
+  "subdomains": [
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Rated quality of generated sound and music clips."
+ },
+ "PAM__AudioQualityComparison": {
+  "subdomains": [
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Rated quality of generated sound and music clips."
+ },
+ "PAM__TextAudioAlignmentComparison": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Caption match of generated sound (events) or music (style)."
+ },
+ "PAM__TextAudioAlignmentEstimation": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/style-mood"
+  ],
+  "confidence": "high",
+  "why": "Caption match of generated sound (events) or music (style)."
+ },
+ "ParaSpeechCaps__DegradedCopyDetection": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Speech quality ratings or degradation."
+ },
+ "QualiSpeech__QualityDescription": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/sound-events"
+  ],
+  "confidence": "high",
+  "why": "Distortion/overall quality notes (signal) and naming the background-noise source (sound events).",
+  "levels_by_subdomain": {
+   "speech/signal": [
+    "low",
+    "mid"
+   ],
+   "environmental/sound-events": [
+    "mid"
+   ]
+  }
+ },
+ "QualiSpeech__QualityDimensionRating": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Speech quality ratings or degradation."
+ },
+ "QualiSpeech__SpeechQualityAssessment": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Speech quality ratings or degradation."
+ },
+ "QualiSpeech__SpeechQualityDimensionComparison": {
+  "subdomains": [
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Speech quality ratings or degradation."
+ },
+ "Slakh2100__DegradedCopyDetection": {
+  "subdomains": [
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Music quality ratings or degradation."
+ },
+ "LibriSpeech__UtteranceContinuationClassification": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Discourse coherence across clips of a reading."
+ },
+ "NewSynthetic__ReversedAudioDetection": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Playback-direction manipulation on speech, sounds and music.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "REVERB__ClarityIndexEstimation_Music": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Room-acoustic parameter measured on a music recording."
+ },
+ "REVERB__ClarityIndexEstimation_Speech": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Room-acoustic parameter (environment) measured on a speech recording (speech channel condition)."
+ },
+ "REVERB__DirectToReverberantRatioEstimation_Music": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Room-acoustic parameter measured on a music recording."
+ },
+ "REVERB__DirectToReverberantRatioEstimation_Speech": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Room-acoustic parameter (environment) measured on a speech recording (speech channel condition)."
+ },
+ "REVERB__ReverberationTimeEstimation_Music": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Room-acoustic parameter measured on a music recording."
+ },
+ "REVERB__ReverberationTimeEstimation_Speech": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "speech/signal"
+  ],
+  "confidence": "high",
+  "why": "Room-acoustic parameter (environment) measured on a speech recording (speech channel condition)."
+ },
+ "REVERB__RoomAcousticsComparison": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "speech/signal",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Compare rooms by reverberation over speech and music clips."
+ },
+ "REVERB__RoomAcousticsVerification": {
+  "subdomains": [
+   "environmental/acoustic-environment",
+   "speech/signal",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "Compare rooms by reverberation over speech and music clips."
+ },
+ "SpatialAudio__SoundSourceDetection": {
+  "subdomains": [
+   "environmental/spatial"
+  ],
+  "confidence": "high",
+  "why": "Binaural source count, direction, distance, order."
+ },
+ "SpatialAudio__SoundSourceLocalization": {
+  "subdomains": [
+   "environmental/spatial"
+  ],
+  "confidence": "high",
+  "why": "Binaural source count, direction, distance, order."
+ },
+ "SpatialAudio__SpatialAudioComparison": {
+  "subdomains": [
+   "environmental/spatial"
+  ],
+  "confidence": "high",
+  "why": "Binaural source count, direction, distance, order."
+ },
+ "AudioActivityDetection__AudibilityDetection": {
+  "subdomains": [
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "Silent vs faint vs clear: audibility only."
+ },
+ "AudioSet-Strong__AudioQueriedSoundEventLocalization": {
+  "subdomains": [
+   "environmental/sound-events"
+  ],
+  "confidence": "high",
+  "why": "Spans of a sound of the example's type."
+ },
+ "AudioSet-Strong__AudioTemporalUnderstanding": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture",
+   "music/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Timing of named AudioSet events; speech (\"Male speech\", \"Conversation\") and music/singing only as event classes.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioSet-Strong__SoundEventDetection": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture",
+   "music/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Timing of named AudioSet events; speech (\"Male speech\", \"Conversation\") and music/singing only as event classes.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "AudioSet__MultiLabelAudioEventClassification": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Sound-event labels; the music share is mostly instrument classes (Electric guitar, Harp, Bass drum)."
+ },
+ "AudioSet__VocalSoundClassification": {
+  "subdomains": [
+   "environmental/vocalisations"
+  ],
+  "confidence": "high",
+  "why": "Human non-speech vocal sounds (cough, laugh, cry, snore)."
+ },
+ "Counting__SoundEventCounting": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Count repeated/named sound events; ~14% count a spoken word (linguistic).",
+  "levels_by_subdomain": {
+   "environmental/sound-events": [
+    "low",
+    "mid"
+   ],
+   "speech/linguistic": [
+    "mid"
+   ]
+  }
+ },
+ "Counting__TimeWindowedEventCounting": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Count repeated/named sound events; ~14% count a spoken word (linguistic).",
+  "levels_by_subdomain": {
+   "environmental/sound-events": [
+    "low",
+    "mid"
+   ],
+   "speech/linguistic": [
+    "mid"
+   ]
+  }
+ },
+ "FSD50k__MultiLabelAudioEventClassification": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Sound-event labels; the music share is mostly instrument classes (Electric guitar, Harp, Bass drum)."
+ },
+ "FSD50k__SoundEventComparison": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Sound-event labels; the music share is mostly instrument classes (Electric guitar, Harp, Bass drum)."
+ },
+ "FSD50k__SoundEventPredominanceClassification": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Sound-event labels; the music share is mostly instrument classes (Electric guitar, Harp, Bass drum)."
+ },
+ "Harmonicity__HarmonicityClassification": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Pitched vs noise-like sounds across speech, notes, noises.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "Harmonicity__PitchedEventCounting": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Pitched vs noise-like sounds across speech, notes, noises.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "ICSD__InfantCryAndSnoreLocalization": {
+  "subdomains": [
+   "environmental/vocalisations"
+  ],
+  "confidence": "high",
+  "why": "Human non-speech vocal sounds (cough, laugh, cry, snore)."
+ },
+ "ICSD__InfantCryAndSnoringDetection": {
+  "subdomains": [
+   "environmental/vocalisations"
+  ],
+  "confidence": "high",
+  "why": "Human non-speech vocal sounds (cough, laugh, cry, snore)."
+ },
+ "Modulation__AMRateEstimation": {
+  "subdomains": [
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "AM/FM on synthetic and NSynth-note carriers."
+ },
+ "Modulation__BeatRateEstimation": {
+  "subdomains": [
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "Beats between two pure tones."
+ },
+ "Modulation__FMRateEstimation": {
+  "subdomains": [
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "AM/FM on synthetic and NSynth-note carriers."
+ },
+ "Modulation__ModulationTypeClassification": {
+  "subdomains": [
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "high",
+  "why": "AM/FM on synthetic and NSynth-note carriers."
+ },
+ "Slakh2100__DrumHitDetection": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Named instruments/parts in a mix: when, how loud, entry order, exact part."
+ },
+ "Slakh2100__InstrumentDominanceComparison": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Named instruments/parts in a mix: when, how loud, entry order, exact part."
+ },
+ "Slakh2100__InstrumentQueriedLocalization": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Named instruments/parts in a mix: when, how loud, entry order, exact part."
+ },
+ "Slakh2100__MusicEventDetection": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Named instruments/parts in a mix: when, how loud, entry order, exact part."
+ },
+ "Slakh2100__MusicTemporalUnderstanding": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Named instruments/parts in a mix: when, how loud, entry order, exact part."
+ },
+ "Slakh2100__StemMixMatching": {
+  "subdomains": [
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Named instruments/parts in a mix: when, how loud, entry order, exact part."
+ },
+ "StreamSegregation__AudioStreamCounting": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Count concurrent unnamed sources (voices, music, tones, noises).",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "StreamSegregation__SoundSourceDominanceComparison": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/instrumentation",
+   "speech/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Loudness ranking of named sources (helicopter, guitar, \"a man speaking\").",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "TUT2017__AcousticSceneClassification": {
+  "subdomains": [
+   "environmental/acoustic-environment"
+  ],
+  "confidence": "high",
+  "why": "Acoustic scene (type of place)."
+ },
+ "TUT2017__AcousticSceneComparison": {
+  "subdomains": [
+   "environmental/acoustic-environment"
+  ],
+  "confidence": "high",
+  "why": "Acoustic scene (type of place)."
+ },
+ "TemporalMasking__TemporalMaskingDetection": {
+  "subdomains": [
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "Synthetic forward/backward masking."
+ },
+ "TemporalMasking__TransientDetection": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/signal",
+   "music/signal"
+  ],
+  "confidence": "low",
+  "why": "Beep/click detection over speech, music, noise backgrounds.",
+  "decision": "D3",
+  "decided": "user 2026-12-02: accepted lean for D3"
+ },
+ "VIMSketch__ImitationClosenessRatingEstimation": {
+  "subdomains": [
+   "environmental/vocalisations",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Closeness of a vocal imitation to its reference; ~25% references are music."
+ },
+ "VIMSketch__ImitationToRecordingRetrieval": {
+  "subdomains": [
+   "environmental/vocalisations",
+   "environmental/sound-events",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Vocal imitation (vocalisation) mapped to the imitated sound class (event or instrument)."
+ },
+ "VIMSketch__VocalImitationClassification": {
+  "subdomains": [
+   "environmental/vocalisations",
+   "environmental/sound-events",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Vocal imitation (vocalisation) mapped to the imitated sound class (event or instrument)."
+ },
+ "VggSound__AudioEventClassification": {
+  "subdomains": [
+   "environmental/sound-events",
+   "music/instrumentation"
+  ],
+  "confidence": "high",
+  "why": "Sound-event labels; the music share is mostly instrument classes (Electric guitar, Harp, Bass drum)."
+ },
+ "VocalSound__MultiLabelVocalSoundClassification": {
+  "subdomains": [
+   "environmental/vocalisations"
+  ],
+  "confidence": "high",
+  "why": "Human non-speech vocal sounds (cough, laugh, cry, snore)."
+ },
+ "VocalSound__VocalSoundClassification": {
+  "subdomains": [
+   "environmental/vocalisations"
+  ],
+  "confidence": "high",
+  "why": "Human non-speech vocal sounds (cough, laugh, cry, snore)."
+ },
+ "iNatSounds__SpeciesNameClassification": {
+  "subdomains": [
+   "environmental/sound-events"
+  ],
+  "confidence": "low",
+  "why": "Animal species/group from calls (bioacoustics, folded into sound events).",
+  "decision": "D11",
+  "decided": "user 2026-12-02: accepted lean for D11"
+ },
+ "iNatSounds__SpeciesPairComparison": {
+  "subdomains": [
+   "environmental/sound-events"
+  ],
+  "confidence": "low",
+  "why": "Animal species/group from calls (bioacoustics, folded into sound events).",
+  "decision": "D11",
+  "decided": "user 2026-12-02: accepted lean for D11"
+ },
+ "iNatSounds__SpeciesSupercategoryClassification": {
+  "subdomains": [
+   "environmental/sound-events"
+  ],
+  "confidence": "low",
+  "why": "Animal species/group from calls (bioacoustics, folded into sound events).",
+  "decision": "D11",
+  "decided": "user 2026-12-02: accepted lean for D11"
+ },
+ "AMI__CloseTalkOrFarFieldDetection": {
+  "subdomains": [
+   "speech/signal",
+   "environmental/acoustic-environment"
+  ],
+  "confidence": "high",
+  "why": "Headset vs distant mic: recording channel and room distance."
+ },
+ "AMI__ConversationDynamics": {
+  "subdomains": [
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Who talks most, turns, interruptions, silences; some items need content (questions/backchannels)."
+ },
+ "AMI__DialogueActQuestions": {
+  "subdomains": [
+   "speech/conversation",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Function of utterances in a meeting (suggest, offer, filler)."
+ },
+ "AMI__MultiTargetSpeakerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Transcribe enrolled voice(s): voice matching (speaker) then ASR."
+ },
+ "AMI__SpeakerCounting": {
+  "subdomains": [
+   "speech/conversation"
+  ],
+  "confidence": "low",
+  "why": "How many talkers / who speaks when in a meeting; anonymous voices.",
+  "decision": "D8",
+  "decided": "user 2026-12-02: accepted lean for D8"
+ },
+ "AMI__TargetSpeakerDiarization": {
+  "subdomains": [
+   "speech/conversation",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Spans of an enrolled voice in a meeting: voice matching plus turn timing."
+ },
+ "ASVspoof2024__VoiceAuthenticityClassification": {
+  "subdomains": [
+   "speech/speaker",
+   "speech/signal"
+  ],
+  "confidence": "low",
+  "why": "Same person / other person / synthetic vs a genuine reference.",
+  "decision": "D2",
+  "decided": "user 2026-12-02: accepted lean for D2"
+ },
+ "Ali_Meeting__ConversationDynamics": {
+  "subdomains": [
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Who talks most, turns, interruptions, silences; some items need content (questions/backchannels)."
+ },
+ "Ali_Meeting__MultiTargetSpeakerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Transcribe enrolled voice(s): voice matching (speaker) then ASR."
+ },
+ "Ali_Meeting__SpeakerCounting": {
+  "subdomains": [
+   "speech/conversation"
+  ],
+  "confidence": "low",
+  "why": "How many talkers / who speaks when in a meeting; anonymous voices.",
+  "decision": "D8",
+  "decided": "user 2026-12-02: accepted lean for D8"
+ },
+ "Ali_Meeting__SpeakerDiarization": {
+  "subdomains": [
+   "speech/conversation"
+  ],
+  "confidence": "low",
+  "why": "How many talkers / who speaks when in a meeting; anonymous voices.",
+  "decision": "D8",
+  "decided": "user 2026-12-02: accepted lean for D8"
+ },
+ "Ali_Meeting__TargetSpeakerDiarization": {
+  "subdomains": [
+   "speech/conversation",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Spans of an enrolled voice in a meeting: voice matching plus turn timing."
+ },
+ "FLEURS__SpeakerGenderClassification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Speaker gender/age (and accent comparisons)."
+ },
+ "GLOBE__EnglishAccentClassification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "low",
+  "why": "Regional accent = indexical speaker trait.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "GLOBE__SpeakerAgeEstimation": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Speaker gender/age (and accent comparisons)."
+ },
+ "GLOBE__SpeakerAttributeComparison": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Speaker gender/age (and accent comparisons)."
+ },
+ "GLOBE__SpeakerGenderClassification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Speaker gender/age (and accent comparisons)."
+ },
+ "JamendoQA__SingerGenderClassification": {
+  "subdomains": [
+   "speech/speaker",
+   "music/singing"
+  ],
+  "confidence": "high",
+  "why": "Lead-singer gender."
+ },
+ "NotSoFar__ConversationDynamics": {
+  "subdomains": [
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Who talks most, turns, interruptions, silences; some items need content (questions/backchannels)."
+ },
+ "NotSoFar__LaughterAttribution": {
+  "subdomains": [
+   "speech/conversation",
+   "environmental/vocalisations"
+  ],
+  "confidence": "high",
+  "why": "Who laughs, how many, when: laughter as vocalisation attributed to meeting participants."
+ },
+ "NotSoFar__SpeakerCounting": {
+  "subdomains": [
+   "speech/conversation"
+  ],
+  "confidence": "low",
+  "why": "How many talkers / who speaks when in a meeting; anonymous voices.",
+  "decision": "D8",
+  "decided": "user 2026-12-02: accepted lean for D8"
+ },
+ "ParaSpeechCaps__SpeakerAttributeComparison": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Which take is laughing/whispering/sad: speaking style and emotion of the same speaker, not speaker identity."
+ },
+ "VocalSet__SingerVerification": {
+  "subdomains": [
+   "speech/speaker",
+   "music/singing"
+  ],
+  "confidence": "high",
+  "why": "Same singer across two vocal recordings."
+ },
+ "VocalSound__NonSpeechSpeakerVerification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Voice identity/similarity."
+ },
+ "VoxCeleb1__SpeakerDiscriminability_ABX": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Voice identity/similarity."
+ },
+ "VoxCeleb1__SpeakerSimilarityComparison": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Voice identity/similarity."
+ },
+ "VoxCeleb1__SpeakerSimilarityEstimation": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Voice identity/similarity."
+ },
+ "VoxCeleb1__SpeakerVerification": {
+  "subdomains": [
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Voice identity/similarity."
+ },
+ "AMI__MultiTalkerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Speaker-attributed transcript: words plus who-spoke-when."
+ },
+ "AMI__SpokenConversationQuestionAnswering": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Factual/gist QA about what is said in a multi-party recording.",
+  "decision": "D7",
+  "decided": "user 2026-12-02: accepted lean for D7"
+ },
+ "AMI__TargetSpeakerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Transcribe enrolled voice(s): voice matching (speaker) then ASR."
+ },
+ "ASCEND__CodeSwitchingASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "Ali_Meeting__MultiTalkerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Speaker-attributed transcript: words plus who-spoke-when."
+ },
+ "Ali_Meeting__SpokenConversationQuestionAnswering": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Factual/gist QA about what is said in a multi-party recording.",
+  "decision": "D7",
+  "decided": "user 2026-12-02: accepted lean for D7"
+ },
+ "Ali_Meeting__TargetSpeakerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Transcribe enrolled voice(s): voice matching (speaker) then ASR."
+ },
+ "CS-FLEURS__CodeSwitchedTranslation": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "CS-FLEURS__CodeSwitchingASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "CoVoST2__CrossLingualClipMatching": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "CoVoST2__SpeechTranslation_de-en": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "CoVoST2__SpeechTranslation_es-en": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "CoVoST2__SpeechTranslation_zh-en": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "FLEURS__ConcatenatedMultilingualASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "FLEURS__MultilingualASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "FLEURS__MultilingualSemanticMatching": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "FLEURS__MultilingualSpokenQuestionAnswering": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "FLEURS__SpeechTranslation": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "GLOBE__AccentRobustASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "GigaSpeech__ASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "GigaSpeech__PunctuatedASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "L2-Arctic__MispronunciationDetection": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Phone/word realisation vs canonical pronunciation.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "L2-Arctic__PunctuatedASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__ASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__InstructionFollowingASR_TextAnchor": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__InstructionFollowingASR_TextReplacement": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__InstructionFollowingASR_TimeInterval": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__KeywordSpottingAndLocalization": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__LongFormASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__PhonemeRecognition_ARPABET": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__PunctuatedASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "LibriSpeech__SpeakingRateComparison": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Speaking rate (WPM): delivery/tempo of speech.",
+  "decision": "D13",
+  "decided": "user 2026-12-02: accepted lean for D13"
+ },
+ "LibriSpeech__SpeakingRateEstimation": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Speaking rate (WPM): delivery/tempo of speech.",
+  "decision": "D13",
+  "decided": "user 2026-12-02: accepted lean for D13"
+ },
+ "LibriSpeech__SpeechPauseAnalysis": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Pauses (prosodic phrasing); 63% of items anchor the pause to recognised words.",
+  "decision": "D13",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low",
+    "mid"
+   ],
+   "speech/linguistic": [
+    "mid"
+   ]
+  },
+  "decided": "user 2026-12-02: accepted lean for D13"
+ },
+ "LibriSpeech__WordCounting": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "MELD__LongFormASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "MELD__PunctuatedASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "MUST-C__LongFormTalkTranslation": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "MUST-C__SpeechTranslation_en-de": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "MUST-C__SpeechTranslation_en-es": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "MUST-C__SpeechTranslation_en-zh": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Translation / cross-lingual meaning."
+ },
+ "MediaSum__ConciseSpeechSummarization": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gist/summary of spoken content."
+ },
+ "MediaSum__DetailedSpeechSummarization": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gist/summary of spoken content."
+ },
+ "MediaSum__InterviewComprehensionQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Factual/gist QA about what is said in a multi-party recording.",
+  "decision": "D7",
+  "decided": "user 2026-12-02: accepted lean for D7"
+ },
+ "MediaSum__InterviewHeadlineSelection": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gist/summary of spoken content."
+ },
+ "MediaSum__LongFormMultiTalkerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Speaker-attributed transcript: words plus who-spoke-when."
+ },
+ "MediaSum__SummaryToSpokenDialogueRetrieval": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gist/summary of spoken content."
+ },
+ "MulJam2__AutomaticLyricsTranscription": {
+  "subdomains": [
+   "speech/linguistic",
+   "music/singing"
+  ],
+  "confidence": "high",
+  "why": "Lyrics transcription: words in singing."
+ },
+ "NMSQA__AnswerSpanLocalization": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "NMSQA__FullySpokenQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "NMSQA__SpokenQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "NotSoFar__MeetingTopicClassification": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gist/summary of spoken content."
+ },
+ "NotSoFar__MultiTalkerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Speaker-attributed transcript: words plus who-spoke-when."
+ },
+ "NotSoFar__SpokenConversationQuestionAnswering": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Factual/gist QA about what is said in a multi-party recording.",
+  "decision": "D7",
+  "decided": "user 2026-12-02: accepted lean for D7"
+ },
+ "ParaSpeechCaps__PhonemeRecognition_IPA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "ParaSpeechCaps__PunctuatedASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "ParaSpeechCaps__StressMeaningChoice": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Meaning conveyed by emphasis: prosody (how) feeding a content inference (what is meant).",
+  "decision": "D6",
+  "decided": "user 2026-12-02: accepted lean for D6"
+ },
+ "ParaSpeechCaps__WhisperedASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "SpeakAndImprove2025__ASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "SpeakAndImprove2025__DisfluencyMarkedASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "SpeakAndImprove2025__MispronunciationDetection": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Phone/word realisation vs canonical pronunciation.",
+  "decision": "D9",
+  "decided": "user 2026-12-02: accepted lean for D9"
+ },
+ "SpeechCommands__KeywordSpotting": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "Spoken-DREAM__MultiTalkerASR": {
+  "subdomains": [
+   "speech/linguistic",
+   "speech/conversation"
+  ],
+  "confidence": "high",
+  "why": "Speaker-attributed transcript: words plus who-spoke-when."
+ },
+ "Spoken-DREAM__SpeechDialogueSummarization": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gist/summary of spoken content."
+ },
+ "Spoken-DREAM__SummaryDialogueMatching": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gist/summary of spoken content."
+ },
+ "SpokenSQuAD__InstructionFollowingSpokenQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "SpokenSQuAD__LongFormASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "SpokenSQuAD__MultiSpokenQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "SpokenSQuAD__PassageRoutingSpokenQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "SpokenSQuAD__SpokenQuestionAnswerabilityUnderstanding": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "Stress17K__StressedSpeechComparison": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "low",
+  "why": "Which word is emphasised: prosodic prominence.",
+  "decision": "D6",
+  "decided": "user 2026-12-02: accepted lean for D6"
+ },
+ "Stress17K__StressedSpeechUnderstanding": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Meaning conveyed by emphasis: prosody (how) feeding a content inference (what is meant).",
+  "decision": "D6",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low",
+    "high"
+   ],
+   "speech/linguistic": [
+    "high"
+   ]
+  },
+  "decided": "user 2026-12-02: accepted lean for D6"
+ },
+ "TinyStress__StressMeaningChoice": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Meaning conveyed by emphasis: prosody (how) feeding a content inference (what is meant).",
+  "decision": "D6",
+  "decided": "user 2026-12-02: accepted lean for D6"
+ },
+ "UASpeech__ASR": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Words/phones recognised (ASR, KWS, phonemes, word counts)."
+ },
+ "AudioActivityDetection__AudioActivityLocalization": {
+  "subdomains": [
+   "environmental/signal"
+  ],
+  "confidence": "high",
+  "why": "First onset to last offset of any sound, or none: audibility timing, sounds never named (as AudioActivityDetection__AudibilityDetection)."
+ },
+ "AudioCaps__ConciseAudioCaptioning": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "One-sentence captions of everyday sound events; speech appears only as \"a man talking\" among other events (as the AudioCaps matching sets).",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "FusionAudio__AudioCaptioning": {
+  "subdomains": [
+   "environmental/sound-events",
+   "speech/in-mixture",
+   "music/in-mixture"
+  ],
+  "confidence": "low",
+  "why": "Detailed captions of AudioSet-style mixed scenes (speech, music, events); same caption style as AudioSet__AudioCaptionMatching.",
+  "decision": "D4",
+  "decided": "user 2026-12-02: accepted lean for D4"
+ },
+ "GLOBE__SpeakerAttributeUnderstandingAndASR": {
+  "subdomains": [
+   "speech/speaker",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Gender, age decade and accent (speaker; accent per D9) plus the transcript (linguistic)."
+ },
+ "HarmonixSet__MusicStructureAnalysis": {
+  "subdomains": [
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Song form: timed intro/verse/chorus sections (MIREX structure, grouped with key, beat and tempo)."
+ },
+ "JamendoMaxCap__MusicCaptioning": {
+  "subdomains": [
+   "music/style-mood",
+   "music/instrumentation",
+   "music/theory"
+  ],
+  "confidence": "high",
+  "why": "Captions give genre, mood and use scenario, instruments, and key / BPM / meter (as the JamendoMaxCap matching sets)."
+ },
+ "JamendoQA__LyricLineLocalization": {
+  "subdomains": [
+   "music/singing",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "When a quoted lyric is sung: words recognised in singing voice (as JamendoQA__LyricLineVerification)."
+ },
+ "JamendoQA__MusicCaptioning": {
+  "subdomains": [
+   "music/style-mood",
+   "music/theory",
+   "music/instrumentation",
+   "music/singing",
+   "music/signal",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Sectioned review: genre, tempo/key/structure, instruments, production and duration, vocal style, lyrical themes with quoted lines."
+ },
+ "LibriSpeech__ForceAlignment": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Word timings of a given transcript; the words must be recognised (as the word-aligned ASR sets)."
+ },
+ "MELD__DeliveryTaggedASR": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Transcript with emotion tags at each change (as MELD__EmotionAwareASR)."
+ },
+ "MUStARD++__ValenceAndArousalEstimation": {
+  "subdomains": [
+   "speech/paralinguistic"
+  ],
+  "confidence": "high",
+  "why": "Valence / arousal of the felt state: emotion, short-term paralinguistic state."
+ },
+ "ParaSpeechCaps__DeliveryTaggedASR": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Transcript with delivery tags (emotion, whisper, loud, rushed, enunciating) at each change (as ParaSpeechCaps__EmotionAwareASR)."
+ },
+ "ParaSpeechCaps__SpeakingStyleCaptioning": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/speaker"
+  ],
+  "confidence": "high",
+  "why": "Free caption of pitch, pace, voice texture (paralinguistic) and gender, accent (speaker), as the ParaSpeechCaps caption-matching sets."
+ },
+ "ParaSpeechCaps__StressedSpeechASR": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Transcript (linguistic) with the emphasised words marked (prosodic prominence, paralinguistic).",
+  "decision": "D6",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low"
+   ],
+   "speech/linguistic": [
+    "mid"
+   ]
+  },
+  "decided": "user 2026-12-02: accepted lean for D6 (applied by Lane D 2026-12-03)"
+ },
+ "SpokenSQuAD__SpokenReadingComprehensionQA": {
+  "subdomains": [
+   "speech/linguistic"
+  ],
+  "confidence": "high",
+  "why": "Spoken QA over a read passage."
+ },
+ "Stress17K__StressedSpeechASR": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Transcript (linguistic) with the emphasised words marked (prosodic prominence, paralinguistic).",
+  "decision": "D6",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low"
+   ],
+   "speech/linguistic": [
+    "mid"
+   ]
+  },
+  "decided": "user 2026-12-02: accepted lean for D6 (applied by Lane D 2026-12-03)"
+ },
+ "TUT2017__AcousticSceneChangeDetection": {
+  "subdomains": [
+   "environmental/acoustic-environment"
+  ],
+  "confidence": "high",
+  "why": "Whether and when the type of place changes: acoustic scene."
+ },
+ "TinyStress__StressedSpeechASR": {
+  "subdomains": [
+   "speech/paralinguistic",
+   "speech/linguistic"
+  ],
+  "confidence": "low",
+  "why": "Transcript (linguistic) with the emphasised words marked (prosodic prominence, paralinguistic).",
+  "decision": "D6",
+  "levels_by_subdomain": {
+   "speech/paralinguistic": [
+    "low"
+   ],
+   "speech/linguistic": [
+    "mid"
+   ]
+  },
+  "decided": "user 2026-12-02: accepted lean for D6 (applied by Lane D 2026-12-03)"
+ },
+ "VocalSet__MelodyExtractionFull": {
+  "subdomains": [
+   "music/theory",
+   "music/singing"
+  ],
+  "confidence": "high",
+  "why": "Timed sung notes with pitch names: note naming on singing voice (as VocalSet__MelodyExtraction)."
+ }
+}

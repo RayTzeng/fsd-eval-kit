@@ -1,0 +1,28 @@
+# fsd-eval-kit: scoring (fsd_eval) + model harness + release audio reader. Python 3.11.
+# Versions are the ones the published results were scored with (pip freeze of the project venv, 2026-12-15).
+numpy==1.26.0
+scipy==1.15.0
+scikit-learn==1.6.0
+pandas==2.2.0
+regex==2026.9.29
+jiwer==4.0.0
+sacrebleu==2.6.0
+meeteval==0.4.3
+sed_eval==0.2.1
+dcase-util==0.2.20
+psds-eval==0.5.3
+mir_eval==0.8.2
+rouge-score==0.1.2
+nltk==3.8.1
+pycocoevalcap==1.2
+errant==3.0.0
+spacy==3.8.16
+mweralign==1.4.1
+# audio reading (release_tools/audio_load.py): crop / concat / resample
+soundfile==0.12.1
+librosa==0.10.1
+soxr==0.5.0.post1
+numba==0.60.0
+llvmlite==0.43.0
+huggingface_hub==1.33.0
+# after install:  python -m spacy download en_core_web_sm   (3.8.0; ERRANT)

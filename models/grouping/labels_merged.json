@@ -1,0 +1,4893 @@
+{
+ "Ali_Meeting__ConversationDynamics": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Who talks most/longest, interruptions, silences >N s (timing over voice clusters); also who asks most questions, backchannels, people named by quotes (needs ASR).",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "Ali_Meeting__MultiTalkerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Speaker-labelled Mandarin meeting transcript; ASR plus anonymous speaker attribution.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Ali_Meeting__MultiTargetSpeakerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe what two enrolled voices say in a meeting; voice matching then ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Ali_Meeting__SpeakerCounting": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "How many distinct people speak in the clip; counting voices by acoustic distinctness, no identity needed.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "Ali_Meeting__SpeakerDiarization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "[start-end] Speaker N timeline with anonymous labels; voice clustering plus timing, no words or identities.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "Ali_Meeting__SpeakerDiarizationAndASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Timed speaker-attributed Mandarin transcript; ASR is the hardest step, diarization timing on the way.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Ali_Meeting__SpokenConversationQuestionAnswering": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "~73% factual MCQ answered by a stated phrase (extractive); ~27% 'what is this part of the meeting about' (gist/topic).",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "Ali_Meeting__TargetSpeakerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe only the enrolled speaker's words in a meeting; voice matching then ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Ali_Meeting__TargetSpeakerDiarization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "List time spans where the enrolled voice talks; acoustic voice matching plus timing, no words.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "AMI__CloseTalkOrFarFieldDetection": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Headset vs distant room mic: which clip, same setup, odd one out; judged from reverberation/distance, not words.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): category defined by one acoustic property = low"
+ },
+ "AMI__ConversationDynamics": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Who speaks longest/least, interruptions, pauses >5 s; also most questions/backchannels and people named by quoted lines (needs ASR).",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "AMI__DialogueActQuestions": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Purpose of utterances: does anyone ask/suggest/offer; is a quoted line a suggestion, statement, filler; utterance function = intent.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "AMI__MultiTalkerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Speaker-labelled English meeting transcript; ASR plus anonymous speaker attribution.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AMI__MultiTargetSpeakerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe what two enrolled voices say in a meeting; voice matching then ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AMI__SpeakerCounting": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "How many distinct people speak; counting voices by acoustic distinctness.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "AMI__SpeakerDiarizationAndASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Timed speaker-attributed English transcript; ASR is the hardest step.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AMI__SpokenConversationQuestionAnswering": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "68% factual MCQ on stated details ('When will the evaluation take place?'); 32% topic or written-summary point (gist).",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "AMI__TargetSpeakerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe only the enrolled speaker's words; voice matching then ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AMI__TargetSpeakerDiarization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Time spans where the enrolled voice talks, or none; acoustic voice matching plus timing.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "ASCEND__CodeSwitchingASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe Mandarin-English code-switched utterances; ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "ASVspoof2024__SyntheticSpeechDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Real vs synthetic/manipulated voice, 2-way MCQ; learned binary category like pathological-speech detection.",
+  "note": "",
+  "part": "A",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "ASVspoof2024__VoiceAuthenticityClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Test clip vs genuine reference: same person, someone else, or synthetic; every item needs the spoof judgement plus speaker comparison.",
+  "note": "",
+  "part": "A",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "AudioActivityDetection__AudibilityDetection": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Is the clip silent / any audible sound; silent vs faint vs clear level MCQ; pure audibility, no naming.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AudioActivityDetection__AudioActivityLocalization": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "One span from first audible onset to last offset, or none; timing without naming the sound.",
+  "note": "",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: kept; checked against the 2026-12-02 rules, no change"
+ },
+ "AudioCaps__AudioCaptionMatching": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Does a sound-event caption fit; which listed part is wrong / missing; verifying named events and their order.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AudioCaps__AudioToTextRetrieval": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Pick which of 2-4 sound-event captions was written for the clip; event recognition plus order.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AudioCaps__ConciseAudioCaptioning": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Write a one-sentence caption of the sound events; free-form generation (doc lists captioning as high).",
+  "note": "",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: kept; captioning = high (user 2026-12-02)"
+ },
+ "AudioCaps__TextToAudioRetrieval": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Pick which of 2-4 recordings a sound-event caption describes; event recognition plus order.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AudioSet__AudioCaptionMatching": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Verify long AudioSet descriptions (events, music, speech); some clauses are inferred ('suggests an outdoor setting', 'playful activity').",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "AudioSet__AudioToTextRetrieval": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Pick which long description (sound, music, speech) fits the clip; recognition of events, instruments, voices.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "AudioSet__MultiLabelAudioEventClassification": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all AudioSet labels present (Electric guitar, Power tool, Music of Bollywood); multi-label tagging.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AudioSet__TextToAudioRetrieval": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Pick which of 2-4 recordings a long sound/music/speech description fits; recognition.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "AudioSet__VocalSoundClassification": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select non-speech vocal sounds present (cough, sigh, snoring, laughter); vocal sounds tagged as sound events.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AudioSet-Strong__AudioQueriedSoundEventLocalization": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "List spans where a sound of the example's type occurs; same-type = category membership (mid) plus timing; label never named.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "AudioSet-Strong__AudioTemporalUnderstanding": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Timing relations among named events: 'Is \"Tap\" first heard later than \"Tick\"?', what plays through X, total-duration thresholds; named events need recognition.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "AudioSet-Strong__SoundEventDetection": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Onset/offset spans for 1-4 named AudioSet labels (speech, singing, sirens, engines); recognition plus timing.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AudioSet-Strong__TimeAwareTextToAudioRetrieval": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Pick the recording where a named sound has the stated timing ('Gunfire not heard until the second half'); named event plus coarse timing.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "AVID__SoundPressureLevelEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Estimate the speech's calibrated SPL in dB; a loudness measurement.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "AVID__VocalIntensityClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Soft / normal / loud / very loud vocal effort; loudness-like, but labels are the speaking task (effort), not an SPL band.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): category defined by one acoustic property = low"
+ },
+ "BVCC__QualityPreferencePair": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which of 2-4 synthetic/converted speech clips got the higher/lower mean listener quality rating, or about the same; MOS comparison.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): MOS-type ratings = mid"
+ },
+ "BVCC__SpeechQualityAssessment": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Predict the clip's 1-5 mean listener quality rating (MOS); doc lists MOS prediction as mid.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Clotho__AudioCaptionMatching": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Does a Freesound caption fit; which part is wrong; which sound is missing; verifying named events.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Clotho__AudioToTextRetrieval": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Pick which of 2-4 Clotho captions fits the clip; sound-event recognition.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Clotho__TextToAudioRetrieval": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Pick which of 2-4 recordings a Clotho caption describes; sound-event recognition.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Counting__SoundEventCounting": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "42% count 'the repeated sound' (unnamed, low); 41% count a named sound among others ('How many screams?'); 14% count a spoken word.",
+  "note": "music minor: ~5% count instrument notes",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "Counting__TimeWindowedEventCounting": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Count events inside a time window: unnamed repeated sound (low) or a named sound / spoken word ('cat meows in the first 10.55 s', mid).",
+  "note": "music minor: instrument-note counts",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "CoVoST2__CrossLingualClipMatching": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Pick the English translation of a German/Spanish/Mandarin clip, or the clip an English sentence translates; cross-lingual meaning match.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "CoVoST2__SpeechTranslation_de-en": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate German speech into English; doc lists translation as high.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "CoVoST2__SpeechTranslation_es-en": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate Spanish speech into English; doc lists translation as high.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "CoVoST2__SpeechTranslation_zh-en": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate Mandarin speech into English; doc lists translation as high.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "CS-FLEURS__CodeSwitchedTranslation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate code-switched (X+English) read speech into English; translation.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "CS-FLEURS__CodeSwitchedWordAlignedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "[start-end] word lines for code-switched speech; word timestamps need the words recognised (forced alignment = mid).",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "CS-FLEURS__CodeSwitchingASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe code-switched read sentences keeping each language's script; ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "CS-FLEURS__LanguagePairIdentification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which language pair (X and English) is spoken, 2-10 options; language identification.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "DurationComparison__AudioSegmentLocalization": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which ordinal sound (or silence) is heard at 18.35 s; which sounds fall in a window; timing only, sounds never named.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "DurationComparison__DurationLoudnessJointComparison": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which clip is longest and which is loudest across 2-4 clips (speech, music, scenes); duration plus loudness.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "DurationComparison__MultipleAudio": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of 2-4 clips (speech, music, scenes) is longest/shortest or same length; duration comparison.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "DurationComparison__SingleAudio": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of the ordinal sounds in one clip lasts longest/shortest; duration comparison.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "EasyCall__DysarthriaSeverityComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of two speakers' dysarthria is rated more/less severe, or same; comparison of a clinical category.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "EasyCall__DysarthriaSeverityEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "None / mild / moderate / severe dysarthria for one Italian utterance; clinical category.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "EasyCall__DysarthriaTypeClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Paretic vs cerebellar vs no dysarthria for one Italian utterance; clinical category.",
+  "note": "~17% statements restate the type via clinical descriptions; not counted as high",
+  "part": "A",
+  "decided": ""
+ },
+ "EasyCall__DysarthricSpeechDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Dysarthric vs typical speech, 2-way; pathological speech detection.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FLEURS__ConcatenatedMultilingualASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe 2-3 back-to-back utterances in different languages, one line each; multilingual ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FLEURS__LanguageGroupClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which of 7 world regions the spoken language is from; region = coarse language label, but could be read as LID plus geography knowledge.",
+  "note": "~18% statements restate the label via world knowledge (tone languages common there); not counted as high",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): mood/theme tags and language region = mid"
+ },
+ "FLEURS__LanguageIdentification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 2-10 languages is spoken; language identification.",
+  "note": "~13% statements restate the language via family/region facts",
+  "part": "A",
+  "decided": ""
+ },
+ "FLEURS__MultilingualASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe read sentences in 100+ languages in native script; ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FLEURS__MultilingualSemanticMatching": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Do two clips in different languages say the same sentence; which recording translates a reference clip or English text; cross-lingual meaning.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "FLEURS__MultilingualSpokenQuestionAnswering": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Non-English clip, English question and options ('Who signed the bill into law?'); comprehension across languages.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "FLEURS__MultilingualWordAlignedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "[start-end] word timestamps in many languages; words must be recognised (forced alignment = mid).",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FLEURS__SpeakerGenderClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Male vs female speaker; gender classification.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FLEURS__SpeechTranslation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate read speech in ~100 languages into English; translation.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FluencyBank__MultiUtteranceStutteringDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Train QA: which stuttering types (block, sound/word repetition, prolongation, interjection) occur in each of 2-3 recordings or segments; clinical categories.",
+  "note": "NO EVAL SET: tasks/<key>/ missing, units.json status no_test (0 test rows); labelled from the train QA only",
+  "part": "A",
+  "decided": ""
+ },
+ "FluencyBank__StutteringTypeClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Train QA: select the disfluency types in a clip (block, prolongation, repetition); multi-label clinical category.",
+  "note": "NO EVAL SET: tasks/<key>/ missing, units.json status no_test (0 test rows); labelled from the train QA only",
+  "part": "A",
+  "decided": ""
+ },
+ "FluencyBank__UtteranceLevelStutteringDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Train QA: does the clip contain a stuttering event or disfluency; binary clinical detection.",
+  "note": "NO EVAL SET: tasks/<key>/ missing, units.json status no_test (0 test rows); labelled from the train QA only",
+  "part": "A",
+  "decided": ""
+ },
+ "FSD50k__MultiLabelAudioEventClassification": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all FSD50K labels present (Drill, Glass, Percussion, Bass drum); multi-label tagging.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FSD50k__SoundEventComparison": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Do two clips hold the same kind of sound; which has label X; which two of three belong together; category membership.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "FSD50k__SoundEventPredominanceClassification": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Is the named sound ('Slam', 'Harp') predominant, i.e. no other clearly audible sound type, or merely present; exclusivity judgement on a named event.",
+  "note": "",
+  "part": "A",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "FusionAudio__AudioCaptioning": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Write a detailed paragraph caption covering sources, timing and setting; free-form generation.",
+  "note": "",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: kept; captioning = high (user 2026-12-02)"
+ },
+ "GiantStepKeys__GenreClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which electronic-dance subgenre (house, techno, deep house); genre recognition.",
+  "note": "~16% statements restate the genre via style facts",
+  "part": "A",
+  "decided": ""
+ },
+ "GiantStepKeys__HarmonicMixCompatibility": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Are two tracks' keys compatible under a stated circle-of-fifths/relative-key rule; needs both keys (mid) then a music-theory inference step.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "GiantStepKeys__MusicalKeyDetection": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Name the track's key (tonic + major/minor); learned category like naming a note.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "GigaSpeech__ASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe podcast/YouTube English speech, uppercase unpunctuated; ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "GigaSpeech__PunctuatedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe English speech with case and punctuation; ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "GLOBE__AccentRobustASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe English sentences read in many accents; ASR.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "GLOBE__EnglishAccentClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which English accent (American, South Asian, Scottish...); accent classification.",
+  "note": "~13% statements restate the accent via region facts",
+  "part": "A",
+  "decided": ""
+ },
+ "GLOBE__SpeakerAgeEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 7 age decades the reader is in; age classification from voice.",
+  "note": "~15% statements restate the decade",
+  "part": "A",
+  "decided": ""
+ },
+ "GLOBE__SpeakerAttributeComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Same gender/accent? who is older? odd accent of three? how many women? Comparisons of learned speaker categories.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "GLOBE__SpeakerAttributeUnderstandingAndASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Profile lines (gender, age decade, accent, transcript) or routed items ('if under thirty transcribe, else give gender'); recognition plus a conditional instruction.",
+  "note": "",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: kept agent label; every asked field is a listed mid recognition (gender, age, accent, ASR); the conditional routing is instruction following, as for LibriSpeech__InstructionFollowingASR_TextReplacement (mid)"
+ },
+ "GLOBE__SpeakerGenderClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Male vs female reader; gender classification.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "Harmonicity__HarmonicityClassification": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Pitched (could hum it) vs unpitched/noise-like sound, yes/no or 2-way; pitch clarity of speech, singing, notes, noises.",
+  "note": "includes synthetic noise sources",
+  "part": "A",
+  "decided": ""
+ },
+ "Harmonicity__PitchedEventCounting": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Count the sound events with (or without) a clear pitch; counting by an acoustic property, events unnamed.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "HarmonixSet__BeatAndDownbeatTracking": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "List beat or bar-start times of a pop excerpt; rhythm timing.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "HarmonixSet__GenreClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which genre (country, metal, R&B, pop); genre recognition.",
+  "note": "15% statements restate the genre via history/style facts",
+  "part": "A",
+  "decided": ""
+ },
+ "HarmonixSet__MusicExcerptLocalization": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Where in the full song does the given excerpt start (seconds); acoustic matching plus timing.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "HarmonixSet__MusicStructureAnalysis": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Segment a whole song into timed sections labelled intro/verse/chorus/bridge; boundaries (low) plus section-role labels (learned set).",
+  "note": "",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: kept agent label; timed sections with labels from a fixed set follow the timed-labelling precedent (AudioSet-Strong SED, Slakh2100 chord transcription / event detection = mid)"
+ },
+ "HarmonixSet__TempoEstimation": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Tempo of a pop excerpt in BPM; doc lists tempo as low.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "HarmonixSet__TimeSignatureClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "4/4 vs 3/4 vs 6/8 meter; beat grouping is rhythm (low) but the answer is a named category.",
+  "note": "15% statements restate the meter (beats per bar)",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): category defined by one acoustic property = low"
+ },
+ "ICSD__InfantCryAndSnoreLocalization": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "List every bout of the named sound ('when is someone snoring heard?'); the clip's class is given, so it is mostly onset/offset timing.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "ICSD__InfantCryAndSnoringDetection": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Baby crying vs someone snoring, 2-way; infant cry treated as a sound event.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "iNatSounds__SpeciesNameClassification": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 3-8 species (common names) is calling; animal sound classification.",
+  "note": "~17% statements restate the species/group",
+  "part": "A",
+  "decided": ""
+ },
+ "iNatSounds__SpeciesPairComparison": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Same species in two clips? which candidate matches the example? how many species across three? category membership.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "iNatSounds__SpeciesSupercategoryClassification": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Birds / mammals / amphibians / insects / reptiles for the calling animal; animal sound classification.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "JamendoMaxCap__AudioCaptionMatching": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Verify a music description (genre, instruments, mood, key, BPM, use scenario); wrong parts are often the tempo (low) or genre/key (mid).",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts"
+ },
+ "JamendoMaxCap__AudioToTextRetrieval": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Pick which of 2-3 music descriptions (genre, instruments, mood, key, BPM, scenario) fits the clip.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts"
+ },
+ "JamendoMaxCap__MusicCaptioning": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Write a caption of style, mood and instruments of a 30 s music clip; free-form generation.",
+  "note": "",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: kept; captioning = high (user 2026-12-02)"
+ },
+ "JamendoMaxCap__MusicExcerptLocalization": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Where in the full piece does the given excerpt start (seconds); acoustic matching plus timing.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "JamendoMaxCap__TempoEstimation": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Tempo of a music clip in BPM; doc lists tempo as low.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "JamendoMaxCap__TextToAudioRetrieval": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Pick which of 2-3 clips a music description (genre, mood, key, BPM, scenario) fits.",
+  "note": "",
+  "part": "A",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts"
+ },
+ "JamendoQA__LyricLineLocalization": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "When is a quoted lyric line first sung (seconds); sung words must be recognised (lyrics alignment).",
+  "note": "",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: kept; checked against the 2026-12-02 rules, no change"
+ },
+ "JamendoQA__LyricLineVerification": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Is a quoted line sung in the song; which line is / is not sung; lyrics recognition.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "JamendoQA__MusicCaptioning": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Multi-paragraph review of a whole song: genre, duration, tempo, key, instruments, production, vocals, lyrical themes, structure; free-form generation.",
+  "note": "domain: speech added because the caption covers vocals and lyrics; music-only is defensible",
+  "part": "A",
+  "decided": "Lane D 2026-12-03: captioning = high (user 2026-12-02); speech kept per BRIEF domain rule (lyrics as speech): every reference has a Lyrical Themes section quoting sung lines"
+ },
+ "JamendoQA__ReasoningQA": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Despite the name, closed MCQ on track duration (36%), tempo in BPM (31%) and key (33%); no reasoning items kept.",
+  "note": "",
+  "part": "A",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "JamendoQA__SingerGenderClassification": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Male vs female lead singer of a song excerpt; brief lists singer gender as speech + music.",
+  "note": "",
+  "part": "A",
+  "decided": ""
+ },
+ "L2-Arctic__MispronunciationDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Pick mispronounced words or the substituted phone in a read sentence; recognising phones against the expected ones, a learned set.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "L2-Arctic__PunctuatedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe a read sentence by an L2 speaker (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__ASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe a read passage (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__ForceAlignment": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcript given; give start/end time of every word. Forced alignment, listed as mid.",
+  "note": "",
+  "part": "B",
+  "decided": "Lane D 2026-12-03: kept; forced alignment = mid (BRIEF)"
+ },
+ "LibriSpeech__InstructionFollowingASR_TextAnchor": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe only the words before/after/between quoted anchor words; ASR plus a simple span selection.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__InstructionFollowingASR_TextReplacement": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Transcribe while applying text rules (replace a word, [PRONOUN], Person#1, digits, capitalise c-words); ASR then rule-based rewriting of the text.",
+  "note": "",
+  "part": "B",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "LibriSpeech__InstructionFollowingASR_TimeInterval": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe only the words between two times; timing is used on the way, the output is recognised words.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__KeywordSpottingAndLocalization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Is a word spoken, when, which word comes next or at a time; each needs the words recognised.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__LongFormASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe up to 90 s of audiobook reading (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__PhonemeRecognition_ARPABET": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Output the ARPABET phone sequence (optionally stress digits, word bars); phones are a learned set.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__PunctuatedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe with case and punctuation (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__ReasoningQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Pre-built QA: order of topics, where in the speech a topic comes, summarise key points; needs content comprehension.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__SpeakingRateComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of 2-4 readings is faster/slower in words per minute; speaking-rate comparison.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__SpeakingRateEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Words per minute of a read clip, nearest 5; speaking rate.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__SpeechPauseAnalysis": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Count pauses >=0.5 s (37%); which word precedes/follows the longest pause or pause between named words (63%) needs the words recognised.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "LibriSpeech__UtteranceAlignedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe sentence by sentence with start/end times (timestamped ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__UtteranceContinuationClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Does recording 2 continue recording 1; put 3-4 pieces of a reading in order; needs discourse/content coherence across clips.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "LibriSpeech__WordAlignedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe with start/end time per word (word-timestamped ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LibriSpeech__WordCounting": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "How many words does the reader say; counting needs each word recognised/segmented, like counting recognised sources.",
+  "note": "",
+  "part": "B",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "LoudnessComparison__AudioSegmentLocalization": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which ordinal sound (or silence) plays at a given time; sources unnamed, pure timing.",
+  "note": "sources mix LibriSpeech/SpeechCommands, TUT/VocalSound/FSD50K and NSynth/MTG clips",
+  "part": "B",
+  "decided": ""
+ },
+ "LoudnessComparison__LoudnessPattern": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Pick the loudness contour (steady, gradual rise, sudden drop...) of one sound.",
+  "note": "sources: LibriSpeech speech, Slakh stems, synthetic tones and noise",
+  "part": "B",
+  "decided": ""
+ },
+ "LoudnessComparison__MultipleAudio": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of 2-4 recordings plays loudest/quietest; AVID speech at different vocal intensities.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "LoudnessComparison__PitchLoudnessTempoContourDescription": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "How pitch, loudness or tempo of a tone sequence changes over time (rises, falls, sudden jump).",
+  "note": "synthetic signal",
+  "part": "B",
+  "decided": ""
+ },
+ "LoudnessComparison__SingleAudio": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of 2-7 sounds in one clip is loudest/quietest or differs in volume.",
+  "note": "sources mix speech, environmental and music clips",
+  "part": "B",
+  "decided": ""
+ },
+ "MagnaTagATune__MusicCharacterClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Select tags among fast, slow, loud, quiet, soft, strong beat, weird, solo performance; mostly tempo/loudness tags, some learned character tags.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): category defined by one acoustic property = low"
+ },
+ "MagnaTagATune__MusicGenreClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all genre tags that fit a 30 s excerpt.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MagnaTagATune__MusicGenreInstrumentAndMoodClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all fitting genre, instrument and character tags; mixed tag recognition.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MagnaTagATune__MusicalInstrumentClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all instruments present in the excerpt.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MediaSum__ConciseSpeechSummarization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Summarise a radio interview in 1-3 sentences; summarisation.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MediaSum__DetailedSpeechSummarization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "One-paragraph detailed summary of a radio segment; summarisation.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MediaSum__InterviewComprehensionQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "3-option listening-comprehension questions on long interviews; mostly fact look-up, some need arithmetic or inference ('how many years had passed').",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "MediaSum__InterviewHeadlineSelection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Pick the published headline of a radio story among 2-4; gist-level understanding of the whole segment.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "MediaSum__LongFormMultiTalkerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Speaker-attributed transcript of a radio segment (multi-talker ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MediaSum__SummaryToSpokenDialogueRetrieval": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Which recording a whole-segment summary describes, or does the summary match; gist matching, summary may mention later content.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "MELD__DeliveryTaggedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcript of dialogue with emotion tags at the start and each change; ASR plus emotion classes.",
+  "note": "",
+  "part": "B",
+  "decided": "Lane D 2026-12-03: kept; checked against the 2026-12-02 rules, no change"
+ },
+ "MELD__EmotionAwareASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe a line only if it carries emotion X, or transcript plus emotion label; ASR plus emotion class.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MELD__EmotionChangeDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Same/different emotion, sentiment direction, emotion pair across two turns; comparison of emotion categories.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MELD__EmotionRecognition": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "7-way emotion of one utterance (plus emotion statements); learned category, one step.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MELD__EmotionStructureUnderstanding": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Emotion of first/last turn, emotions present, count of turns with an emotion, dominant emotion; per-turn emotion classification.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MELD__LongFormASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe a whole TV-comedy scene (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MELD__PunctuatedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe one line or a named turn (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MELD__ReasoningQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Pre-built QA: why a speaker feels X, how a reply relates to a prior remark, sarcasm, summarise; inference over dialogue.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": ""
+ },
+ "MELD__SentimentClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "3-way sentiment of one utterance (plus statements); learned category.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MiraData__MultiReasoningQA": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "2-3 open questions per movie/web clip: caption, atmosphere, mood, which sound interrupts; open-ended QA and captioning.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": ""
+ },
+ "MiraData__ReasoningQA": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Open questions on movie audio: emotions, sound order, mood change, scene description; open-ended audio QA.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": ""
+ },
+ "Modulation__AMRateEstimation": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "How many times per second the volume pulses; amplitude-modulation rate.",
+  "note": "synthetic signal; about 28% of carriers are NSynth notes",
+  "part": "B",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "Modulation__BeatRateEstimation": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Beat rate per second of two close pure tones, or 0 if steady.",
+  "note": "synthetic signal",
+  "part": "B",
+  "decided": ""
+ },
+ "Modulation__FMRateEstimation": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "How many times per second the pitch wavers; frequency-modulation rate.",
+  "note": "synthetic signal; about 28% of carriers are NSynth notes",
+  "part": "B",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "Modulation__ModulationTypeClassification": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Does volume, pitch, both or neither wobble regularly; acoustic property of the signal.",
+  "note": "synthetic signal; about 28% of carriers are NSynth notes",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): category defined by one acoustic property = low"
+ },
+ "MTG-Jamendo__MusicGenreClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all genre tags that fit the track.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MTG-Jamendo__MusicGenreInstrumentAndMoodClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all fitting genre, instrument and mood/theme tags.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MTG-Jamendo__MusicMoodThemeClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Select mood/theme tags (dark, calm, sad; also Christmas, travel, trailer, party); learned tags, but themes resemble 'music suiting an occasion'.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): mood/theme tags and language region = mid"
+ },
+ "MTG-Jamendo__MusicalInstrumentClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all instruments present in the track.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MulJam2__AutomaticLyricsTranscription": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe sung lyrics in six languages; lyrics ASR.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MulJam2__LyricToSongRetrieval": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Is a quoted word sung; which clip contains a lyric line; keyword spotting in singing.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MulJam2__SungLanguageIdentification": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which language the song is sung in (17% statements about that language); language ID.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MusicEval__MusicQualityAndAlignmentEstimation": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Give expert quality MOS and match to a text prompt (often with occasion, e.g. 'ideal for concert openings'); MOS plus text-music matching.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "MusicEval__MusicQualityAssessment": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Predict the experts' mean overall musical quality (1-5); calibrated MOS.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MusicEval__MusicQualityComparison": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 2-4 generated clips the experts rated higher/lower for quality; MOS comparison.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MusicEval__TextMusicAlignmentComparison": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which of 2-4 clips matches a description best/worst by expert rating; descriptions mix attributes and occasions ('perfect for a solemn church setting').",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "MusicEval__TextMusicAlignmentEstimation": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Rate 1-5 how well a clip matches a text prompt; attribute matching plus occasion/style semantics.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "MusicEval__TextToMusicRetrieval": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which of 2-4 music clips a description fits; recognise genre/instruments/mood, some occasion phrases.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "MUST-C__LongFormTalkTranslation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate 15-60 s of an English talk into German, Spanish or Chinese; translation.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MUST-C__SpeechTranslation_en-de": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate an English talk segment into German; translation.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MUST-C__SpeechTranslation_en-es": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate an English talk segment into Spanish; translation.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MUST-C__SpeechTranslation_en-zh": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Translate an English talk segment into Chinese; translation.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MUStARD++__EmotionRecognitionInSarcasticSpeech": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Shown emotion of a remark (80%, mid); felt emotion beneath stated sarcasm (20%, inferred, high).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MUStARD++__SarcasmDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Is the remark sarcastic, given earlier lines as text; sarcasm, listed high.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MUStARD++__SarcasmExplanation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Is the remark sarcastic and what the speaker actually means; sarcasm plus intended-meaning generation.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": ""
+ },
+ "MUStARD++__SarcasmTypeClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Is the remark sarcastic and which type (propositional, illocutionary...); needs sarcasm inference.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "MUStARD++__ValenceAndArousalEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Rate valence/arousal 1-9 of the speaker's real feeling behind the words, with context; sarcastic clips need the felt state inferred.",
+  "note": "",
+  "part": "B",
+  "decided": "Lane D 2026-12-03: kept agent label; same split as sibling MUStARD++__EmotionRecognitionInSarcasticSpeech (shown state mid, felt state behind sarcasm high); mixed sets list every level"
+ },
+ "NewSynthetic__ConsonanceDetection": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Does a two-note interval sound rough/clashing; which of 2-3 intervals is smoothest; sensory roughness.",
+  "note": "synthetic signal (synthesised intervals)",
+  "part": "B",
+  "decided": ""
+ },
+ "NewSynthetic__MistuningDetection": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Are two notes in tune; is a harmonic tone free of a mistuned partial; which recording is mistuned.",
+  "note": "synthetic signal; 42% lone harmonic complex tones, 49% synthetic note pairs, 8% NSynth notes",
+  "part": "B",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "NewSynthetic__ReversedAudioDetection": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Is any part played backwards; which copy is reversed; reversal pattern; playback-direction distortion.",
+  "note": "items balanced over speech, environmental, notes and music",
+  "part": "B",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "NMSQA__AnswerSpanLocalization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Give the time span where the answer to a written question is spoken; extractive QA plus timing.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): answer-span timing = spoken QA (high) + timing (low)"
+ },
+ "NMSQA__FullySpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Spoken question and spoken passage; pick the extractive answer among options.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "NMSQA__InstructionFollowingSpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Conditional spoken QA: check whether the passage mentions X, then answer question 1 or 2; several inference steps.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "NMSQA__LongFormASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe a 20-90 s passage, count words, keyword presence/count; ASR.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": ""
+ },
+ "NMSQA__MultiSpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Answer 2-3 extractive questions about one read passage in a set format.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "NMSQA__PassageRoutingSpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Two passages on one subject: route each question to its passage and answer; multi-step.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "NMSQA__SpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Written question on a read passage; pick the extractive answer (SQuAD-style).",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "NMSQA__SpokenQuestionAnswerabilityUnderstanding": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Answer from the passage or say 'Not stated'; which questions the recording answers; answerability judgement.",
+  "note": "no eval items (no_test / not_scorable); labelled from the unit description and training QA",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "NotSoFar__ConversationDynamics": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Who talks most/least, turn counts, interruptions, silences (timing, low); who asks most questions or backchannels (needs content, mid).",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "NotSoFar__LaughterAttribution": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Does anyone laugh, who laughs, how many laugh, when the first laugh starts; laughter detected as a sound event.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NotSoFar__MeetingTopicClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Pick the meeting's assigned topic among 2-4 (e.g. 'Hiking gear company - Trade show'); gist of a long discussion.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "NotSoFar__MultiTalkerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Speaker-attributed meeting transcript (multi-talker ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NotSoFar__SpeakerCounting": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "How many distinct speakers in a meeting excerpt; distinguishing voices acoustically, no identities named.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: speaker counting/diarization/dynamics = mid"
+ },
+ "NotSoFar__SpokenConversationQuestionAnswering": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Factual MCQ about what is said in a meeting ('What alternative funding source is suggested?'); mostly extractive.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "NSynth__CompositionalNoteClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Pick production method + instrument family + pitch name of one note; several learned labels.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__DegradedCopyDetection": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which version is distorted, which distortion, how strong, where; distortion type.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__MelodyExtraction": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Name the sequence of notes with octaves; note naming.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__MultiLabelMusicalNoteClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Name every note sounding together; note naming (multi-pitch).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__MusicNoteClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Name the pitch of one note with octave; naming a note.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__MusicalInstrumentClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Instrument family of one note; instrument recognition.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__MusicalNoteComparison": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Same instrument family, odd one out by family, which is the organ (mid); very same instrument, louder, higher, faster decay (low).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__NoteBrightnessComparison": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of 2-3 notes is brighter/darker in tone colour; timbre contrast.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "NSynth__SoundProductionMethodClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Acoustic, electronic or synthesized production of one note; learned category.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "PAM__AudioQualityAndAlignmentEstimation": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Give listener quality MOS and match to an AudioCaps/MusicCaps-style prompt; MOS plus caption matching.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "PAM__AudioQualityAssessment": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Predict mean listener overall quality (1-5) of a sound or music clip; MOS.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "PAM__AudioQualityComparison": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 2-4 clips listeners rated higher/lower for quality; MOS comparison.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "PAM__TextAudioAlignmentComparison": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which clip matches its description better by listener rating; event/music caption matching.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "PAM__TextAudioAlignmentEstimation": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Rate 1-5 how well a clip matches a prompt ('an engine idling with bells ringing'); caption matching.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02: matching = mid, + high for mood/occasion prompts (agent levels kept)"
+ },
+ "ParaSpeechCaps__AudioCaptionMatching": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Verify/choose a speaking-style description or find its wrong part: pitch, pace, loudness, noise (low) plus gender, accent, style (mid).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__AudioToTextRetrieval": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Pick the speaking-style caption of a clip among 2-4; pitch/pace/noise plus gender/accent/style attributes.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__DegradedCopyDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which version of a speech clip is distorted, which distortion, strength, where; distortion type.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__DeliveryTaggedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcript with delivery tags ([sad], [whispers], [rushed]...) at start and changes; ASR plus style/emotion classes.",
+  "note": "",
+  "part": "B",
+  "decided": "Lane D 2026-12-03: kept; checked against the 2026-12-02 rules, no change"
+ },
+ "ParaSpeechCaps__EmotionAwareASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe only takes said with emotion X, or a take plus its emotion label; ASR plus emotion class.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__EmotionChangeDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Same/different emotion across takes, where it changes, which take is negative; emotion-category comparison.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__F0Estimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Utterance mean F0 in Hz; pitch measurement.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__PhonemeRecognition_IPA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Output the IPA phone sequence; phones are a learned set.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__PunctuatedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe with case and punctuation (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__SleepySpeechDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Sleepy or not sleepy from the voice; listed mid example.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__SpeakerAttributeComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of two takes is laughing/whispering/sad/confused, or name both styles; category membership comparison.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__SpeakingStyleCaptioning": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Free 1-2 sentence caption of gender, pitch, pace, voice quality, accent, recording conditions; captioning listed high.",
+  "note": "content is attribute-level (low+mid); high only because captioning is listed as free-form generation",
+  "part": "B",
+  "decided": "Lane D 2026-12-03: kept; captioning = high (user 2026-12-02)"
+ },
+ "ParaSpeechCaps__SpeechEmotionRecognition": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select the acted emotion(s) among 5-10 of 18 labels.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__StressDetectionInSpeech": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Stressed (anxious or scared) or not; paralinguistic state class.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__StressMeaningChoice": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Which meaning the speaker's emphasis conveys; locate stress then infer the implied contrast.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__StressedSpeechASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Transcribe and mark emphasised words with **; ASR (mid) plus locating stressed words (low), headline stress F1.",
+  "note": "",
+  "part": "B",
+  "decided": "Lane D 2026-12-03: kept agent label; mixed sets list every level (user 2026-12-02): stress location (low, criteria example) + transcript (mid)"
+ },
+ "ParaSpeechCaps__TextToAudioRetrieval": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 2-4 recordings a speaking-style description fits; pitch/pace/noise plus gender/accent/style.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__UtteranceLevelDurationAnalysis": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which sentence/take is shortest/slowest, ranking, pace change at sentence end; duration and rate.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__UtteranceLevelLoudnessAnalysis": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which sentence/take is louder/quieter, does the last word drop off; loudness comparison.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__UtteranceLevelPitchAnalysis": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which take is higher/lower in pitch, final rise or fall; pitch comparison.",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__WhisperedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe whispered speech (ASR).",
+  "note": "",
+  "part": "B",
+  "decided": ""
+ },
+ "ParaSpeechCaps__WordLevelDurationAnalysis": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Is word X longer than Y, duration of a named word; duration is low but each named word must be located/recognised.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "ParaSpeechCaps__WordLevelLoudnessAnalysis": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Is word X louder than Y, dB of a named word; loudness is low but each named word must be located/recognised.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "ParaSpeechCaps__WordLevelPitchAnalysis": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Is word X higher than Y, Hz of a named word; pitch is low but each named word must be located/recognised.",
+  "note": "",
+  "part": "B",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "PitchComparison__AudioSegmentLocalization": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which sound (by order) or silence is heard at a stated time; timing/silence only, no naming.",
+  "note": "sounds: speech, NSynth/Slakh notes, VocalSound/ESC, synthetic tones (synthetic signal part)",
+  "part": "C",
+  "decided": ""
+ },
+ "PitchComparison__MultipleAudio": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of 2-4 clips is highest/lowest in pitch; pure pitch comparison.",
+  "note": "clips: NSynth notes ~50%, speech ~25%, synthetic tones ~25% (synthetic signal part)",
+  "part": "C",
+  "decided": ""
+ },
+ "PitchComparison__PitchLoudnessTempoContourDescription": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "How pitch, loudness or tempo of a tone sequence changes over time; contour description.",
+  "note": "synthetic signal",
+  "part": "C",
+  "decided": ""
+ },
+ "PitchComparison__PitchPattern": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Shape of the pitch contour (rise, fall, steady, jump); acoustic pitch movement.",
+  "note": "synthetic signal (pure tones and beeps)",
+  "part": "C",
+  "decided": ""
+ },
+ "PitchComparison__SingleAudio": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which sound in a sequence is highest/lowest or differs in pitch; pure pitch comparison.",
+  "note": "sounds: speech, notes, VocalSound/ESC, synthetic tones (synthetic signal part)",
+  "part": "C",
+  "decided": ""
+ },
+ "PodSarc__SarcasmDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Sarcastic or not for a podcast segment; pragmatic intent inferred from content and delivery.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "PodSarc__SarcasmExplanation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Pick description matching topic and whether speaker is sarcastic; content understanding plus pragmatic inference.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "PodSarc__SarcasmLocalization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Which recording/part/time span is sarcastic; sarcasm judgement per segment is the hardest step.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "QualiSpeech__QualityDescription": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Pick the annotator note on distortion (39%), background noise source (25%) or overall quality paragraph (37%).",
+  "note": "distortion type = low; naming noise source and holistic quality = mid",
+  "part": "C",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "QualiSpeech__QualityDimensionRating": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "1-5 expert rating of one aspect (noise, distortion, continuity, effort, naturalness); calibrated quality score like MOS.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): MOS-type ratings = mid"
+ },
+ "QualiSpeech__SpeechQualityAssessment": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Predict one expert's overall 1-5 quality grade; calibrated quality score (MOS).",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "QualiSpeech__SpeechQualityDimensionComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which recording is better/worse on an expert-rated quality aspect; comparison of calibrated aspect ratings.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): MOS-type ratings = mid"
+ },
+ "REVERB__ClarityIndexEstimation_Music": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Estimate C80 in dB from a reverberant music clip; acoustic room measurement.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "REVERB__ClarityIndexEstimation_Speech": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Estimate C50 in dB from a reverberant speech clip; acoustic room measurement.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "REVERB__DirectToReverberantRatioEstimation_Music": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Estimate DRR in dB from a reverberant music clip; acoustic room measurement.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "REVERB__DirectToReverberantRatioEstimation_Speech": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Estimate DRR in dB from a reverberant speech clip; acoustic room measurement.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "REVERB__ReverberationTimeEstimation_Music": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Estimate RT60 in seconds from a reverberant music clip; acoustic room measurement.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "REVERB__ReverberationTimeEstimation_Speech": {
+  "domains": [
+   "speech",
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Estimate RT60 in seconds from a reverberant speech clip; acoustic room measurement.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "REVERB__RoomAcousticsComparison": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of two recordings has longer RT60 or higher C50; acoustic comparison.",
+  "note": "pairs mix speech test clips and music clips",
+  "part": "C",
+  "decided": ""
+ },
+ "REVERB__RoomAcousticsVerification": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Same room or different rooms judged by reverberation; acoustic similarity.",
+  "note": "pairs mix speech and music clips",
+  "part": "C",
+  "decided": ""
+ },
+ "SEP28K__MultiUtteranceStutteringDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which/how many segments contain a disfluency or a named type; clinical category recognition per segment.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SEP28K__StutteringTypeClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select-all disfluency types (block, prolongation, repetition, interjection); clinical category classification.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SEP28K__UtteranceLevelStutteringDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Stuttering present or not in a 3 s clip; pathological speech detection.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__BeatAndDownbeatTracking": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "List beat or downbeat times of a band excerpt; rhythm/tempo timing.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__ChordTranscription": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Timed chord chart with chord names (E major, A minor seventh); naming harmonic categories.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__DegradedCopyDetection": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which distortion type, if any, or which version is distorted; distortion type is low-level per criteria.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__DrumHitDetection": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Hit times of named kick and snare drums; events must be identified by instrument, not just onsets.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__InstrumentDominanceComparison": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which named instrument is louder/loudest in the mix; loudness comparison that requires recognising each instrument.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "Slakh2100__InstrumentQueriedLocalization": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Passages where the same kind of instrument as a solo reference plays; category membership plus timing.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__KeyDetection": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Name the key (tonic and mode) of a band excerpt; learned music category.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__MelodyExtraction": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Write the note sequence of a named part; naming notes.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__MusicEventDetection": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Time spans when each named instrument plays; instrument recognition with timing (SED).",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__MusicTemporalUnderstanding": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Entry order, overlap, hand-offs of named instruments (e.g. first to enter after guitar stops); recognition plus temporal relations.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "Slakh2100__RemovedInstrumentIdentification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which instruments were muted in the edited copy of a mix; instrument recognition across two versions.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Slakh2100__StemMixMatching": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Is this exact solo part (same notes, same instrument) in the band mix, which mix, start time; acoustic matching.",
+  "note": "",
+  "part": "C",
+  "decided": "kept agent label (no rule; low confidence)"
+ },
+ "SpatialAudio__SoundSourceDetection": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "51% count sources (one/two); 49% which named sound is closer/left/starts first, requiring source recognition.",
+  "note": "binaural; sources are AudioSet events (speech/music only as event classes)",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "SpatialAudio__SoundSourceLocalization": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Clock-hour direction of the sound; 64% of items name one of two sources, so it must be recognised first.",
+  "note": "binaural; AudioSet event sources",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "SpatialAudio__SpatialAudioComparison": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which of two one-source recordings is closer, behind, higher or starts sooner; spatial/time comparison.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SpatialAudio__SpatialReasoningQA": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Yes/no: is named sound X left of / farther than named sound Y; recognition plus spatial relation.",
+  "note": "corpus calls it reasoning (BAT stage 3)",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "SpeakAndImprove2025__ASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Verbatim transcript of a learner's spontaneous English answer; ASR.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SpeakAndImprove2025__DisfluencyMarkedASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcript marking hesitations, repetitions and cut-off words; ASR with recognised disfluency categories.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SpeakAndImprove2025__MispronunciationDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Does the learner mispronounce any / this word, beyond accent; needs word recognition and canonical pronunciation.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SpeakAndImprove2025__ProficiencyComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Which of two learners got the higher examiner proficiency score; holistic judgement of grammar, vocabulary, fluency, task fulfilment.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): proficiency = high"
+ },
+ "SpeakAndImprove2025__ProficiencyEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Overall 1-6 examiner score from 7-11 answers of one speaking test; holistic language assessment.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): proficiency = high"
+ },
+ "SpeakAndImprove2025__ProficiencyEstimation_ByParts": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "1-6 examiner score for one test part; holistic language assessment of the answer.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): proficiency = high"
+ },
+ "SpeakAndImprove2025__SpokenGrammaticalErrorUnderstanding": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Rewrite the learner's answer in correct English; generation from recognised content, like translation.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SpeakAndImprove2025__SpokenQuestionMatching": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Which interview question or sub-topic this spoken answer responds to; semantic matching of content to prompts.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "Speech-in-Sound__ReasoningQA": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Captions of speech in sound scenes plus open and MCQ context-inference questions (no eval set; judged from train rows).",
+  "note": "status no_test: no eval.jsonl; labelled from QA train rows",
+  "part": "C",
+  "decided": ""
+ },
+ "SpeechCommands__KeywordSpotting": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 35 command words is spoken; 15% statements about the word (spelling, meaning) still hinge on recognition.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Spoken-DREAM__MultiTalkerASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Speaker-attributed transcript of a two-person dialogue; ASR with speaker labels.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Spoken-DREAM__ReasoningQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "DREAM 3-option dialogue comprehension (what will he do, where are they); inference over content.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Spoken-DREAM__SpeechDialogueSummarization": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "One-two sentence summary of a spoken dialogue; free-form generation.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Spoken-DREAM__SummaryDialogueMatching": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Match a written summary to the dialogue it describes; comprehension and abstraction over content.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): gist/meaning matching = high"
+ },
+ "SpokenMQA__SpokenMathQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Solve spoken math word problems, verify answers, extract quantities (no eval set; judged from train rows).",
+  "note": "status no_test: no eval.jsonl; labelled from QA train rows",
+  "part": "C",
+  "decided": ""
+ },
+ "SpokenSQuAD__InstructionFollowingSpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Spoken-passage QA with output-format constraints and answer location (half, sentence, before/after quote).",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "SpokenSQuAD__LongFormASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Transcribe a read passage up to 90 s; ASR.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "SpokenSQuAD__MultiSpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Answer 2-3 extractive SQuAD questions about a read passage; reading comprehension, answers are spans of the transcript.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "SpokenSQuAD__PassageRoutingSpokenQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Which of 2-4 spoken passages answers a question, or none; comprehension over several passages.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "SpokenSQuAD__SpokenQuestionAnswerabilityUnderstanding": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Answer from the passage or say it does not; answerability judgement needs comprehension.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02: extractive spoken QA = high"
+ },
+ "SpokenSQuAD__SpokenReadingComprehensionQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "low",
+  "why": "Pick the span of the spoken passage that answers a SQuAD question; extractive reading comprehension.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02: extractive spoken QA = high (applied by Lane D 2026-12-03)"
+ },
+ "StreamSegregation__AudioStreamCounting": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "How many separate sound sources (1-5) are mixed; source counting without naming.",
+  "note": "sources: voices, music, steady tones (synthetic), everyday noises",
+  "part": "C",
+  "decided": ""
+ },
+ "StreamSegregation__SoundSourceDominanceComparison": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which named source (a guitar, a helicopter) is louder or the loudness ranking; requires recognising each source.",
+  "note": "includes synthetic steady tones",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): acoustic measurement of a named source = low + mid"
+ },
+ "StreamSegregation__TimeLocalizedSoundDominance": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Time stretches where each named sound is clearly loudest; recognition plus loudness over time.",
+  "note": "includes synthetic steady tones",
+  "part": "C",
+  "decided": ""
+ },
+ "Stress17K__StressedSpeechASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Transcript with emphasised words marked; headline is stress F1 (low) but words must be recognised (mid).",
+  "note": "",
+  "part": "C",
+  "decided": "Lane D 2026-12-03: kept agent label; mixed sets list every level (user 2026-12-02): stress location (low, criteria example) + transcript (mid)"
+ },
+ "Stress17K__StressedSpeechComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Is a quoted word emphasised in reading 1, 2, both or neither; which reading stresses earlier; locate stressed word.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "Stress17K__StressedSpeechUnderstanding": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "75% intended meaning / implied contrast of the stress (high); 25% select which words are stressed (low).",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "TempoComparison__MultiAudio": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which clip is fastest/slowest (beat rate or syllable rate); tempo comparison.",
+  "note": "clips: music, LibriSpeech speech, synthetic pulse trains (synthetic signal part)",
+  "part": "C",
+  "decided": ""
+ },
+ "TempoComparison__PitchLoudnessTempoContourDescription": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "How music tempo changes over time, or which beat of a pulse train is early/late/missing.",
+  "note": "71% music excerpts, 29% synthetic pulse trains (synthetic signal)",
+  "part": "C",
+  "decided": ""
+ },
+ "TempoComparison__SingleAudio": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which joined clip is fastest/slowest; tempo or speaking-rate comparison.",
+  "note": "clips: music, speech, synthetic pulse trains (synthetic signal part)",
+  "part": "C",
+  "decided": ""
+ },
+ "TempoComparison__TempoLoudnessJointComparison": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which clip is fastest/slowest and loudest/quietest jointly; two acoustic comparisons.",
+  "note": "clips: music, speech, synthetic pulse trains (synthetic signal part)",
+  "part": "C",
+  "decided": ""
+ },
+ "TemporalMasking__TemporalMaskingDetection": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Is a brief quiet target before, after, both or neither side of a loud masker; detection and timing.",
+  "note": "synthetic signal",
+  "part": "C",
+  "decided": ""
+ },
+ "TemporalMasking__TransientDetection": {
+  "domains": [
+   "speech",
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Was a beep, a click or nothing added on top of the background; signal detection and timbre contrast.",
+  "note": "synthetic beeps/clicks mixed into speech, music, noise, scenes, tones",
+  "part": "C",
+  "decided": ""
+ },
+ "TinyStress__StressMeaningChoice": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Which meaning the stress placement conveys, or verify a shown meaning; pragmatic inference from prosody.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "TinyStress__StressedSpeechASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low",
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Transcript with emphasised words marked; headline is stress F1 (low) but words must be recognised (mid).",
+  "note": "",
+  "part": "C",
+  "decided": "Lane D 2026-12-03: kept agent label; mixed sets list every level (user 2026-12-02): stress location (low, criteria example) + transcript (mid)"
+ },
+ "TUT2017__AcousticSceneChangeDetection": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Does the type of place change and when; scene categories must be recognised (level-matched pairs).",
+  "note": "",
+  "part": "C",
+  "decided": "Lane D 2026-12-03: kept; checked against the 2026-12-02 rules, no change"
+ },
+ "TUT2017__AcousticSceneClassification": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of 15 scenes (park, bus, library) was recorded; scene classification.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "TUT2017__AcousticSceneComparison": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Same type of place / same setting (indoor, outdoor, vehicle)? category membership comparison.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "UASpeech__ASR": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Recognise one isolated word from dysarthric or control speakers; ASR.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "UASpeech__DysarthriaSeverityComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Whose dysarthria is rated more/less severe on the intelligibility scale; comparison of clinical categories.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "UASpeech__DysarthriaSeverityEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Five-level intelligibility-based dysarthria severity; clinical category.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "UASpeech__DysarthriaTypeClassification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Spastic, athetoid, mixed or no dysarthria; clinical category.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "UASpeech__DysarthricSpeechDetection": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Dysarthric or typical speech for one word; pathological speech detection.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VggSound__AudioEventClassification": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Main sound event among 307 VGG labels; ~30% of golds are instruments or singing; event classification.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VIMSketch__ImitationClosenessRatingEstimation": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "0-100 expert closeness score of a vocal imitation to its reference sound; acoustic similarity rating.",
+  "note": "references ~25% music; imitations are non-verbal voice treated as sound",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): imitation closeness = low"
+ },
+ "VIMSketch__ImitationToRecordingRetrieval": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which recording is the kind of sound being imitated; questions say same kind of sound, i.e. category membership.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VIMSketch__VocalImitationClassification": {
+  "domains": [
+   "environmental",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Name the sound being imitated vocally (orchestra, sniff, French horn); sound event recognition.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VocalSet__MelodyExtraction": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Sung note sequence as pitch names; naming notes.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VocalSet__MelodyExtractionFull": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Timed sung notes with pitch names; note transcription.",
+  "note": "",
+  "part": "C",
+  "decided": "Lane D 2026-12-03: kept; checked against the 2026-12-02 rules, no change"
+ },
+ "VocalSet__SingerVerification": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Same singer/speaker in two vocal recordings? acoustic voice comparison.",
+  "note": "singing voice, task is about the voice",
+  "part": "C",
+  "decided": ""
+ },
+ "VocalSet__VocalDynamicsClassification": {
+  "domains": [
+   "music"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "79% dynamic marking (pp, p, mf, f, messa di voce), 21% fast/slow tempo yes/no; loudness and tempo categories.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): category defined by one acoustic property = low"
+ },
+ "VocalSet__VocalTechniqueClassification": {
+  "domains": [
+   "speech",
+   "music"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "low",
+  "why": "Which vocal technique (belt, vibrato, vocal fry, breathy, lip trill); learned technique categories.",
+  "note": "domain: technique is about voice production, so speech+music",
+  "part": "C",
+  "decided": "user 2026-12-02 (round 2): vocal technique = learned category (mid)"
+ },
+ "VocalSound__MultiLabelVocalSoundClassification": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Select all vocal-sound kinds (cough, sneeze, sigh) in 2-3 joined or overlapping clips; sound event tagging.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VocalSound__NonSpeechSpeakerVerification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "low",
+  "why": "Same person across two non-speech vocal sounds (cough, laugh)? acoustic voice identity comparison.",
+  "note": "sounds not treated as events, the task is voice identity",
+  "part": "C",
+  "decided": "user 2026-12-02: speaker verification = low"
+ },
+ "VocalSound__TextToVocalSoundRetrieval": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which recording matches a named/described/tagged vocal sound; sound event recognition.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VocalSound__VocalSoundClassification": {
+  "domains": [
+   "environmental"
+  ],
+  "levels": [
+   "mid"
+  ],
+  "primary_level": "mid",
+  "confidence": "high",
+  "why": "Which of six vocal sounds (cough, laughter, sniff); sound event classification.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VoxCeleb1__SpeakerDiscriminability_ABX": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Is audio 3 the speaker of audio 1, audio 2 or neither; acoustic speaker comparison.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VoxCeleb1__SpeakerSimilarityComparison": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Which voice pair listeners rate more alike; acoustic similarity comparison.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VoxCeleb1__SpeakerSimilarityEstimation": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Listener voice-similarity rating 1-6 for two clips; acoustic similarity.",
+  "note": "",
+  "part": "C",
+  "decided": ""
+ },
+ "VoxCeleb1__SpeakerVerification": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "low"
+  ],
+  "primary_level": "low",
+  "confidence": "high",
+  "why": "Same speaker in two recordings? acoustic speaker comparison.",
+  "note": "",
+  "part": "C",
+  "decided": "user 2026-12-02: speaker verification = low"
+ },
+ "VoxCeleb2__ReasoningQA": {
+  "domains": [
+   "speech"
+  ],
+  "levels": [
+   "high"
+  ],
+  "primary_level": "high",
+  "confidence": "high",
+  "why": "Open questions on implications and evidence in celebrity speech, plus summaries (no eval set; judged from train rows).",
+  "note": "status no_test: no eval.jsonl; labelled from QA train rows",
+  "part": "C",
+  "decided": ""
+ }
+}

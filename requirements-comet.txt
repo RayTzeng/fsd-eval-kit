@@ -1,0 +1,13 @@
+# COMET-22 side venv (speech-translation headline). Kept apart: unbabel-comet pins transformers 4.57.
+# setup.sh:  python3.11 -m venv .venvs/comet
+#            .venvs/comet/bin/pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+#            .venvs/comet/bin/pip install -r requirements-comet.txt
+unbabel-comet==2.2.7
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+pytorch-lightning==2.6.6
+torchmetrics==0.10.3
+numpy==1.26.4
+sentencepiece==0.2.3
+# checkpoint: Unbabel/wmt22-comet-da @ 2760a223ac957f30acfb18c8aa649b01cf1d75f2 (setup.sh downloads it)

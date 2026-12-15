@@ -1,0 +1,762 @@
+<style>
+/* per-model report tab (model_report/make_part.py from prototype_template.html) */
+#mr-root .mr-h1, #mr-root h2, #mr-root h3{font-family:var(--font-head);text-wrap:balance;margin:0;letter-spacing:.005em}
+#mr-root .mr-h1{font-size:30px;font-weight:700}#mr-root h2{font-size:20px;font-weight:600}#mr-root h3{font-size:15px;font-weight:600}
+#mr-root .eyebrow{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+#mr-root .lede{color:var(--ink-2);max-width:76ch;margin:6px 0 0}
+#mr-root .num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+#mr-root .muted{color:var(--ink-3)}
+#mr-root .sub{color:var(--ink-3);font-size:12.5px;max-width:90ch}
+#mr-root .note{background:var(--accent-soft);border-radius:6px;padding:10px 14px;font-size:13px}
+#mr-root section{display:flex;flex-direction:column;gap:12px;min-width:0}
+#mr-root .sec-head{display:flex;flex-direction:column;gap:4px}
+#mr-root .controls{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+#mr-root .controls label{font-size:12.5px;color:var(--ink-2);display:flex;gap:6px;align-items:center;white-space:nowrap}
+#mr-root .controls > .controls{gap:6px}
+#mr-root select, #mr-root input[type=search]{font:inherit;font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:5px;padding:5px 8px;max-width:100%}
+#mr-root select#mr-run{font-size:15px;font-weight:500;width:min(320px,calc(100vw - 120px))}
+#mr-root input[type=search]{width:240px}
+#mr-root button.chip{font:inherit;font-size:12px;border:1px solid var(--rule);background:var(--panel);color:var(--ink-2);border-radius:999px;padding:3px 10px;cursor:pointer}
+#mr-root button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+#mr-root :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#mr-root .sticky{position:sticky;top:0;z-index:5;background:var(--ground);padding-block:10px;border-bottom:1px solid var(--rule)}
+/* cards */
+#mr-root .board{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+#mr-root .card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;border-top:3px solid var(--c,var(--accent))}
+#mr-root .card .lbl{font-size:12px;color:var(--ink-2)}
+#mr-root .card .big{font-family:var(--font-mono);font-size:24px;font-weight:500}
+#mr-root .card .ctx{font-size:12px;color:var(--ink-3)}
+#mr-root .summary{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 16px}
+#mr-root .summary ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
+#mr-root .summary b{font-weight:600}
+/* tables */
+#mr-root .scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--panel);max-width:100%}
+#mr-root table{border-collapse:collapse;width:100%;font-size:13px}
+#mr-root th, #mr-root td{padding:6px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+#mr-root th{font-family:var(--font-head);font-weight:600;font-size:12.5px;color:var(--ink-2);background:var(--panel-2);white-space:nowrap}
+#mr-root th.sort{cursor:pointer}#mr-root th.sort:hover{color:var(--accent)}
+#mr-root td.v{font-family:var(--font-mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+#mr-root td.v small{display:block;color:var(--ink-3);font-size:10.5px}
+#mr-root .setn{display:flex;flex-direction:column;gap:1px;min-width:200px}
+#mr-root .setn .ds{font-size:11.5px;color:var(--ink-3)}
+#mr-root tr.grp{cursor:pointer}#mr-root tr.grp:hover td:first-child{color:var(--accent)}
+#mr-root tr.grp.on td:first-child{color:var(--accent);font-weight:600}
+#mr-root tr.top td:first-child{font-weight:600}
+#mr-root tr.subrow td:first-child{padding-left:24px;color:var(--ink-2)}
+#mr-root tr.subsub td:first-child{padding-left:42px;color:var(--ink-3);font-size:12.5px}
+#mr-root td.strip{min-width:240px;width:40%;padding-block:2px}
+#mr-root td.strip svg{width:100%;height:24px;display:block}
+#mr-root .dm svg{width:100%;height:22px;display:block}
+/* panels */
+#mr-root .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;align-items:start}
+#mr-root .card .big.small{font-size:15px;line-height:1.35}
+#mr-root .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+#mr-root .panel{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+#mr-root .panel h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+#mr-root .panel table td, #mr-root .panel table th{padding:5px 6px}
+#mr-root .list{display:flex;flex-direction:column;gap:0}
+#mr-root .lscroll{max-height:300px;overflow-y:auto;padding-right:6px;scrollbar-gutter:stable}
+#mr-root .li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:6px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+#mr-root .li:last-child{border-bottom:0}
+#mr-root .li:hover .nm{color:var(--accent)}
+#mr-root .li .nm{font-weight:500}
+#mr-root .li .ds{font-size:11.5px;color:var(--ink-3)}
+#mr-root .li .vals{font-family:var(--font-mono);font-size:12px;text-align:right;white-space:nowrap}
+#mr-root .tag{font-family:var(--font-mono);font-size:10.5px;padding:0 5px;border-radius:3px;border:1px solid var(--rule);color:var(--ink-3);white-space:nowrap}
+#mr-root .tag.clear{border-color:var(--ink-2);color:var(--ink)}
+#mr-root .tag.below{border-color:var(--bad);color:var(--bad)}
+#mr-root .map svg{width:100%;height:auto;display:block}
+#mr-root .map text{fill:var(--ink-2);font-family:var(--font-body);font-size:11px}
+#mr-root .map .q{fill:var(--ink-3);font-size:11px}
+#mr-root .map .axis{stroke:var(--ink-3);stroke-width:1}
+#mr-root .map .grid{stroke:var(--rule);stroke-width:1}
+#mr-root .map .diag{stroke:var(--ink-3);stroke-width:1.2;stroke-dasharray:4 4}
+#mr-root .map circle{cursor:pointer}
+#mr-root .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink-2);align-items:center}
+#mr-root .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+#mr-root .ex{border:1px solid var(--rule);border-radius:6px;background:var(--panel);padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+#mr-root .ex pre{white-space:pre-wrap;word-break:break-word;margin:0;font-family:var(--font-mono);font-size:12px;line-height:1.45}
+#mr-root .ex .k{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+#mr-root .ex .ans{border-left:3px solid var(--c,var(--accent));padding:3px 8px;background:var(--panel-2);border-radius:0 4px 4px 0}
+#mr-root .bar{height:8px;background:var(--panel-2);border:1px solid var(--rule);border-radius:4px;overflow:hidden;min-width:60px}
+#mr-root .bar i{display:block;height:100%;background:var(--accent)}
+#mr-root .hidden{display:none!important}
+#mr-root .why{font-size:12.5px;color:var(--ink-2);max-width:90ch;margin:0}
+#mr-root details summary{cursor:pointer;color:var(--accent);font-size:13px}
+#mr-root .tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--ground);font-size:12px;padding:5px 8px;border-radius:4px;max-width:320px;z-index:50;display:none;line-height:1.35}
+@media (max-width:640px){ #mr-root .sticky{position:static} }
+#mr-root{display:flex;flex-direction:column;gap:34px}
+#mr-root .sticky{top:env(safe-area-inset-top,0px)}
+#mr-root .mr-h1{font-size:26px;font-weight:700}
+</style>
+<section id="report-sec" hidden>
+<div id="mr-root">
+<header>
+  <div class="eyebrow">FullSpectrum audio eval · per-model report</div>
+  <h2 class="mr-h1" id="mr-title">Model report</h2>
+  <p class="lede">Pick one model, a no-audio reference run or a baseline. The page breaks its results down by audio subdomain and level, by eval set, by properties of the questions, by answer habits and by failure modes, always next to the other models on the same sets or items. Scores are normalised: 0 = the naive baseline, 1 = a perfect score.</p>
+</header>
+
+<div class="sticky controls">
+  <label>Report for <select id="mr-run"></select></label>
+  <span class="controls" id="mr-plain-chips"></span>
+</div>
+
+<section id="mr-s-glance">
+  <div class="sec-head"><h2>At a glance</h2><p class="sub" id="mr-glance-sub"></p></div>
+  <div class="board" id="mr-cards"></div>
+  <div class="summary" id="mr-summary"></div>
+</section>
+
+<section id="mr-s-profile">
+  <div class="sec-head"><h2>Profile across subdomains and levels</h2>
+  <p class="sub" id="mr-profile-sub">Each row is the mean normalised score over the sets in that domain, subdomain or level. Dots are the eight models (larger dot with ring = the selected run, grey tick = median of the other models). Δ is the selected run minus that median. Click a row to filter the set lists below.</p></div>
+  <div class="controls"><span class="sub">Sort rows:</span><span id="mr-prof-sort"></span></div>
+  <div class="scroll"><table id="mr-profile"></table></div>
+  <div class="legend" id="mr-model-legend"></div>
+</section>
+
+<section id="mr-s-sets">
+  <div class="sec-head"><h2>Where it stands out and where it falls short</h2>
+  <p class="sub" id="mr-sets-sub"></p></div>
+  <div class="grid2">
+    <div class="panel map"><h3>Set map <span class="sub" id="mr-map-n"></span></h3><div id="mr-map"></div>
+      <div class="legend"><span><span class="sw" style="background:var(--hm-pos)"></span>ahead of the others' median by &gt; 0.1</span><span><span class="sw" style="background:var(--hm-neg)"></span>behind by &gt; 0.1</span><span><span class="sw" style="background:var(--ink-3)"></span>within 0.1, or both at or below baseline</span></div></div>
+    <div class="grid2" style="grid-template-columns:1fr">
+      <div class="panel"><h3>Relative strengths <span class="sub" id="mr-strong-n"></span></h3><div class="list lscroll" id="mr-strong"></div></div>
+      <div class="panel" id="mr-par-panel"><h3>On par with the others <span class="sub" id="mr-par-n"></span></h3><div class="list lscroll" id="mr-par"></div></div>
+      <div class="panel"><h3>Relative weaknesses <span class="sub" id="mr-weak-n"></span></h3><div class="list lscroll" id="mr-weak"></div></div>
+    </div>
+  </div>
+  <details id="mr-below-det"><summary id="mr-below-sum"></summary><div class="list" id="mr-below" style="margin-top:6px"></div></details>
+</section>
+
+<section id="mr-s-items">
+  <div class="sec-head"><h2>By question properties</h2>
+  <p class="sub" id="mr-items-sub">Closed-answer items only (multiple choice, yes/no, pick a recording, numbers within tolerance), pooled across sets. Each row compares the selected run with the mean of the other models <b>on the same items</b>, so a gap is not caused by which sets fall in the row. Dot = selected run, hollow dot = others' mean, grey tick = chance.</p></div>
+  <div class="grid3">
+    <div class="panel"><h3>Answer format</h3><div id="mr-p-forms"></div></div>
+    <div class="panel"><h3>Audio length</h3><div id="mr-p-dur"></div></div>
+    <div class="panel"><h3>Number of clips</h3><div id="mr-p-clips"></div></div>
+  </div>
+</section>
+
+<section id="mr-s-habits">
+  <div class="sec-head"><h2>Answer habits</h2>
+  <p class="sub">Systematic preferences in what the run answers, whatever the audio says. Large habits inflate or deflate scores on sets whose answers are unbalanced.</p></div>
+  <div class="grid2">
+    <div class="panel"><h3>Yes / no</h3><div id="mr-yn"></div></div>
+    <div class="panel"><h3>Multiple-choice position</h3><div id="mr-pos"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h3>Default answers <span class="sub" id="mr-dfl-n"></span></h3><p class="why">Sets where one answer is given to at least 60% of the items although the true answers are spread out (the most common true answer is at least 25 points rarer).</p><div class="scroll"><table id="mr-dfl"></table></div></div>
+    <div class="panel"><h3>Numeric estimates <span class="sub" id="mr-num-n"></span></h3><p class="why" id="mr-num-why"></p><div class="scroll"><table id="mr-num"></table></div></div>
+  </div>
+</section>
+
+<section id="mr-s-fail">
+  <div class="sec-head"><h2>Failure modes</h2>
+  <p class="sub">A failure is an answer the scorer could not read as an answer (it is scored as wrong or empty). Categories come from the scorer's reason text. "Hit the token cap" means the output ran to the 256-token limit, which usually signals a repetition loop.</p></div>
+  <div class="grid2">
+    <div class="panel"><h3>What goes wrong</h3><div id="mr-fcats"></div></div>
+    <div class="panel"><h3>Sets with the most failures <span class="sub" id="mr-ftop-n"></span></h3><div class="scroll"><table id="mr-ftop"></table></div></div>
+  </div>
+  <details><summary>Raw outputs, two per category</summary><div class="grid2" id="mr-fex" style="margin-top:8px"></div></details>
+</section>
+
+<section id="mr-s-audio">
+  <div class="sec-head"><h2>Does it use the audio?</h2>
+  <p class="sub" id="mr-audio-sub"></p></div>
+  <div class="grid2" id="mr-audio"></div>
+</section>
+
+<section id="mr-s-ex">
+  <div class="sec-head"><h2>Example items</h2>
+  <p class="sub" id="mr-ex-sub"></p></div>
+  <h3>Gets right where most others miss</h3><div class="grid2" id="mr-shine"></div>
+  <h3>Misses where most others get it right</h3><div class="grid2" id="mr-stumble"></div>
+</section>
+
+<section id="mr-s-all">
+  <div class="sec-head"><h2>All sets</h2>
+  <p class="sub" id="mr-all-sub">Click a column header to sort. ± is the 95% bootstrap interval over items (shown where the headline is an item mean or an error rate). Place is among the eight models.</p></div>
+  <div class="controls"><input type="search" id="mr-q" placeholder="Filter sets…" aria-label="Filter sets"><span class="sub" id="mr-all-n"></span></div>
+  <div class="scroll"><table id="mr-all"></table></div>
+</section>
+<p class="sub" id="mr-foot"></p>
+<div class="tip" id="mr-tip"></div>
+</div>
+</section>
+<script id="mr-data" type="application/json">/*MR_DATA*/null</script>
+<script>
+function initModelReport(SRC){
+  'use strict';
+  // a private copy: the report adds pseudo results (references, baselines) to each set's res
+  var D = JSON.parse(JSON.stringify({built: SRC.built, models: SRC.models, refs: SRC.refs, external: SRC.external,
+    sets: SRC.sets.map(function(s){ var t = {}; for (var k in s) if (k !== 'examples') t[k] = s[k];
+      t.res = {}; for (var m in s.res) if (m.indexOf('|') < 0){ var r = {}; for (var q in s.res[m]) if (q !== 'metrics') r[q] = s.res[m][q]; t.res[m] = r; }
+      return t; })}));
+  var MR = JSON.parse(document.getElementById('mr-data').textContent);
+  function el(tag, attrs, kids){
+    var e = document.createElement(tag);
+    if (attrs) for (var k in attrs){ if (attrs[k] == null) continue; if (k === 'text') e.textContent = attrs[k]; else if (k === 'cls') e.className = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function(c){ if (c != null) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return e;
+  }
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function sv(tag, attrs, kids){
+    var e = document.createElementNS(SVGNS, tag);
+    for (var k in (attrs || {})){ if (attrs[k] == null) continue; if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function(c){ if (c) e.appendChild(c); });
+    return e;
+  }
+  function $(id){ return document.getElementById('mr-' + id); }
+  function clear(id){ var e = $(id); e.textContent = ''; return e; }
+  function f2(v){ return v == null || isNaN(v) ? '—' : v.toFixed(2); }
+  function f3(v){ return v == null || isNaN(v) ? '—' : v.toFixed(3); }
+  function sgn(v, d){ return v == null || isNaN(v) ? '—' : (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(d == null ? 2 : d); }
+  function pct(v, d){ return v == null || isNaN(v) ? '—' : (100 * v).toFixed(d == null ? 0 : d) + '%'; }
+  function fmt(v){ if (v == null) return '—'; var a = Math.abs(v); return a >= 100 ? v.toFixed(1) : a >= 10 ? v.toFixed(2) : v.toFixed(3); }
+  function median(a){ a = a.filter(function(x){ return x != null && !isNaN(x); }).sort(function(x, y){ return x - y; }); if (!a.length) return null; var h = a.length >> 1; return a.length % 2 ? a[h] : (a[h - 1] + a[h]) / 2; }
+  function mean(a){ a = a.filter(function(x){ return x != null && !isNaN(x); }); return a.length ? a.reduce(function(x, y){ return x + y; }, 0) / a.length : null; }
+  function hmStyle(t){ if (t == null || isNaN(t)) return null; t = Math.max(-1, Math.min(1, t)); var p = Math.round(Math.abs(t) * 55);
+    return p < 2 ? null : 'background:color-mix(in srgb, var(' + (t < 0 ? '--hm-neg' : '--hm-pos') + ') ' + p + '%, var(--panel))'; }
+  var tip = $('tip');
+  function showTip(ev, text){ tip.textContent = text; tip.style.display = 'block'; var x = Math.min(ev.clientX + 12, window.innerWidth - 330); tip.style.left = Math.max(4, x) + 'px'; tip.style.top = (ev.clientY + 14) + 'px'; }
+  function hideTip(){ tip.style.display = 'none'; }
+  function hover(node, text){ node.addEventListener('mousemove', function(e){ showTip(e, text); }); node.addEventListener('mouseleave', hideTip); node.appendChild(sv('title', {text: text})); }
+
+  // ---------------------------------------------------------------- runs
+  var MAIN = D.models.map(function(m){ return m.id; });
+  var NM = MAIN.length, NMW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'][NM] || String(NM);
+  function setStatic(){ ['profile-sub', 'all-sub'].forEach(function(x){ var e = $(x); if (e) e.textContent = e.textContent.replace(/eight models/g, NMW + ' models'); }); }
+  var LABEL = {}, COLOR = {};
+  D.models.forEach(function(m, i){ LABEL[m.id] = m.label; COLOR[m.id] = 'var(--m' + i + ')'; });
+  var RUNS = D.models.map(function(m){ return {id: m.id, label: m.label, kind: 'model', notes: m.notes}; });
+  var REFDESC = {gemma_text: 'Gemma-3-12B-it reads only the question text (no audio at all). All 315 sets: every item of the closed-answer and numeric sets, the first 100 items of the open-ended sets.',
+                 qwen_silent: 'Qwen2.5-Omni given 30 s of digital silence in place of every clip. All 315 sets (open-ended sets: first 100 items).',
+                 kimi_silent: 'Kimi-Audio given 30 s of digital silence in place of every clip. All 315 sets (open-ended sets: first 100 items).'};
+  Object.keys(D.refs || {}).forEach(function(k){ RUNS.push({id: 'ref:' + k, label: D.refs[k].label, kind: 'ref', notes: REFDESC[k] || '', ref: k}); LABEL['ref:' + k] = D.refs[k].label; COLOR['ref:' + k] = 'var(--ink)'; });
+  RUNS.push({id: 'base:maj', label: 'Majority-class guess', kind: 'base', notes: 'Always gives the set’s most frequent true answer (computed on the eval set itself, so an upper bound for a prior-only guesser). Defined for closed-answer sets.'});
+  RUNS.push({id: 'base:naive', label: 'Naive baseline', kind: 'naive', notes: 'The per-set no-audio reference that anchors the normalised score at 0: random option, empty output, shuffled gold, constant median, etc. (baselines/BASELINES.md).'});
+  LABEL['base:maj'] = 'Majority guess'; COLOR['base:maj'] = 'var(--ink)'; LABEL['base:naive'] = 'Naive baseline'; COLOR['base:naive'] = 'var(--ink)';
+  // pseudo results so FSAgg.normScore works on every run
+  D.sets.forEach(function(s){
+    Object.keys(D.refs || {}).forEach(function(k){ var r = D.refs[k].sets[s.key]; if (r) s.res['ref:' + k] = {hl: r.hl, n: r.n, fail: r.fail}; });
+    if (s.base && s.base.maj != null) s.res['base:maj'] = {hl: s.base.maj};
+    if (s.base && s.base.v != null) s.res['base:naive'] = {hl: s.base.v, hl2: s.base.v2};
+  });
+  var BYKEY = {}; D.sets.forEach(function(s){ BYKEY[s.key] = s; });
+
+  var state = {run: MAIN[0], grp: 'domsub', plain: false, sort: 'order', group: null, q: '', sortCol: 'd', sortDir: -1};
+  function tok(id){ return id.replace(/[^A-Za-z0-9._~-]/g, '-'); }
+  function fromHash(){ var h = (location.hash || '').slice(1); if (h.indexOf('report-') !== 0) return null; h = h.slice(7);
+    var r = null; RUNS.forEach(function(x){ if (tok(x.id) === h) r = x.id; }); return r; }
+  var h0 = fromHash(); if (h0) state.run = h0;
+  try { var sv0 = localStorage.getItem('fsd-report-run'); if (!h0 && sv0 && RUNS.some(function(r){ return r.id === sv0; })) state.run = sv0; } catch(e){}
+  function runOf(id){ var r = null; RUNS.forEach(function(x){ if (x.id === id) r = x; }); return r; }
+  function O(){ return {plain: state.plain}; }
+  function ns(s, id){ return FSAgg.normScore(s, id, O()); }
+  function val(s, id){ return FSAgg.value(s, id, O()); }
+  function nsOf(s, v){ // NS for an arbitrary value on set s
+    if (v == null) return null; var b = FSAgg.baseline(s, O()), c = FSAgg.ceiling(s, O()); if (b == null) return null;
+    var d = c - b; if (s.hib ? d <= 1e-12 : d >= -1e-12) return null; return Math.max(-1, (v - b) / d); }
+  function atOrBelow(v, b, hib){ var t = 0.1 * Math.abs(b) + 1e-12; return hib ? v <= b + t : v >= b - t; }
+  function others(id){ return MAIN.filter(function(m){ return m !== id; }); }
+  function aggSets(){ return D.sets.filter(function(s){ return !s.floor; }); }
+  function fieldMed(s, id){ return median(others(id).map(function(m){ return ns(s, m); })); }
+  function place(s, id){ var x = ns(s, id); if (x == null) return null; return 1 + others(id).filter(function(m){ var y = ns(s, m); return y != null && y > x + 1e-9; }).length; }
+  function setName(s){ return s.task.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/_/g, ' '); }
+  function nsHalf(s, id){ // 95% half-width in NS units
+    var run = MR.runs[id]; if (!run || state.plain) return null; var h = run.ci[s.key]; if (h == null) return null;
+    var b = FSAgg.baseline(s, O()), c = FSAgg.ceiling(s, O()); if (b == null || Math.abs(c - b) < 1e-12) return null; return h / Math.abs(c - b); }
+
+  // ---------------------------------------------------------------- grouping (as the scorecard, plus speech language)
+  var DOMS = [['speech', 'Speech'], ['environmental', 'Environmental sounds'], ['music', 'Music']];
+  var LVS = [['low', 'Low (perceptual)'], ['mid', 'Mid (recognition)'], ['high', 'High (reasoning)']];
+  var SUBS = {speech:[['linguistic','Linguistic content'],['paralinguistic','Paralinguistic'],['speaker','Speaker'],['conversation','Conversation'],['signal','Signal & quality'],['in-mixture','In a mixture']],
+              environmental:[['sound-events','Sound events'],['vocalisations','Vocalisations'],['acoustic-environment','Acoustic environment'],['spatial','Spatial'],['signal','Signal & psychoacoustics']],
+              music:[['theory','Theory'],['instrumentation','Instrumentation'],['style-mood','Style & mood'],['singing','Singing'],['signal','Signal & quality'],['in-mixture','In a mixture']]};
+  function has(a, x){ return (a || []).indexOf(x) >= 0; }
+  function lvOf(s, sub){ return (s.lvsub && s.lvsub[sub]) || s.lv || []; }
+  var LANGS = [['English', 'English'], ['Mandarin', 'Mandarin'], ['Code-switched', 'Code-switched (Mandarin–English and others)'], ['Multilingual', 'Multilingual (FLEURS, cross-lingual matching)'], ['other', 'Other single language (German, Spanish, Italian)']];
+  function langOf(s){ var l = MR.lang[s.key]; return l == null ? null : (['German', 'Spanish', 'Italian'].indexOf(l) >= 0 ? 'other' : l); }
+  function rowDefs(){
+    var out = [];
+    if (state.grp === 'lang'){
+      LANGS.forEach(function(l){ out.push({key:'lg:' + l[0], name:l[1], test:function(s){ return langOf(s) === l[0]; }}); });
+      out.push({key:'lg:none', name:'No speech domain', test:function(s){ return langOf(s) == null; }});
+      return out;
+    }
+    if (state.grp === 'domsub'){
+      DOMS.forEach(function(d){
+        out.push({key:'d:' + d[0], name:d[1], cls:'top', test:function(s){ return has(s.dom, d[0]); }});
+        SUBS[d[0]].forEach(function(sb){
+          var id = d[0] + '/' + sb[0];
+          out.push({key:'s:' + id, name:sb[1], full:d[1] + ' · ' + sb[1], cls:'subrow', test:function(s){ return has(s.sub, id); }});
+          LVS.forEach(function(l){ out.push({key:'sl:' + id + ':' + l[0], name:l[1], full:d[1] + ' · ' + sb[1] + ' · ' + l[1], cls:'subsub', test:function(s){ return has(s.sub, id) && has(lvOf(s, id), l[0]); }}); });
+        });
+      });
+      LVS.forEach(function(l){ out.push({key:'l:' + l[0], name:'All domains · ' + l[1], cls:'top', test:function(s){ return has(s.lv, l[0]); }}); });
+      return out;
+    }
+    if (state.grp === 'domlev'){
+      DOMS.forEach(function(d){
+        out.push({key:'d:' + d[0], name:d[1], cls:'top', test:function(s){ return has(s.dom, d[0]); }});
+        LVS.forEach(function(l){ out.push({key:'dl:' + d[0] + ':' + l[0], name:l[1], full:d[1] + ' · ' + l[1], cls:'subrow', test:function(s){ return has(s.dom, d[0]) && has(s.lv, l[0]); }}); });
+      });
+      LVS.forEach(function(l){ out.push({key:'l:' + l[0], name:'All domains · ' + l[1], test:function(s){ return has(s.lv, l[0]); }}); });
+      return out;
+    }
+    var fams = Array.from(new Set(D.sets.map(function(s){ return s.family; }))).sort();
+    return fams.map(function(f){ return {key:'f:' + f, name:f, test:function(s){ return s.family === f; }}; });
+  }
+  function groupFilter(){ if (!state.group) return null; var r = null; rowDefs().forEach(function(x){ if (x.key === state.group) r = x; }); return r; }
+
+  // ---------------------------------------------------------------- controls
+  var sel = $('run');
+  [['model', 'Models'], ['ref', 'No-audio reference runs'], ['base', 'Baselines'], ['naive', null]].forEach(function(g){
+    var rs = RUNS.filter(function(r){ return r.kind === g[0]; }); if (!rs.length) return;
+    var parent = sel;
+    if (g[1]){ parent = el('optgroup', {label: g[1]}); sel.appendChild(parent); } else parent = sel.lastChild;
+    rs.forEach(function(r){ parent.appendChild(el('option', {value: r.id, text: r.label})); });
+  });
+  sel.value = state.run;
+  sel.addEventListener('change', function(){ setRun(sel.value); });
+  function setRun(id){ state.run = id; sel.value = id; try { history.replaceState(null, '', '#report-' + tok(id)); } catch(e){}
+    try { localStorage.setItem('fsd-report-run', id); } catch(e){} render(); }
+  function chips(id, opts, key, title){
+    var box = clear(id); if (title) box.appendChild(el('span', {cls:'sub', text:title}));
+    opts.forEach(function(o){ var b = el('button', {cls:'chip', type:'button', 'aria-pressed': String(state[key] === o[0]), text:o[1], title:o[2]});
+      b.addEventListener('click', function(){ state[key] = o[0]; if (key === 'grp') state.group = null; drawChips(); render(); }); box.appendChild(b); });
+  }
+  function drawChips(){
+    chips('plain-chips', [[false, 'PC-WER'], [true, 'WER']], 'plain', 'ASR sets by');
+    chips('prof-sort', [['order', 'Default order'], ['delta', 'By Δ vs others'], ['ns', 'By score']], 'sort');
+  }
+
+  // ---------------------------------------------------------------- per-run set table (computed once per render)
+  function rows(id){
+    var out = [];
+    aggSets().forEach(function(s){
+      var x = ns(s, id); if (x == null) return;
+      var fm = fieldMed(s, id), hw = nsHalf(s, id), v = val(s, id), b = FSAgg.baseline(s, O());
+      // dp: the gap counted above the baseline only (below-baseline scores count as 0), used for the strength/weakness lists
+      var fp = median(others(id).map(function(m){ var y = ns(s, m); return y == null ? null : Math.max(0, y); }));
+      out.push({s: s, ns: x, v: v, fm: fm, d: fm == null ? null : x - fm, dp: fp == null ? null : Math.max(0, x) - fp, fp: fp, pl: place(s, id), hw: hw,
+                clear: (fm != null && hw != null) ? Math.abs(x - fm) > hw : null,
+                below: (v != null && b != null && s.base) ? atOrBelow(v, b, s.hib) : null});
+    });
+    return out;
+  }
+
+  // ---------------------------------------------------------------- sections
+  function render(){
+    var run = runOf(state.run), id = run.id, kind = run.kind;
+    $('title').textContent = run.label;
+    var R = kind === 'naive' ? [] : rows(id);
+    var gf = groupFilter();
+    drawGlance(run, R);
+    drawProfile(run);
+    drawSets(run, R.filter(function(r){ return !gf || gf.test(r.s); }), gf);
+    var mr = MR.runs[id];
+    ['s-items', 's-habits', 's-fail', 's-ex'].forEach(function(x){ $(x).classList.toggle('hidden', !mr); });
+    if (mr){ drawItems(run, mr); drawHabits(run, mr); drawFail(run, mr); drawExamples(run, mr); }
+    drawAudio(run, R);
+    drawAll(run, R, gf);
+    $('foot').textContent = 'Scorecard data built ' + D.built + ' · per-item summaries built ' + MR.built + '.';
+  }
+
+  function card(lbl, big, ctx, c, bigCls){ return el('div', {cls:'card', style: c ? '--c:' + c : null}, [el('div', {cls:'lbl', text:lbl}), el('div', {cls:bigCls || 'big', text:big}), ctx ? el('div', {cls:'ctx', text:ctx}) : null]); }
+
+  function drawGlance(run, R){
+    var id = run.id, box = clear('cards'), sm = clear('summary');
+    $('glance-sub').textContent = run.notes || '';
+    if (run.kind === 'naive'){ glanceNaive(box, sm); return; }
+    var sets = R.map(function(r){ return r.s; });
+    // overall NS on this run's sets, and every model's NS on the same sets
+    var mine = mean(R.map(function(r){ return r.ns; }));
+    var allM = MAIN.map(function(m){ return {m: m, v: mean(sets.map(function(s){ return ns(s, m); }))}; });
+    var pl = 1 + allM.filter(function(x){ return x.m !== id && x.v != null && x.v > mine + 1e-9; }).length;
+    var nb = R.filter(function(r){ return r.below === false; }).length, nbb = R.filter(function(r){ return r.below != null; }).length;
+    var near = R.filter(function(r){ var best = Math.max.apply(null, MAIN.map(function(m){ var y = ns(r.s, m); return y == null ? -9 : y; }).concat([r.ns])); return r.ns >= best - 0.05; }).length;
+    var wins = R.filter(function(r){ var o = others(run.kind === 'model' ? id : '__').map(function(m){ return ns(r.s, m); }).filter(function(y){ return y != null; }).map(function(y){ return Math.max(0, y); }); return o.length && r.ns > Math.max.apply(null, o) + 0.05; });
+    box.appendChild(card('Normalised score', f3(mine), 'place ' + pl + ' of ' + (run.kind === 'model' ? MAIN.length : MAIN.length + 1) + ' on these ' + R.length + ' sets', COLOR[id]));
+    box.appendChild(card('Above the naive baseline', pct(nbb ? nb / nbb : null), nb + ' of ' + nbb + ' sets (more than 10% better)'));
+    box.appendChild(card('Near the best', pct(R.length ? near / R.length : null), near + ' sets within 0.05 of the best model'));
+    box.appendChild(card('Clear wins', String(wins.length), 'sets where it beats every ' + (run.kind === 'model' ? 'other ' : '') + 'model by > 0.05 above the baseline'));
+    var mr = MR.runs[id];
+    if (mr) box.appendChild(card('Unreadable answers', pct(mr.fail.rate, 1), 'others’ median ' + pct(mr.fail.field_rate, 1) + ' of items'));
+    // published benchmarks
+    var ext = D.external[id];
+    if (ext){
+      var bs = Object.keys(ext).filter(function(b){ return ext[b] && ext[b].value != null; });
+      if (bs.length){ var cb = card('Published benchmarks', bs.map(function(b){ return b + ' ' + ext[b].value.toFixed(1); }).join(' · '), 'as reported by others; see the scorecard for splits', null, 'big small'); box.appendChild(cb); }
+    }
+    // plain-language summary
+    var items = [];
+    var gs = groupStats(run).filter(function(g){ return g.n >= 3 && g.d != null; });
+    var top = gs.slice().sort(function(a, b){ return b.d - a.d; }).slice(0, 3), bot = gs.slice().sort(function(a, b){ return a.d - b.d; }).filter(function(g){ return top.indexOf(g) < 0; }).slice(0, 3);
+    var gname = {family:'task families', domlev:'domain/level groups', domsub:'subdomain groups', lang:'speech-language groups'}[state.grp];
+    var vs = run.kind === 'model' ? 'the other models’ median' : 'the models’ median';
+    if (top.length) items.push(el('li', null, [el('b', {text:'Best ' + gname + ' relative to ' + vs + ': '}), top.map(function(g){ return g.full + ' (' + sgn(g.d) + ')'; }).join(', ') + '.']));
+    if (bot.length) items.push(el('li', null, [el('b', {text:'Worst relative to ' + vs + ': '}), bot.map(function(g){ return g.full + ' (' + sgn(g.d) + ')'; }).join(', ') + '.']));
+    if (wins.length) items.push(el('li', null, [el('b', {text:'Clear wins: '}), wins.sort(function(a, b){ return b.dp - a.dp; }).slice(0, 4).map(function(r){ return r.s.dataset + ' ' + setName(r.s); }).join(', ') + (wins.length > 4 ? ' and ' + (wins.length - 4) + ' more.' : '.')]));
+    if (mr){
+      var yn = mr.yn; if (yn.yes_rate != null && Math.abs(yn.yes_rate - yn.gold_yes) >= 0.07)
+        items.push(el('li', null, [el('b', {text:'Habit: '}), 'answers “' + (yn.yes_rate > yn.gold_yes ? 'yes' : 'no') + '” too often (' + pct(yn.yes_rate) + ' yes vs ' + pct(yn.gold_yes) + ' in the gold answers); ' + mr.defaults.length + ' sets get one default answer for most items.']));
+      if (mr.fail.rate > 2 * mr.fail.field_rate && mr.fail.rate > 0.01){
+        var cats = Object.keys(mr.fail.cats).sort(function(a, b){ return mr.fail.cats[b] - mr.fail.cats[a]; });
+        items.push(el('li', null, [el('b', {text:'Format: '}), pct(mr.fail.rate, 1) + ' of answers are unreadable (others’ median ' + pct(mr.fail.field_rate, 1) + '), mostly ' + FCAT[cats[0]].toLowerCase() + '.']));
+      }
+      var dr = mr.dur.filter(function(x){ return x.n >= 1000; });
+      if (dr.length >= 3){ var a0 = dr[0].acc - dr[0].field, a1 = mean(dr.slice(-3).map(function(x){ return x.acc - x.field; }));
+        if (Math.abs(a1 - a0) >= 0.05) items.push(el('li', null, [el('b', {text:'Audio length: '}), 'its gap to the other models ' + (a1 > a0 ? 'grows' : 'shrinks') + ' on longer audio (' + sgn(a0) + ' on clips under 5 s, ' + sgn(a1) + ' on the three longest bins, same items).'])); }
+    }
+    if (!items.length) items.push(el('li', {text:'No standout pattern.'}));
+    sm.appendChild(el('ul', null, items));
+  }
+  function glanceNaive(box, sm){
+    var S = aggSets().filter(function(s){ return s.base && s.base.v != null; });
+    var meth = {}; S.forEach(function(s){ meth[s.base.method] = (meth[s.base.method] || 0) + 1; });
+    var hard = S.filter(function(s){ var v = FSAgg.baseline(s, O()); return MAIN.filter(function(m){ var x = val(s, m); return x != null && atOrBelow(x, v, s.hib); }).length >= Math.ceil(NM / 2); });
+    var none = S.filter(function(s){ var v = FSAgg.baseline(s, O()); return MAIN.every(function(m){ var x = val(s, m); return x == null || !atOrBelow(x, v, s.hib); }); });
+    box.appendChild(card('Sets with a baseline', String(S.length), 'every one scored through the real scorer'));
+    box.appendChild(card('Half the models or more at/below it', String(hard.length), 'sets where ≥ ' + Math.ceil(NM / 2) + ' of ' + NM + ' models are within 10% of it or worse'));
+    box.appendChild(card('Every model beats it', String(none.length), 'sets'));
+    var mx = Object.keys(meth).sort(function(a, b){ return meth[b] - meth[a]; });
+    sm.appendChild(el('ul', null, [el('li', null, [el('b', {text:'Methods: '}), mx.map(function(m){ return m.replace(/_/g, ' ') + ' ' + meth[m]; }).join(', ') + '.']),
+      el('li', {text:'The naive baseline is the zero point of the normalised score, so this report shows how the models stand against it per group and which sets it is hardest to beat on. The majority-class guess (selectable above) shows how far a prior-only guesser gets.'})]));
+  }
+
+  // group means: this run and every model on the same sets (sets where this run has a value)
+  function groupStats(run){
+    var id = run.id, out = [];
+    rowDefs().forEach(function(g){
+      var S = aggSets().filter(function(s){ return g.test(s) && (run.kind === 'naive' || ns(s, id) != null); });
+      if (!S.length){ out.push({g: g, full: g.full || g.name, n: 0}); return; }
+      var per = {}; MAIN.forEach(function(m){ per[m] = mean(S.map(function(s){ return ns(s, m); })); });
+      var mine = run.kind === 'naive' ? 0 : mean(S.map(function(s){ return ns(s, id); }));
+      var oth = others(run.kind === 'model' ? id : '__').map(function(m){ return per[m]; });
+      var fm = median(oth);
+      var pl = 1 + oth.filter(function(x){ return x != null && x > mine + 1e-9; }).length;
+      var above = mean(S.map(function(s){ var b = FSAgg.baseline(s, O()); return MAIN.filter(function(m){ var v = val(s, m); return v != null && b != null && !atOrBelow(v, b, s.hib); }).length; }));
+      out.push({g: g, full: g.full || g.name, n: S.length, per: per, mine: mine, fm: fm, d: mine - fm, pl: pl, above: above});
+    });
+    return out;
+  }
+  var XMIN = -0.5, XMAX = 1;
+  function strip(gs, run){
+    var W = 300, H = 24, pad = 7;
+    function X(v){ return pad + (Math.max(XMIN, Math.min(XMAX, v)) - XMIN) / (XMAX - XMIN) * (W - 2 * pad); }
+    var s = sv('svg', {viewBox:'0 0 ' + W + ' ' + H, preserveAspectRatio:'none', role:'img', 'aria-label': 'Scores of the ' + NMW + ' models'});
+    s.appendChild(sv('line', {x1:pad, x2:W - pad, y1:H / 2, y2:H / 2, stroke:'var(--rule)', 'stroke-width':1}));
+    s.appendChild(sv('line', {x1:X(0), x2:X(0), y1:3, y2:H - 3, stroke:'var(--ink-3)', 'stroke-width':1, 'stroke-dasharray':'2 2'}));
+    if (gs.fm != null && run.kind !== 'naive') s.appendChild(sv('line', {x1:X(gs.fm), x2:X(gs.fm), y1:4, y2:H - 4, stroke:'var(--ink-3)', 'stroke-width':2}));
+    MAIN.forEach(function(m){ if (m === run.id || gs.per[m] == null) return; var c = sv('circle', {cx:X(gs.per[m]), cy:H / 2, r:3.6, fill:COLOR[m], 'fill-opacity':0.55}); hover(c, LABEL[m] + ': ' + f3(gs.per[m])); s.appendChild(c); });
+    if (run.kind !== 'naive' && gs.mine != null){ var c = sv('circle', {cx:X(gs.mine), cy:H / 2, r:6, fill:COLOR[run.id], stroke:'var(--panel)', 'stroke-width':2}); hover(c, run.label + ': ' + f3(gs.mine)); s.appendChild(c); }
+    return s;
+  }
+  function drawProfile(run){
+    var t = clear('profile');
+    var naive = run.kind === 'naive';
+    t.appendChild(el('thead', null, [el('tr', null, [el('th', {text: {family:'Task family', domlev:'Domain · level', domsub:'Domain · subdomain · level', lang:'Speech language'}[state.grp]}), el('th', {cls:'v', text:'Sets'}),
+      el('th', {text:'All models (−' + Math.abs(XMIN) + ' … 0 … 1)'}), el('th', {cls:'v', text: naive ? 'Models above baseline' : 'Score'}), el('th', {cls:'v', text: naive ? 'Models’ median' : 'Δ vs others'}), el('th', {cls:'v', text: naive ? '' : 'Place'})])]));
+    var gs = groupStats(run);
+    if (state.sort !== 'order') gs = gs.filter(function(g){ return g.n; }).sort(function(a, b){ return state.sort === 'delta' ? (b.d - a.d) : (b.mine - a.mine); });
+    var tb = el('tbody');
+    gs.forEach(function(g){
+      var tr = el('tr', {cls:'grp ' + (state.sort === 'order' ? (g.g.cls || '') : '') + (state.group === g.g.key ? ' on' : '')});
+      tr.appendChild(el('td', {text: state.sort === 'order' ? g.g.name : g.full}));
+      tr.appendChild(el('td', {cls:'v', text:String(g.n)}));
+      if (!g.n){ tr.appendChild(el('td', {colspan:4, cls:'muted', text:'no sets'})); tb.appendChild(tr); return; }
+      var td = el('td', {cls:'strip'}); td.appendChild(strip(g, run)); tr.appendChild(td);
+      if (naive){
+        tr.appendChild(el('td', {cls:'v', text: g.above.toFixed(1) + ' / ' + NM}));
+        tr.appendChild(el('td', {cls:'v', style:hmStyle(g.fm), text:f2(g.fm)}));
+        tr.appendChild(el('td'));
+      } else {
+        tr.appendChild(el('td', {cls:'v', style:hmStyle(g.mine), text:f2(g.mine)}));
+        tr.appendChild(el('td', {cls:'v', style:hmStyle(g.d == null ? null : g.d * 3), text:sgn(g.d)}));
+        tr.appendChild(el('td', {cls:'v', text:g.pl + ' / ' + (run.kind === 'model' ? NM : NM + 1)}));
+      }
+      tr.addEventListener('click', function(){ state.group = state.group === g.g.key ? null : g.g.key; render(); });
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb);
+    var lg = clear('model-legend');
+    MAIN.forEach(function(m){ lg.appendChild(el('span', null, [el('span', {cls:'sw', style:'background:' + COLOR[m] + (m === run.id ? '' : ';opacity:.6')}), LABEL[m]])); });
+    if (run.kind !== 'model' && run.kind !== 'naive') lg.appendChild(el('span', null, [el('span', {cls:'sw', style:'background:var(--ink)'}), run.label + ' (selected)']));
+    $('profile-sub').textContent = naive ? 'Each row shows the ' + NMW + ' models’ mean normalised score over the sets in that group (the naive baseline is 0, the dashed line), and on average how many of the ' + NMW + ' beat it by more than 10%. Click a row to filter the lists below.' :
+      'Each row is the mean normalised score over the sets in that group' + (run.kind === 'model' ? '' : ' that this run covers') + '. Dots are the ' + NMW + ' models (large dot with ring = the selected run, grey bar = median of the other models, dashed line = naive baseline). Δ = selected run minus that median. A set tagged with several groups counts in each. Click a row to filter the lists below.';
+  }
+
+  function setLi(r, mode){
+    var s = r.s;
+    var kids = [el('div', null, [el('div', {cls:'nm', text:setName(s)}), el('div', {cls:'ds', text:s.dataset + ' · ' + s.headline + (s.hib ? ' ↑' : ' ↓')})]),
+      el('div', {cls:'vals'}, [mode === 'below' ? el('div', {text:'value ' + fmt(r.v) + ' vs baseline ' + fmt(FSAgg.baseline(s, O()))}) : el('div', {text: f2(r.ns) + ' vs ' + f2(r.fm) + '  ' + sgn(r.dp)}),
+        el('div', null, [el('span', {cls:'tag', text:'place ' + r.pl}), ' ', r.clear == null ? el('span', {cls:'tag', text:'no CI'}) : el('span', {cls:'tag' + (r.clear ? ' clear' : ''), text: r.clear ? 'beyond noise' : 'within noise'}), r.below && mode !== 'below' ? el('span', {cls:'tag below', text:'≤ baseline'}) : null])])];
+    var d = el('div', {cls:'li', title:'Show in the All sets table'}, kids);
+    d.addEventListener('click', function(){ $('q').value = s.key; state.q = s.key; drawAll(runOf(state.run), rows(state.run), groupFilter()); $('s-all').scrollIntoView({behavior:'smooth'}); });
+    return d;
+  }
+  function drawSets(run, R, gf){
+    var naive = run.kind === 'naive';
+    $('sets-sub').textContent = (gf ? 'Filtered to ' + (gf.full || gf.name) + ' (click the row again to clear). ' : '') + (naive ?
+      'For the naive baseline: the sets where it is hardest to beat (most models within 10% of it or below).' :
+      'Each dot is one eval set: across = the median normalised score of the other models, up = this run; above the diagonal = better than the field on that set. Colours and the two lists count a below-baseline score as 0, so being “less wrong” than the others when everyone is below the baseline is not a strength (such sets are in the list under the two lists). The three lists split the sets by that gap (more than 0.1 ahead, within 0.1, more than 0.1 behind) and scroll. List rows: this run vs the others’ median, then the gap. “Beyond noise” = the others’ median lies outside this run’s 95% bootstrap interval for the set.');
+    var mapBox = clear('map'), st = clear('strong'), wk = clear('weak'), par = clear('par'), bl = clear('below');
+    $('par-panel').classList.toggle('hidden', naive);
+    ['strong-n', 'par-n', 'weak-n'].forEach(function(x){ $(x).textContent = ''; });
+    mapBox.parentNode.classList.toggle('hidden', naive);
+    $('below-det').classList.toggle('hidden', naive);
+    if (naive){
+      var S = aggSets().filter(function(s){ return s.base && s.base.v != null && (!gf || gf.test(s)); }).map(function(s){
+        var b = FSAgg.baseline(s, O()); var k = MAIN.filter(function(m){ var x = val(s, m); return x != null && atOrBelow(x, b, s.hib); }).length;
+        return {s: s, k: k, fm: median(MAIN.map(function(m){ return ns(s, m); }))}; }).sort(function(a, b){ return b.k - a.k || a.fm - b.fm; });
+      $('map-n').textContent = '';
+      $('strong-n').textContent = S.length + ' sets'; $('weak-n').textContent = S.length + ' sets';
+      S.forEach(function(x){ st.appendChild(el('div', {cls:'li'}, [el('div', null, [el('div', {cls:'nm', text:setName(x.s)}), el('div', {cls:'ds', text:x.s.dataset + ' · ' + (x.s.base.method || '').replace(/_/g, ' ')})]), el('div', {cls:'vals', text: x.k + ' of ' + NM + ' at/below · median ' + f2(x.fm)})])); });
+      S.slice().sort(function(a, b){ return b.fm - a.fm; }).forEach(function(x){ wk.appendChild(el('div', {cls:'li'}, [el('div', null, [el('div', {cls:'nm', text:setName(x.s)}), el('div', {cls:'ds', text:x.s.dataset})]), el('div', {cls:'vals', text:'median model ' + f2(x.fm)})])); });
+      st.parentNode.querySelector('h3').firstChild.textContent = 'Hardest to beat ';
+      wk.parentNode.querySelector('h3').firstChild.textContent = 'Beaten by the widest margin ';
+      return;
+    }
+    st.parentNode.querySelector('h3').firstChild.textContent = 'Relative strengths ';
+    wk.parentNode.querySelector('h3').firstChild.textContent = 'Relative weaknesses ';
+    // scatter
+    var W = 460, H = 400, L = 44, B = 36, T = 10, Rr = 12;
+    function X(v){ return L + (Math.max(-1, Math.min(1, v)) + 1) / 2 * (W - L - Rr); }
+    function Y(v){ return T + (1 - (Math.max(-1, Math.min(1, v)) + 1) / 2) * (H - T - B); }
+    var s = sv('svg', {viewBox:'0 0 ' + W + ' ' + H, role:'img', 'aria-label':'Scatter of this run against the other models per set'});
+    [-1, -0.5, 0, 0.5, 1].forEach(function(t){
+      s.appendChild(sv('line', {x1:X(t), x2:X(t), y1:T, y2:H - B, 'class': t === 0 ? 'axis' : 'grid'}));
+      s.appendChild(sv('line', {x1:L, x2:W - Rr, y1:Y(t), y2:Y(t), 'class': t === 0 ? 'axis' : 'grid'}));
+      s.appendChild(sv('text', {x:X(t), y:H - B + 14, 'text-anchor':'middle', text:String(t)}));
+      s.appendChild(sv('text', {x:L - 6, y:Y(t) + 4, 'text-anchor':'end', text:String(t)}));
+    });
+    s.appendChild(sv('line', {x1:X(-1), y1:Y(-1), x2:X(1), y2:Y(1), 'class':'diag'}));
+    s.appendChild(sv('text', {x:(L + W - Rr) / 2, y:H - 4, 'text-anchor':'middle', text:'others’ median normalised score'}));
+    s.appendChild(sv('text', {x:12, y:(T + H - B) / 2, 'text-anchor':'middle', transform:'rotate(-90 12 ' + (T + H - B) / 2 + ')', text:run.label + ' normalised score'}));
+    s.appendChild(sv('text', {x:X(-0.95), y:Y(0.92), 'class':'q', text:'its edge'}));
+    s.appendChild(sv('text', {x:X(0.95), y:Y(-0.9), 'class':'q', 'text-anchor':'end', text:'its gap'}));
+    s.appendChild(sv('text', {x:X(0.95), y:Y(0.92), 'class':'q', 'text-anchor':'end', text:'solved broadly'}));
+    s.appendChild(sv('text', {x:X(-0.95), y:Y(-0.9), 'class':'q', text:'hard for everyone'}));
+    R.filter(function(r){ return r.fm != null; }).forEach(function(r){
+      var c = r.dp > 0.1 ? 'var(--hm-pos)' : r.dp < -0.1 ? 'var(--hm-neg)' : 'var(--ink-3)';
+      var dot = sv('circle', {cx:X(r.fm), cy:Y(r.ns), r:4.2, fill:c, 'fill-opacity':0.85, stroke:'var(--panel)', 'stroke-width':1});
+      hover(dot, r.s.dataset + ' · ' + setName(r.s) + '\nthis run ' + f2(r.ns) + ', others’ median ' + f2(r.fm) + ' (' + sgn(r.d) + '), place ' + r.pl);
+      dot.addEventListener('click', function(){ hideTip(); $('q').value = r.s.key; state.q = r.s.key; drawAll(run, rows(run.id), groupFilter()); $('s-all').scrollIntoView({behavior:'smooth'}); });
+      s.appendChild(dot);
+    });
+    mapBox.appendChild(s);
+    $('map-n').textContent = R.length + ' sets · clipped to ±1';
+    // the same ±0.1 bands as the map colours: ahead by more than 0.1, within 0.1, behind by more than 0.1
+    var srt = R.filter(function(r){ return r.dp != null; }).sort(function(a, b){ return b.dp - a.dp || b.d - a.d; });
+    var sg = srt.filter(function(r){ return r.dp > 0.1; }), pr = srt.filter(function(r){ return Math.abs(r.dp) <= 0.1; }), wl = srt.filter(function(r){ return r.dp < -0.1; }).reverse();
+    sg.forEach(function(r){ st.appendChild(setLi(r)); });
+    pr.forEach(function(r){ par.appendChild(setLi(r)); });
+    wl.forEach(function(r){ wk.appendChild(setLi(r)); });
+    $('strong-n').textContent = sg.length + ' sets ahead of the others’ median by > 0.1';
+    $('par-n').textContent = pr.length + ' sets within 0.1';
+    $('weak-n').textContent = wl.length + ' sets behind by > 0.1';
+    if (!sg.length) st.appendChild(el('p', {cls:'muted', text:'No set more than 0.1 above the others’ median.'}));
+    if (!wl.length) wk.appendChild(el('p', {cls:'muted', text:'No set more than 0.1 below the others’ median.'}));
+    var below = R.filter(function(r){ return r.below; }).sort(function(a, b){ return a.ns - b.ns; });
+    $('below-sum').textContent = below.length + ' sets at or below the naive baseline (within 10% of it or worse)';
+    below.forEach(function(r){ bl.appendChild(setLi(r, 'below')); });
+  }
+
+  // dumbbell rows: [{b, n, sets, acc, field, chance}]
+  function dumbbell(boxId, rowsIn, run){
+    var box = clear(boxId);
+    if (!rowsIn.length){ box.appendChild(el('p', {cls:'muted', text:'Not enough items.'})); return; }
+    var t = el('table'), tb = el('tbody');
+    t.appendChild(el('thead', null, [el('tr', null, [el('th', {text:''}), el('th', {cls:'v', text:'Items'}), el('th', {text:'0 … accuracy … 1'}), el('th', {cls:'v', text:'Δ'})])]));
+    rowsIn.forEach(function(r){
+      var W = 200, H = 22, p = 6; function X(v){ return p + v * (W - 2 * p); }
+      var s = sv('svg', {viewBox:'0 0 ' + W + ' ' + H, preserveAspectRatio:'none'});
+      s.appendChild(sv('line', {x1:p, x2:W - p, y1:H / 2, y2:H / 2, stroke:'var(--rule)'}));
+      if (r.chance != null) s.appendChild(sv('line', {x1:X(r.chance), x2:X(r.chance), y1:4, y2:H - 4, stroke:'var(--ink-3)', 'stroke-width':2}));
+      s.appendChild(sv('line', {x1:X(r.field), x2:X(r.acc), y1:H / 2, y2:H / 2, stroke:'var(--ink-3)', 'stroke-width':2}));
+      var a = sv('circle', {cx:X(r.field), cy:H / 2, r:4, fill:'var(--panel)', stroke:'var(--ink-2)', 'stroke-width':1.5}); hover(a, 'Other models’ mean: ' + f3(r.field)); s.appendChild(a);
+      var b = sv('circle', {cx:X(r.acc), cy:H / 2, r:5, fill:COLOR[run.id], stroke:'var(--panel)', 'stroke-width':1.5}); hover(b, run.label + ': ' + f3(r.acc) + (r.chance != null ? ' (chance ' + f3(r.chance) + ')' : '')); s.appendChild(b);
+      var d = r.acc - r.field;
+      tb.appendChild(el('tr', null, [el('td', {text:r.b}), el('td', {cls:'v', text: r.n.toLocaleString() + ''}, [el('small', {text:r.sets + ' sets'})]), el('td', {cls:'dm'}, [s]), el('td', {cls:'v', style:hmStyle(d * 4), text:sgn(d)})]));
+    });
+    t.appendChild(tb); box.appendChild(el('div', {cls:'scroll', style:'border:0'}, [t]));
+  }
+  function drawItems(run, mr){
+    $('items-sub').innerHTML = '';
+    $('items-sub').appendChild(document.createTextNode('Closed-answer items only (' + mr.n_closed.toLocaleString() + ' items: multiple choice, yes/no, pick a recording, numbers within tolerance), pooled across sets; failures count as wrong. Each row compares the selected run with the mean of the ' + (MR.main.indexOf(run.id) >= 0 ? 'other ' + (MR.main.length - 1) : MR.main.length + ' full-set') + ' models on the same items, so a gap is not caused by which sets fall in the row. Filled dot = selected run, hollow dot = others’ mean, grey tick = chance.'));
+    dumbbell('p-forms', mr.forms, run);
+    dumbbell('p-dur', mr.dur.map(function(r){ return Object.assign({}, r, {chance: null}); }), run);
+    dumbbell('p-clips', mr.clips.map(function(r){ return Object.assign({}, r, {chance: null}); }), run);
+  }
+
+  function drawHabits(run, mr){
+    var yn = clear('yn'), y = mr.yn;
+    var t = el('table', null, [el('tbody', null, [
+      el('tr', null, [el('td', {text:'Says “yes”'}), el('td', {cls:'v', style:hmStyle(y.yes_rate == null ? null : (y.yes_rate - y.gold_yes) * 4), text:pct(y.yes_rate)}), el('td', {cls:'muted', text:'true answer yes: ' + pct(y.gold_yes) + ' · other models’ median ' + pct(y.field_yes_rate)})]),
+      el('tr', null, [el('td', {text:'Accuracy when the answer is yes'}), el('td', {cls:'v', text:f3(y.acc_yes)}), el('td', {rowspan:2, cls:'muted', text:'A gap between these two is the cost of the habit: a balanced model scores about the same on both.'})]),
+      el('tr', null, [el('td', {text:'Accuracy when the answer is no'}), el('td', {cls:'v', text:f3(y.acc_no)})]),
+      el('tr', null, [el('td', {text:'Items'}), el('td', {cls:'v', text:y.n.toLocaleString()}), el('td', {cls:'muted', text:(y.n - y.answered) + ' gave no yes/no verdict'})])])]);
+    yn.appendChild(t);
+    var pos = clear('pos');
+    var ks = Object.keys(mr.pos);
+    if (!ks.length){ pos.appendChild(el('p', {cls:'muted', text:'Too few items.'})); }
+    ks.forEach(function(k){
+      var p = mr.pos[k], L = []; for (var i = 0; i < +k; i++) L.push(String.fromCharCode(65 + i));
+      var tb = el('tbody');
+      tb.appendChild(el('tr', null, [el('td', {text:'Picked'})].concat(L.map(function(l, i){ var d = p.pick[i] - p.gold[i]; return el('td', {cls:'v', style:hmStyle(d * 6), text:pct(p.pick[i])}); }))));
+      tb.appendChild(el('tr', null, [el('td', {cls:'muted', text:'Correct answer'})].concat(L.map(function(l, i){ return el('td', {cls:'v muted', text:pct(p.gold[i])}); }))));
+      tb.appendChild(el('tr', null, [el('td', {text:'Accuracy when correct answer is here'})].concat(L.map(function(l, i){ return el('td', {cls:'v', text:f2(p.acc[i])}); }))));
+      pos.appendChild(el('div', {cls:'scroll', style:'border:0'}, [el('table', null, [el('thead', null, [el('tr', null, [el('th', {text: k + ' options · ' + p.n.toLocaleString() + ' items'})].concat(L.map(function(l){ return el('th', {cls:'v', text:l}); })))]), tb])]));
+    });
+    var dt = clear('dfl');
+    $('dfl-n').textContent = mr.defaults.length + ' sets';
+    dt.appendChild(el('thead', null, [el('tr', null, [el('th', {text:'Set'}), el('th', {text:'Answer'}), el('th', {cls:'v', text:'Given'}), el('th', {cls:'v', text:'True'})])]));
+    var tb2 = el('tbody');
+    mr.defaults.slice(0, 15).forEach(function(r){ var s = BYKEY[r.key];
+      tb2.appendChild(el('tr', null, [el('td', null, [el('div', {cls:'setn'}, [el('span', {text:setName(s)}), el('span', {cls:'ds', text:s.dataset})])]), el('td', {text:r.ans}), el('td', {cls:'v', text:pct(r.share)}), el('td', {cls:'v', text:pct(r.gold_share)}, [el('small', {text:'top ' + pct(r.gold_top)})])])); });
+    if (!mr.defaults.length) tb2.appendChild(el('tr', null, [el('td', {colspan:4, cls:'muted', text:'None.'})]));
+    dt.appendChild(tb2);
+    var nt = clear('num'), nums = mr.num.slice().sort(function(a, b){ return Math.abs(Math.log(b.med)) - Math.abs(Math.log(a.med)); });
+    var under = mr.num.filter(function(r){ return r.med < 0.9; }).length, over = mr.num.filter(function(r){ return r.med > 1.1; }).length;
+    $('num-n').textContent = mr.num.length + ' sets';
+    $('num-why').textContent = 'Number answers divided by the true value, per set (median over items). Under-estimates (median ratio below 0.9) in ' + under + ' sets, over-estimates (above 1.1) in ' + over + '. Largest deviations first.';
+    nt.appendChild(el('thead', null, [el('tr', null, [el('th', {text:'Set'}), el('th', {cls:'v', text:'Median ratio'}), el('th', {cls:'v', text:'Too high'}), el('th', {cls:'v', text:'Too low'})])]));
+    var tb3 = el('tbody');
+    nums.slice(0, 12).forEach(function(r){ var s = BYKEY[r.key];
+      tb3.appendChild(el('tr', null, [el('td', null, [el('div', {cls:'setn'}, [el('span', {text:setName(s)}), el('span', {cls:'ds', text:s.dataset})])]), el('td', {cls:'v', style:hmStyle(-Math.abs(Math.log(r.med)) * 1.5), text:'×' + r.med.toFixed(2)}), el('td', {cls:'v', text:pct(r.over)}), el('td', {cls:'v', text:pct(r.under)})])); });
+    nt.appendChild(tb3);
+  }
+
+  var FCAT = {empty_refusal:'Empty output or refusal', no_parse:'No readable answer in the requested format', hedged:'Several answers at once (hedging)', invalid:'Invalid choice or value out of range', other:'Other'};
+  function drawFail(run, mr){
+    var f = mr.fail, box = clear('fcats');
+    var mx = Math.max(0.0001, f.rate, f.field_rate);
+    var t = el('table'), tb = el('tbody');
+    t.appendChild(el('thead', null, [el('tr', null, [el('th', {text:''}), el('th', {cls:'v', text:'Items'}), el('th', {text:''})])]));
+    function row(lbl, v, ref, strong){
+      tb.appendChild(el('tr', null, [el('td', {text:lbl, style: strong ? 'font-weight:600' : null}), el('td', {cls:'v', text:pct(v, 2)}, ref != null ? [el('small', {text:'others’ median ' + pct(ref, 2)})] : []),
+        el('td', {style:'width:35%'}, [el('div', {cls:'bar'}, [el('i', {style:'width:' + Math.min(100, 100 * v / mx) + '%'})])])]));
+    }
+    row('All unreadable answers', f.rate, f.field_rate, true);
+    Object.keys(FCAT).forEach(function(c){ if (f.cats[c]) row(' ' + FCAT[c], f.cats[c]); });
+    row('Hit the 256-token cap', f.hitmax, f.field_hitmax, true);
+    t.appendChild(tb); box.appendChild(el('div', {cls:'scroll', style:'border:0'}, [t]));
+    box.appendChild(el('p', {cls:'why', text:'Audio cut before the model saw it: ' + pct(f.trunc, 2) + ' of items (only Qwen2.5-Omni has a length cap, 300 s per clip; DeSTA2.5 reads long clips in 30 s chunks).'}));
+    var tt = clear('ftop'); $('ftop-n').textContent = f.n_sets_5pct + ' sets with ≥ 5% unreadable';
+    tt.appendChild(el('thead', null, [el('tr', null, [el('th', {text:'Set'}), el('th', {cls:'v', text:'Unreadable'}), el('th', {text:'Main reason'}), el('th', {cls:'v', text:'Token cap'})])]));
+    var tb2 = el('tbody');
+    f.top.forEach(function(r){ var s = BYKEY[r.key]; tb2.appendChild(el('tr', null, [el('td', null, [el('div', {cls:'setn'}, [el('span', {text:setName(s)}), el('span', {cls:'ds', text:s.dataset})])]), el('td', {cls:'v', style:hmStyle(-r.fail * 1.5), text:pct(r.fail)}), el('td', {text:FCAT[r.cat] || r.cat}), el('td', {cls:'v', text:pct(r.hit)})])); });
+    if (!f.top.length) tb2.appendChild(el('tr', null, [el('td', {colspan:4, cls:'muted', text:'None.'})]));
+    tt.appendChild(tb2);
+    var fx = clear('fex');
+    f.examples.forEach(function(x){ fx.appendChild(exCard(x, run, FCAT[x.cat])); });
+  }
+
+  function exCard(x, run, head){
+    var s = BYKEY[x.key];
+    return el('div', {cls:'ex'}, [el('div', {cls:'k', text: head || ''}), el('div', null, [el('b', {text:setName(s)}), el('span', {cls:'muted', text:' · ' + s.dataset + ' · ' + x.n_audio + ' clip' + (x.n_audio > 1 ? 's' : '') + ', ' + x.sec + ' s'})]),
+      el('pre', {text:x.q}), el('div', null, [el('span', {cls:'k', text:'Gold '}), el('span', {text:x.gold})]),
+      el('div', {cls:'ans', style:'--c:' + COLOR[run.id]}, [el('div', {cls:'k', text:run.label + ' · ' + (x.st || '') + (x.d ? ' · ' + x.d : '')}), el('pre', {text:x.p || '(empty)'})]),
+      x.others != null ? el('div', {cls:'muted', style:'font-size:12px', text: x.others + ' of ' + (MR.main.indexOf(run.id) >= 0 ? (MR.main.length - 1) + ' other' : MR.main.length + ' full-set') + ' models got it right'}) : null]);
+  }
+  function drawExamples(run, mr){
+    $('ex-sub').textContent = 'Closed-answer items that separate this run from the field: right where at most one ' + (MR.main.indexOf(run.id) >= 0 ? 'other ' : '') + 'model is right (' + mr.n_shine.toLocaleString() + ' such items), and wrong where ' + (MR.main.indexOf(run.id) >= 0 ? 'at least ' + (MR.main.length - 2) + ' of the ' + (MR.main.length - 1) + ' others are' : 'at least ' + (MR.main.length - 1) + ' of the ' + MR.main.length + ' full-set models are') + ' right (' + mr.n_stumble.toLocaleString() + '). One per set, picked in a fixed hash order, not cherry-picked.';
+    var a = clear('shine'), b = clear('stumble');
+    mr.examples.shine.forEach(function(x){ a.appendChild(exCard(x, run)); });
+    mr.examples.stumble.forEach(function(x){ b.appendChild(exCard(x, run)); });
+  }
+
+  function drawAudio(run, R){
+    var box = clear('audio'), id = run.id;
+    var show = run.kind !== 'naive' && run.kind !== 'base';
+    $('s-audio').classList.toggle('hidden', !show); if (!show) return;
+    var G = D.refs.gemma_text;
+    // 1. versus the text-only LLM (every run)
+    if (id !== 'ref:gemma_text'){
+      var cmp = R.filter(function(r){ return G.sets[r.s.key] && G.sets[r.s.key].hl != null; }).map(function(r){ var g = nsOf(r.s, G.sets[r.s.key].hl); return {r: r, g: g, d: r.ns - g}; }).filter(function(x){ return x.g != null; });
+      var sig = cmp.filter(function(x){ return x.g > 0.05; });
+      var nob = sig.filter(function(x){ return x.r.ns <= x.g + 0.05; }).sort(function(a, b){ return a.d - b.d; });
+      var p = el('div', {cls:'panel'}, [el('h3', null, ['Against a text-only LLM ', el('span', {cls:'sub', text:cmp.length + ' sets'})]),
+        el('p', {cls:'why', text:'Gemma-3-12B answered the same questions with no audio. On ' + sig.length + ' of these ' + cmp.length + ' sets it beats the naive baseline (by more than 0.05), so the question text, the options or world knowledge carry part of the answer. Where this run does not beat the text-only model there by more than 0.05, its score on the set says little about listening. Mean over all ' + cmp.length + ' sets: this run ' + f2(mean(cmp.map(function(x){ return x.r.ns; }))) + ', text only ' + f2(mean(cmp.map(function(x){ return x.g; }))) + '.'}),
+        el('div', {cls:'num', style:'font-size:18px', text: nob.length + ' of ' + sig.length + ' text-answerable sets not clearly better than text only'})]);
+      var lst = el('div', {cls:'list'});
+      nob.slice(0, 8).forEach(function(x){ lst.appendChild(el('div', {cls:'li'}, [el('div', null, [el('div', {cls:'nm', text:setName(x.r.s)}), el('div', {cls:'ds', text:x.r.s.dataset})]), el('div', {cls:'vals', text:'audio ' + f2(x.r.ns) + ' · text only ' + f2(x.g)})])); });
+      if (nob.length > 8) lst.appendChild(el('div', {cls:'muted', style:'font-size:12px;padding-top:4px', text:'and ' + (nob.length - 8) + ' more'}));
+      p.appendChild(lst); box.appendChild(p);
+    } else {
+      var pri = R.filter(function(r){ return r.below === false; }).sort(function(a, b){ return b.ns - a.ns; });
+      var p2 = el('div', {cls:'panel'}, [el('h3', {text:'Sets answerable from the text alone'}), el('p', {cls:'why', text:'Sets where the text-only model beats the naive baseline by more than 10%: the question wording, the options or world knowledge carry part of the answer. ' + pri.length + ' of ' + R.length + ' sets.'})]);
+      var l2 = el('div', {cls:'list'}); pri.slice(0, 12).forEach(function(r){ l2.appendChild(setLi(r)); }); p2.appendChild(l2); box.appendChild(p2);
+    }
+    // 2. silence runs (Qwen2.5-Omni, Kimi-Audio and their silent references)
+    var pair = {'Qwen2.5-Omni-7B': 'qwen_silent', 'Kimi-Audio-7B-Instruct': 'kimi_silent', 'ref:qwen_silent': 'qwen_silent', 'ref:kimi_silent': 'kimi_silent'}[id];
+    if (pair && D.refs[pair]){
+      var Rf = D.refs[pair], cs = [];
+      aggSets().forEach(function(s){ var r = Rf.sets[s.key]; if (!r || r.hl == null || r.normal == null) return; var a = nsOf(s, r.normal), z = nsOf(s, r.hl); if (a == null || z == null) return; cs.push({s: s, a: a, z: z, d: a - z}); });
+      var gs = rowDefs().map(function(g){ var x = cs.filter(function(c){ return g.test(c.s); }); return {g: g, n: x.length, d: mean(x.map(function(c){ return c.d; }))}; }).filter(function(g){ return g.n >= 3; });
+      var same = cs.filter(function(c){ return c.d <= 0.02; }).sort(function(a, b){ return a.d - b.d; });
+      var p3 = el('div', {cls:'panel'}, [el('h3', null, ['With audio vs with 30 s of silence ', el('span', {cls:'sub', text:cs.length + ' sets, same items'})]),
+        el('p', {cls:'why', text:(Rf.normal_model ? LABEL[Rf.normal_model] : '') + ' answered the same questions twice: with the real audio and with silence. The drop is how much its score depends on what it hears. Mean: with audio ' + f2(mean(cs.map(function(c){ return c.a; }))) + ', with silence ' + f2(mean(cs.map(function(c){ return c.z; }))) + ' (audio adds ' + sgn(mean(cs.map(function(c){ return c.d; }))) + '). ' + same.length + ' sets score the same or better with silence.'})]);
+      var t = el('table'), tb = el('tbody');
+      t.appendChild(el('thead', null, [el('tr', null, [el('th', {text:'Group'}), el('th', {cls:'v', text:'Sets'}), el('th', {cls:'v', text:'Audio adds'})])]));
+      gs.forEach(function(g){ tb.appendChild(el('tr', null, [el('td', {text:g.g.full || g.g.name}), el('td', {cls:'v', text:String(g.n)}), el('td', {cls:'v', style:hmStyle(g.d * 2), text:sgn(g.d)})])); });
+      t.appendChild(tb); p3.appendChild(el('div', {cls:'scroll', style:'border:0;max-height:300px'}, [t]));
+      var l3 = el('div', {cls:'list'});
+      l3.appendChild(el('div', {cls:'k muted', style:'font-size:12px;padding-top:6px', text:'Same or better with silence:'}));
+      same.slice(0, 8).forEach(function(c){ l3.appendChild(el('div', {cls:'li'}, [el('div', null, [el('div', {cls:'nm', text:setName(c.s)}), el('div', {cls:'ds', text:c.s.dataset})]), el('div', {cls:'vals', text:'audio ' + f2(c.a) + ' · silence ' + f2(c.z)})])); });
+      p3.appendChild(l3); box.appendChild(p3);
+    } else if (run.kind === 'model'){
+      box.appendChild(el('div', {cls:'panel'}, [el('h3', {text:'With audio vs with silence'}), el('p', {cls:'why', text:'Not run for this model: the 30 s-silence reference exists for Qwen2.5-Omni and Kimi-Audio only. The text-only comparison on the left applies to every model.'})]));
+    }
+    $('audio-sub').textContent = 'A high score only means listening when the question cannot be answered without the audio. Two checks: a text-only LLM on the same questions (all runs), and the same model with the audio replaced by silence (where that run exists).';
+  }
+
+  function drawAll(run, R, gf){
+    var t = clear('all'), naive = run.kind === 'naive';
+    var cols = naive ? [['set', 'Set'], ['metric', 'Metric'], ['b', 'Baseline'], ['maj', 'Majority'], ['k', 'Models ≤ it'], ['fm', 'Models’ median NS']] :
+      [['set', 'Set'], ['metric', 'Metric'], ['v', 'Value'], ['b', 'Baseline'], ['ns', 'Score (NS)'], ['fm', 'Others’ median'], ['d', 'Δ'], ['pl', 'Place'], ['fail', 'Unreadable'], ['n', 'Items']];
+    var tr = el('tr');
+    cols.forEach(function(c){ var th = el('th', {cls:'sort' + (c[0] === 'set' || c[0] === 'metric' ? '' : ' v'), text:c[1] + (state.sortCol === c[0] ? (state.sortDir > 0 ? ' ↑' : ' ↓') : '')});
+      th.addEventListener('click', function(){ if (state.sortCol === c[0]) state.sortDir *= -1; else { state.sortCol = c[0]; state.sortDir = (c[0] === 'set' || c[0] === 'metric') ? 1 : -1; } drawAll(run, R, gf); }); tr.appendChild(th); });
+    t.appendChild(el('thead', null, [tr]));
+    var data;
+    if (naive){
+      data = aggSets().filter(function(s){ return s.base && s.base.v != null; }).map(function(s){ var b = FSAgg.baseline(s, O());
+        return {s: s, b: b, maj: s.base.maj, k: MAIN.filter(function(m){ var x = val(s, m); return x != null && atOrBelow(x, b, s.hib); }).length, fm: median(MAIN.map(function(m){ return ns(s, m); }))}; });
+    } else data = R.map(function(r){ var res = r.s.res[run.id] || {}; return Object.assign({}, r, {b: FSAgg.baseline(r.s, O()), fail: res.fail, n: res.n}); });
+    var q = (state.q || '').toLowerCase();
+    data = data.filter(function(r){ return (!gf || gf.test(r.s)) && (!q || (r.s.key + ' ' + r.s.family + ' ' + r.s.headline).toLowerCase().indexOf(q) >= 0); });
+    var c = state.sortCol;
+    if (!cols.some(function(x){ return x[0] === c; })) c = naive ? 'k' : 'd';
+    data.sort(function(a, b){ var x, y;
+      if (c === 'set'){ x = a.s.key; y = b.s.key; } else if (c === 'metric'){ x = a.s.headline; y = b.s.headline; } else { x = a[c]; y = b[c]; }
+      if (x == null) return 1; if (y == null) return -1; return (x < y ? -1 : x > y ? 1 : 0) * state.sortDir; });
+    var tb = el('tbody');
+    data.forEach(function(r){ var s = r.s;
+      var cells = [el('td', null, [el('div', {cls:'setn'}, [el('span', {text:setName(s)}), el('span', {cls:'ds', text:s.dataset + ' · ' + s.family})])]), el('td', {cls:'metric muted', text:(state.plain && s.plain ? s.plain : s.headline) + (s.hib ? ' ↑' : ' ↓')})];
+      if (naive){
+        cells.push(el('td', {cls:'v', text:fmt(r.b)}, [el('small', {text:(s.base.method || '').replace(/_/g, ' ')})]), el('td', {cls:'v', text:fmt(r.maj)}), el('td', {cls:'v', style:hmStyle(-r.k / NM), text:r.k + ' / ' + NM}), el('td', {cls:'v', style:hmStyle(r.fm), text:f2(r.fm)}));
+      } else {
+        var h = MR.runs[run.id] && !state.plain ? MR.runs[run.id].ci[s.key] : null;
+        cells.push(el('td', {cls:'v', text:fmt(r.v)}, h != null ? [el('small', {text:'±' + fmt(h)})] : (r.below ? [el('small', {cls:'below', text:'≤ baseline'})] : [])),
+          el('td', {cls:'v muted', text:fmt(r.b)}), el('td', {cls:'v', style:hmStyle(r.ns), text:f2(r.ns)}), el('td', {cls:'v', text:f2(r.fm)}),
+          el('td', {cls:'v', style:hmStyle(r.d == null ? null : r.d * 2), text:sgn(r.d)}, r.clear == null ? [] : [el('small', {text:r.clear ? 'beyond noise' : 'within noise'})]),
+          el('td', {cls:'v', text:r.pl == null ? '—' : String(r.pl)}), el('td', {cls:'v', text:r.fail == null ? '—' : pct(r.fail, 1)}), el('td', {cls:'v', text:r.n == null ? '—' : String(r.n)}));
+      }
+      tb.appendChild(el('tr', null, cells)); });
+    t.appendChild(tb);
+    $('all-n').textContent = data.length + ' sets' + (gf ? ' in ' + (gf.full || gf.name) : '');
+  }
+  $('q').addEventListener('input', function(){ state.q = this.value; drawAll(runOf(state.run), state.run === 'base:naive' ? [] : rows(state.run), groupFilter()); });
+
+  drawChips();
+  setStatic();
+  render();
+  return {show: function(id){ if (id && runOf(id)) setRun(id); else render(); }, fromHash: fromHash};
+}
+</script>

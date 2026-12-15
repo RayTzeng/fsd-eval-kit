@@ -1,0 +1,3661 @@
+{
+ "AMI__CloseTalkOrFarFieldDetection": {
+  "headline": "accuracy",
+  "value": 0.48111428571428544,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.523,
+   "models_beaten": "2/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "AMI__ConversationDynamics": {
+  "headline": "accuracy",
+  "value": 0.30939695550351204,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.36550546448087384,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "AMI__DialogueActQuestions": {
+  "headline": "accuracy",
+  "value": 0.4049309523809499,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4208333333333323,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AMI__MultiTalkerASR": {
+  "headline": "pc_cpwer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "3/7"
+  }
+ },
+ "AMI__MultiTargetSpeakerASR": {
+  "headline": "pc_sa_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "7/7"
+  }
+ },
+ "AMI__SpeakerCounting": {
+  "headline": "accuracy",
+  "value": 0.2464877112135176,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.381,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AMI__SpokenConversationQuestionAnswering": {
+  "headline": "accuracy",
+  "value": 0.38783333333333175,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.40683333333333166,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AMI__TargetSpeakerASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "6/7"
+  }
+ },
+ "AMI__TargetSpeakerDiarization": {
+  "headline": "der",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "none_output",
+  "desc": "Answer \"none\" (no speech marked) for every item",
+  "extra": {
+   "whole_clip_one_speaker": 1.247786408307581,
+   "none_output": 1.0,
+   "shuffled_gold": 1.0190346798815855,
+   "models_beaten": "6/7"
+  }
+ },
+ "ASCEND__CodeSwitchingASR": {
+  "headline": "mer",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "1/7"
+  }
+ },
+ "ASVspoof2024__SyntheticSpeechDetection": {
+  "headline": "accuracy",
+  "value": 0.4833850486431132,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4835,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "ASVspoof2024__VoiceAuthenticityClassification": {
+  "headline": "accuracy",
+  "value": 0.3333333333333318,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.397,
+   "models_beaten": "3/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "AVID__SoundPressureLevelEstimation": {
+  "headline": "mae",
+  "value": 7.129125000000001,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (85.7) for every item",
+  "extra": {
+   "constant": 85.7,
+   "constant_mean_mae": 7.140121000000005,
+   "models_beaten": "7/7"
+  }
+ },
+ "AVID__VocalIntensityClassification": {
+  "headline": "accuracy",
+  "value": 0.2220737647209419,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.24125,
+   "models_beaten": "0/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "Ali_Meeting__ConversationDynamics": {
+  "headline": "accuracy",
+  "value": 0.3386976190476194,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.40369999999999934,
+   "models_beaten": "1/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "Ali_Meeting__MultiTalkerASR": {
+  "headline": "pc_cpwer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "3/7"
+  }
+ },
+ "Ali_Meeting__MultiTargetSpeakerASR": {
+  "headline": "pc_sa_cer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "7/7"
+  }
+ },
+ "Ali_Meeting__SpeakerCounting": {
+  "headline": "accuracy",
+  "value": 0.24527365591397843,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.416,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Ali_Meeting__SpeakerDiarization": {
+  "headline": "der",
+  "value": 0.2701385684884993,
+  "plain_value": null,
+  "method": "one_speaker_whole_clip",
+  "desc": "One speaker talking over the whole clip, for every item",
+  "extra": {
+   "whole_clip_one_speaker": 0.2701385684884993,
+   "none_output": 1.0,
+   "shuffled_gold": 0.7155207420732225,
+   "models_beaten": "7/7"
+  }
+ },
+ "Ali_Meeting__SpokenConversationQuestionAnswering": {
+  "headline": "accuracy",
+  "value": 0.4231666666666637,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4251666666666637,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Ali_Meeting__TargetSpeakerASR": {
+  "headline": "pc_cer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "6/7"
+  }
+ },
+ "Ali_Meeting__TargetSpeakerDiarization": {
+  "headline": "der",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "none_output",
+  "desc": "Answer \"none\" (no speech marked) for every item",
+  "extra": {
+   "whole_clip_one_speaker": 1.0550020801213813,
+   "none_output": 1.0,
+   "shuffled_gold": 0.994503177283443,
+   "models_beaten": "4/7"
+  }
+ },
+ "AudioActivityDetection__AudibilityDetection": {
+  "headline": "accuracy",
+  "value": 0.4606666666666653,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.472,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioCaps__AudioCaptionMatching": {
+  "headline": "accuracy",
+  "value": 0.37274761904761966,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.42,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioCaps__AudioToTextRetrieval": {
+  "headline": "accuracy",
+  "value": 0.3556666666666657,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3559166666666657,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioCaps__TextToAudioRetrieval": {
+  "headline": "accuracy",
+  "value": 0.3325833333333328,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.362,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioSet-Strong__AudioQueriedSoundEventLocalization": {
+  "headline": "event_f1",
+  "value": 0.02534672405547585,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference event times of another clip in the set (mapped onto this clip's labels), mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "6/7"
+  }
+ },
+ "AudioSet-Strong__AudioTemporalUnderstanding": {
+  "headline": "accuracy",
+  "value": 0.3569690476190482,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3863333333333329,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "AudioSet-Strong__SoundEventDetection": {
+  "headline": "psds1",
+  "value": 0.0,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference event times of another clip in the set (mapped onto this clip's labels), mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "0/7"
+  }
+ },
+ "AudioSet-Strong__TimeAwareTextToAudioRetrieval": {
+  "headline": "accuracy",
+  "value": 0.42895238095238264,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.457,
+   "models_beaten": "1/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "AudioSet__AudioCaptionMatching": {
+  "headline": "accuracy",
+  "value": 0.40110000000000046,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4485833333333334,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioSet__AudioToTextRetrieval": {
+  "headline": "accuracy",
+  "value": 0.41433333333333205,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4150833333333321,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioSet__MultiLabelAudioEventClassification": {
+  "headline": "example_f1",
+  "value": 0.28354032974831656,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.32644967351634435,
+   "majority_class": 0.2699999999999997,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioSet__TextToAudioRetrieval": {
+  "headline": "accuracy",
+  "value": 0.38474999999999904,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.403,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "AudioSet__VocalSoundClassification": {
+  "headline": "example_f1",
+  "value": 0.2526821207485591,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.29266579235788376,
+   "majority_class": 0.2804999999999999,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "BVCC__QualityPreferencePair": {
+  "headline": "accuracy",
+  "value": 0.32341904761904694,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.36616666666666475,
+   "models_beaten": "3/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "BVCC__SpeechQualityAssessment": {
+  "headline": "srcc",
+  "value": 0.0032502708842253756,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "CS-FLEURS__CodeSwitchedTranslation": {
+  "headline": "comet22",
+  "value": 0.40930599222083885,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 1.14122412599823,
+   "shuffled_gold_chrf": 17.912853229179234,
+   "models_beaten": "0/7"
+  }
+ },
+ "CS-FLEURS__CodeSwitchingASR": {
+  "headline": "pc_mer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "CS-FLEURS__LanguagePairIdentification": {
+  "headline": "accuracy",
+  "value": 0.19557182539682463,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.20083214285714265,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Clotho__AudioCaptionMatching": {
+  "headline": "accuracy",
+  "value": 0.395920205920206,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4522522522522523,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Clotho__AudioToTextRetrieval": {
+  "headline": "accuracy",
+  "value": 0.3644166666666659,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.36516666666666586,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Clotho__TextToAudioRetrieval": {
+  "headline": "accuracy",
+  "value": 0.33708333333333274,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.349,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "CoVoST2__CrossLingualClipMatching": {
+  "headline": "accuracy",
+  "value": 0.423107142857145,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4504166666666661,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "CoVoST2__SpeechTranslation_de-en": {
+  "headline": "comet22",
+  "value": 0.393440097083648,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.1746528746521042,
+   "shuffled_gold_chrf": 13.418036857679061,
+   "models_beaten": "0/7"
+  }
+ },
+ "CoVoST2__SpeechTranslation_es-en": {
+  "headline": "comet22",
+  "value": 0.3960255505293608,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.09407177139891404,
+   "shuffled_gold_chrf": 13.888213151811138,
+   "models_beaten": "0/7"
+  }
+ },
+ "CoVoST2__SpeechTranslation_zh-en": {
+  "headline": "comet22",
+  "value": 0.3843723070273797,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.22938159822365423,
+   "shuffled_gold_chrf": 13.044319328171335,
+   "models_beaten": "0/7"
+  }
+ },
+ "Counting__SoundEventCounting": {
+  "headline": "accuracy",
+  "value": 0.07805274725274906,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.107,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Counting__TimeWindowedEventCounting": {
+  "headline": "accuracy",
+  "value": 0.11114285714285922,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.123,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "DurationComparison__AudioSegmentLocalization": {
+  "headline": "accuracy",
+  "value": 0.23826190476190454,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.281,
+   "models_beaten": "0/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "DurationComparison__DurationLoudnessJointComparison": {
+  "headline": "accuracy",
+  "value": 0.19415476190476014,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.22238333333333152,
+   "models_beaten": "2/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "DurationComparison__MultipleAudio": {
+  "headline": "accuracy",
+  "value": 0.2926404761904766,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.325,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "DurationComparison__SingleAudio": {
+  "headline": "accuracy",
+  "value": 0.30020952380952404,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.334,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "EasyCall__DysarthriaSeverityComparison": {
+  "headline": "accuracy",
+  "value": 0.31999999999999934,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.234,
+   "models_beaten": "1/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "EasyCall__DysarthriaSeverityEstimation": {
+  "headline": "accuracy",
+  "value": 0.22066310803891412,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.542,
+   "models_beaten": "4/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "EasyCall__DysarthriaTypeClassification": {
+  "headline": "accuracy",
+  "value": 0.2878988223246298,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.441,
+   "models_beaten": "1/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "EasyCall__DysarthricSpeechDetection": {
+  "headline": "accuracy",
+  "value": 0.47537122375832064,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.475,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "FLEURS__ConcatenatedMultilingualASR": {
+  "headline": "pc_cer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "1/7"
+  }
+ },
+ "FLEURS__LanguageGroupClassification": {
+  "headline": "accuracy",
+  "value": 0.22854587813619962,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2836500000000001,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "FLEURS__LanguageIdentification": {
+  "headline": "accuracy",
+  "value": 0.1954044674859181,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.20564444444444374,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "FLEURS__MultilingualASR": {
+  "headline": "pc_cer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "FLEURS__MultilingualSemanticMatching": {
+  "headline": "accuracy",
+  "value": 0.4034047619047621,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.474,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "FLEURS__MultilingualSpokenQuestionAnswering": {
+  "headline": "accuracy",
+  "value": 0.2443666666666661,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.24068333333333286,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "FLEURS__SpeakerGenderClassification": {
+  "headline": "accuracy",
+  "value": 0.48359718381976474,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5235,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "FLEURS__SpeechTranslation": {
+  "headline": "comet22",
+  "value": 0.4287401695152124,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.870662320729746,
+   "shuffled_gold_chrf": 17.869341798358274,
+   "models_beaten": "0/7"
+  }
+ },
+ "FSD50k__MultiLabelAudioEventClassification": {
+  "headline": "example_f1",
+  "value": 0.31038319149674104,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.36099292772999086,
+   "majority_class": 0.2633333333333327,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "FSD50k__SoundEventComparison": {
+  "headline": "accuracy",
+  "value": 0.3867714285714288,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4419999999999993,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "FSD50k__SoundEventPredominanceClassification": {
+  "headline": "accuracy",
+  "value": 0.4802857142857144,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.51,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "GLOBE__AccentRobustASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "GLOBE__EnglishAccentClassification": {
+  "headline": "accuracy",
+  "value": 0.19156061187915943,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5089999999999999,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "GLOBE__SpeakerAgeEstimation": {
+  "headline": "accuracy",
+  "value": 0.13108612391192898,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3191428571428585,
+   "models_beaten": "3/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "GLOBE__SpeakerAttributeComparison": {
+  "headline": "accuracy",
+  "value": 0.33282380952381385,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.38033333333333313,
+   "models_beaten": "1/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "GLOBE__SpeakerGenderClassification": {
+  "headline": "accuracy",
+  "value": 0.47658448540706627,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.598,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "GiantStepKeys__GenreClassification": {
+  "headline": "accuracy",
+  "value": 0.18934496055535152,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2618605141171513,
+   "models_beaten": "0/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "GiantStepKeys__HarmonicMixCompatibility": {
+  "headline": "accuracy",
+  "value": 0.45266190476190604,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.507,
+   "models_beaten": "6/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "GiantStepKeys__MusicalKeyDetection": {
+  "headline": "mirex_weighted",
+  "value": 0.08333333333333388,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random key among the 24 major/minor keys (expected MIREX score)",
+  "extra": {
+   "majority_class": 0.14950331125827818,
+   "models_beaten": "1/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "GigaSpeech__ASR": {
+  "headline": "wer",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "GigaSpeech__PunctuatedASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "Harmonicity__HarmonicityClassification": {
+  "headline": "accuracy",
+  "value": 0.48227436744630925,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5294811320754716,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Harmonicity__PitchedEventCounting": {
+  "headline": "accuracy",
+  "value": 0.07282380952380871,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.12,
+   "models_beaten": "0/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "HarmonixSet__BeatAndDownbeatTracking": {
+  "headline": "f_measure",
+  "value": 0.1455409817193819,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The beat / downbeat times of another clip in the set, mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "5/7"
+  }
+ },
+ "HarmonixSet__GenreClassification": {
+  "headline": "accuracy",
+  "value": 0.2081173835125447,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5407896825396826,
+   "models_beaten": "0/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "HarmonixSet__MusicExcerptLocalization": {
+  "headline": "within_tol",
+  "value": 0.015,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (87.95) for every item",
+  "extra": {
+   "constant": 87.95,
+   "models_beaten": "6/7"
+  }
+ },
+ "HarmonixSet__TempoEstimation": {
+  "headline": "acc1",
+  "value": 0.09306569343065693,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (112.9) for every item",
+  "extra": {
+   "constant": 112.9005,
+   "models_beaten": "1/7"
+  }
+ },
+ "HarmonixSet__TimeSignatureClassification": {
+  "headline": "accuracy",
+  "value": 0.3688045128905347,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.7264957264957265,
+   "models_beaten": "0/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "ICSD__InfantCryAndSnoreLocalization": {
+  "headline": "event_f1",
+  "value": 0.023419203747072598,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference event times of another clip in the set (mapped onto this clip's labels), mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "3/7"
+  }
+ },
+ "ICSD__InfantCryAndSnoringDetection": {
+  "headline": "accuracy",
+  "value": 0.5,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.507,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "JamendoMaxCap__AudioCaptionMatching": {
+  "headline": "accuracy",
+  "value": 0.38993751816332456,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.46422672672672677,
+   "models_beaten": "1/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "JamendoMaxCap__AudioToTextRetrieval": {
+  "headline": "accuracy",
+  "value": 0.43997317236753686,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.44014084507042084,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "JamendoMaxCap__MusicExcerptLocalization": {
+  "headline": "within_tol",
+  "value": 0.010430247718383311,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (58) for every item",
+  "extra": {
+   "constant": 58.0,
+   "models_beaten": "4/7"
+  }
+ },
+ "JamendoMaxCap__TempoEstimation": {
+  "headline": "acc1",
+  "value": 0.32,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (120) for every item",
+  "extra": {
+   "constant": 120.0,
+   "models_beaten": "3/7"
+  }
+ },
+ "JamendoMaxCap__TextToAudioRetrieval": {
+  "headline": "accuracy",
+  "value": 0.47783333333333117,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.483,
+   "models_beaten": "2/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "JamendoQA__LyricLineVerification": {
+  "headline": "accuracy",
+  "value": 0.31310741687979504,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3330136402387045,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "JamendoQA__ReasoningQA": {
+  "headline": "accuracy",
+  "value": 0.2911597729115969,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.30454176804541677,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "JamendoQA__SingerGenderClassification": {
+  "headline": "accuracy",
+  "value": 0.4795409784932436,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5673854447439353,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "L2-Arctic__MispronunciationDetection": {
+  "headline": "example_f1",
+  "value": 0.41202008180073485,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.3966937627275631,
+   "majority_class": 0.3539134148591236,
+   "models_beaten": "7/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "L2-Arctic__PunctuatedASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "LibriSpeech__ASR": {
+  "headline": "wer",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "LibriSpeech__InstructionFollowingASR_TextAnchor": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "LibriSpeech__InstructionFollowingASR_TextReplacement": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "LibriSpeech__InstructionFollowingASR_TimeInterval": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "4/7"
+  }
+ },
+ "LibriSpeech__KeywordSpottingAndLocalization": {
+  "headline": "accuracy",
+  "value": 0.31261190476190454,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.41533333333333255,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "LibriSpeech__LongFormASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "LibriSpeech__PhonemeRecognition_ARPABET": {
+  "headline": "per",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "3/7"
+  }
+ },
+ "LibriSpeech__PunctuatedASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "LibriSpeech__SpeakingRateComparison": {
+  "headline": "accuracy",
+  "value": 0.39399047619048033,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.43966666666666654,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "LibriSpeech__SpeakingRateEstimation": {
+  "headline": "mae",
+  "value": 21.365,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (170) for every item",
+  "extra": {
+   "constant": 170.0,
+   "constant_mean_mae": 21.365,
+   "models_beaten": "7/7"
+  }
+ },
+ "LibriSpeech__SpeechPauseAnalysis": {
+  "headline": "accuracy",
+  "value": 0.27233333333333165,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.43633333333333285,
+   "models_beaten": "0/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "LibriSpeech__UtteranceContinuationClassification": {
+  "headline": "accuracy",
+  "value": 0.4511666666666659,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4791666666666659,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "LibriSpeech__WordCounting": {
+  "headline": "mae",
+  "value": 10.097,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (17) for every item",
+  "extra": {
+   "constant": 17.0,
+   "constant_mean_mae": 10.47697799999997,
+   "models_beaten": "5/7"
+  }
+ },
+ "LoudnessComparison__AudioSegmentLocalization": {
+  "headline": "accuracy",
+  "value": 0.21585714285714158,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.267,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "LoudnessComparison__LoudnessPattern": {
+  "headline": "accuracy",
+  "value": 0.20399625235589505,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.33193515704154,
+   "models_beaten": "0/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "LoudnessComparison__MultipleAudio": {
+  "headline": "accuracy",
+  "value": 0.3744190476190469,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.396,
+   "models_beaten": "2/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "LoudnessComparison__PitchLoudnessTempoContourDescription": {
+  "headline": "accuracy",
+  "value": 0.2020874554808066,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.21627423822714667,
+   "models_beaten": "1/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "LoudnessComparison__SingleAudio": {
+  "headline": "accuracy",
+  "value": 0.2047294802867373,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.27296666666666625,
+   "models_beaten": "0/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "MELD__EmotionAwareASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "MELD__EmotionChangeDetection": {
+  "headline": "accuracy",
+  "value": 0.41374999999999884,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.41474999999999884,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MELD__EmotionRecognition": {
+  "headline": "accuracy",
+  "value": 0.1315145929339464,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.455,
+   "models_beaten": "0/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "MELD__EmotionStructureUnderstanding": {
+  "headline": "accuracy",
+  "value": 0.15936811374805565,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.42125,
+   "models_beaten": "0/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "MELD__LongFormASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "MELD__PunctuatedASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "MELD__SentimentClassification": {
+  "headline": "accuracy",
+  "value": 0.29745745007680563,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.432,
+   "models_beaten": "0/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "MTG-Jamendo__MusicGenreClassification": {
+  "headline": "example_f1",
+  "value": 0.36190221037462056,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.38438623655913673,
+   "majority_class": 0.4063333333333342,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MTG-Jamendo__MusicGenreInstrumentAndMoodClassification": {
+  "headline": "example_f1",
+  "value": 0.39406605164056474,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.4108850707597481,
+   "majority_class": 0.34827061953629807,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MTG-Jamendo__MusicMoodThemeClassification": {
+  "headline": "example_f1",
+  "value": 0.5537839874393107,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.367226834282098,
+   "majority_class": 0.6885620915032679,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "MTG-Jamendo__MusicalInstrumentClassification": {
+  "headline": "example_f1",
+  "value": 0.4282555754964186,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.4048044560566147,
+   "majority_class": 0.5268707482993212,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MUST-C__LongFormTalkTranslation": {
+  "headline": "comet22",
+  "value": 0.3920722016661409,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.38444679310273,
+   "shuffled_gold_chrf": 12.317350008558378,
+   "models_beaten": "0/7"
+  }
+ },
+ "MUST-C__SpeechTranslation_en-de": {
+  "headline": "comet22",
+  "value": 0.40643858047326403,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.1145268487253389,
+   "shuffled_gold_chrf": 14.739561122154639,
+   "models_beaten": "0/7"
+  }
+ },
+ "MUST-C__SpeechTranslation_en-es": {
+  "headline": "comet22",
+  "value": 0.4194331129093965,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.13633840879011125,
+   "shuffled_gold_chrf": 14.648880310924431,
+   "models_beaten": "0/7"
+  }
+ },
+ "MUST-C__SpeechTranslation_en-zh": {
+  "headline": "comet22",
+  "value": 0.4415090800126394,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Reference translation of another item in the set (same target language), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_bleu": 0.34362769234543095,
+   "shuffled_gold_chrf": 2.5069337112877097,
+   "models_beaten": "0/7"
+  }
+ },
+ "MUStARD++__EmotionRecognitionInSarcasticSpeech": {
+  "headline": "accuracy",
+  "value": 0.13855934984967277,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2913105413105413,
+   "models_beaten": "0/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "MUStARD++__SarcasmDetection": {
+  "headline": "accuracy",
+  "value": 0.48835746423941334,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.49361702127659574,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "MUStARD++__SarcasmTypeClassification": {
+  "headline": "accuracy",
+  "value": 0.2641224946706044,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4374403056351479,
+   "models_beaten": "3/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "MagnaTagATune__MusicCharacterClassification": {
+  "headline": "example_f1",
+  "value": 0.40818765178791644,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.33868642089093237,
+   "majority_class": 0.5018333333333339,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "MagnaTagATune__MusicGenreClassification": {
+  "headline": "example_f1",
+  "value": 0.3020006234672224,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.3378052841781832,
+   "majority_class": 0.20866666666666642,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MagnaTagATune__MusicGenreInstrumentAndMoodClassification": {
+  "headline": "example_f1",
+  "value": 0.4015002446077606,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.42648752980762344,
+   "majority_class": 0.31783333333333347,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MagnaTagATune__MusicalInstrumentClassification": {
+  "headline": "example_f1",
+  "value": 0.32568148038409733,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.35698605222733876,
+   "majority_class": 0.36500000000000044,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MediaSum__ConciseSpeechSummarization": {
+  "headline": "geval_mean",
+  "value": null,
+  "plain_value": null,
+  "method": "not_computed",
+  "desc": "Not computed: G-Eval needs the GPU judge (shuffled-gold ROUGE given instead)",
+  "extra": {
+   "shuffled_gold_rouge1": 0.13409365573543922,
+   "shuffled_gold_rouge2": 0.007484544381552378,
+   "shuffled_gold_rougeL": 0.09654713948982237,
+   "models_beaten": "0/0"
+  }
+ },
+ "MediaSum__DetailedSpeechSummarization": {
+  "headline": "geval_mean",
+  "value": null,
+  "plain_value": null,
+  "method": "not_computed",
+  "desc": "Not computed: G-Eval needs the GPU judge (shuffled-gold ROUGE given instead)",
+  "extra": {
+   "shuffled_gold_rouge1": 0.1785610572412976,
+   "shuffled_gold_rouge2": 0.021248155680325547,
+   "shuffled_gold_rougeL": 0.1190079803874103,
+   "models_beaten": "0/0"
+  }
+ },
+ "MediaSum__InterviewComprehensionQA": {
+  "headline": "accuracy",
+  "value": 0.33333333333333537,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3361581920903976,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MediaSum__InterviewHeadlineSelection": {
+  "headline": "accuracy",
+  "value": 0.392416225749559,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3928571428571427,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MediaSum__LongFormMultiTalkerASR": {
+  "headline": "pc_cpwer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "MediaSum__SummaryToSpokenDialogueRetrieval": {
+  "headline": "accuracy",
+  "value": 0.44277777777777716,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.47,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Modulation__AMRateEstimation": {
+  "headline": "mae",
+  "value": 3.691891891891892,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (6) for every item",
+  "extra": {
+   "constant": 6.0,
+   "constant_mean_mae": 3.8345654594594585,
+   "models_beaten": "7/7"
+  }
+ },
+ "Modulation__BeatRateEstimation": {
+  "headline": "mae",
+  "value": 4.28,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (1) for every item",
+  "extra": {
+   "constant": 1.0,
+   "constant_mean_mae": 4.658879999999989,
+   "models_beaten": "6/7"
+  }
+ },
+ "Modulation__FMRateEstimation": {
+  "headline": "mae",
+  "value": 3.2774193548387096,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (7) for every item",
+  "extra": {
+   "constant": 7.0,
+   "constant_mean_mae": 3.342601999999999,
+   "models_beaten": "7/7"
+  }
+ },
+ "Modulation__ModulationTypeClassification": {
+  "headline": "accuracy",
+  "value": 0.26823212152244386,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2786666666666667,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MulJam2__AutomaticLyricsTranscription": {
+  "headline": "wer",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "4/7"
+  }
+ },
+ "MulJam2__LyricToSongRetrieval": {
+  "headline": "accuracy",
+  "value": 0.449516666666667,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.45875,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MulJam2__SungLanguageIdentification": {
+  "headline": "accuracy",
+  "value": 0.2588498207885289,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.35390000000000005,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "MusicEval__MusicQualityAndAlignmentEstimation": {
+  "headline": "mean_utt_srcc",
+  "value": -0.024422996702295974,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "MusicEval__MusicQualityAssessment": {
+  "headline": "srcc",
+  "value": -0.01036107099686574,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "MusicEval__MusicQualityComparison": {
+  "headline": "accuracy",
+  "value": 0.2903500000000015,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.33075,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "MusicEval__TextMusicAlignmentComparison": {
+  "headline": "accuracy",
+  "value": 0.2933071428571458,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.32350000000000073,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "MusicEval__TextMusicAlignmentEstimation": {
+  "headline": "srcc",
+  "value": -0.003404695090066019,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "2/7"
+  }
+ },
+ "MusicEval__TextToMusicRetrieval": {
+  "headline": "accuracy",
+  "value": 0.3912545787545785,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3983516483516483,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "NMSQA__AnswerSpanLocalization": {
+  "headline": "aos",
+  "value": 0.08291652122223442,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The answer span of another item in the set, mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "4/7"
+  }
+ },
+ "NMSQA__FullySpokenQA": {
+  "headline": "accuracy",
+  "value": 0.24394841269841278,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2551587301587302,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "NMSQA__SpokenQA": {
+  "headline": "accuracy",
+  "value": 0.24394841269841278,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2546626984126985,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "NSynth__CompositionalNoteClassification": {
+  "headline": "accuracy",
+  "value": 0.1969499999999983,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.23304999999999781,
+   "models_beaten": "0/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "NSynth__DegradedCopyDetection": {
+  "headline": "accuracy",
+  "value": 0.328130952380951,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.48816666666666636,
+   "models_beaten": "0/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "NSynth__MelodyExtraction": {
+  "headline": "note_error_rate",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "7/7"
+  }
+ },
+ "NSynth__MultiLabelMusicalNoteClassification": {
+  "headline": "example_f1",
+  "value": 0.06783730158730158,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The note set of another item in the set, mean of 3 seeds",
+  "extra": {
+   "models_beaten": "4/7"
+  }
+ },
+ "NSynth__MusicNoteClassification": {
+  "headline": "pitch_accuracy",
+  "value": 0.01020408163265305,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random note from the pitches used in this set (expected accuracy)",
+  "extra": {
+   "majority_class": 0.022,
+   "models_beaten": "0/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "NSynth__MusicalInstrumentClassification": {
+  "headline": "accuracy",
+  "value": 0.20995476190476076,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2996416666666666,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "NSynth__MusicalNoteComparison": {
+  "headline": "accuracy",
+  "value": 0.3932809523809512,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.39866666666666545,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "NSynth__NoteBrightnessComparison": {
+  "headline": "accuracy",
+  "value": 0.44548571428571393,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.487,
+   "models_beaten": "2/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "NSynth__SoundProductionMethodClassification": {
+  "headline": "accuracy",
+  "value": 0.29745499231950906,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.382,
+   "models_beaten": "0/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "NewSynthetic__ConsonanceDetection": {
+  "headline": "accuracy",
+  "value": 0.3953333333333263,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.439,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "NewSynthetic__MistuningDetection": {
+  "headline": "accuracy",
+  "value": 0.45739604635309994,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.516359918200409,
+   "models_beaten": "0/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "NewSynthetic__ReversedAudioDetection": {
+  "headline": "accuracy",
+  "value": 0.3860833333333332,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.519833333333333,
+   "models_beaten": "1/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "NotSoFar__ConversationDynamics": {
+  "headline": "accuracy",
+  "value": 0.27950487012986924,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3406087662337663,
+   "models_beaten": "1/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "NotSoFar__LaughterAttribution": {
+  "headline": "accuracy",
+  "value": 0.3520805234593836,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.477,
+   "models_beaten": "0/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "NotSoFar__MeetingTopicClassification": {
+  "headline": "accuracy",
+  "value": 0.32542229902713765,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.34499999999999936,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "NotSoFar__MultiTalkerASR": {
+  "headline": "pc_cpwer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "3/7"
+  }
+ },
+ "NotSoFar__SpeakerCounting": {
+  "headline": "accuracy",
+  "value": 0.1410310291858663,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.298,
+   "models_beaten": "2/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "NotSoFar__SpokenConversationQuestionAnswering": {
+  "headline": "accuracy",
+  "value": 0.41399999999999737,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.41683333333333084,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "PAM__AudioQualityAndAlignmentEstimation": {
+  "headline": "mean_utt_srcc",
+  "value": -0.01892002789584749,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "PAM__AudioQualityAssessment": {
+  "headline": "srcc",
+  "value": -0.06033514852080253,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "1/7"
+  }
+ },
+ "PAM__AudioQualityComparison": {
+  "headline": "accuracy",
+  "value": 0.286515707874338,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3141574867401073,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "PAM__TextAudioAlignmentComparison": {
+  "headline": "accuracy",
+  "value": 0.28141566971616294,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3228653530377679,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "PAM__TextAudioAlignmentEstimation": {
+  "headline": "srcc",
+  "value": -0.019811275393677125,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "ParaSpeechCaps__AudioCaptionMatching": {
+  "headline": "accuracy",
+  "value": 0.35918095238095266,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4225,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "ParaSpeechCaps__AudioToTextRetrieval": {
+  "headline": "accuracy",
+  "value": 0.36174999999999946,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3624999999999995,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "ParaSpeechCaps__DegradedCopyDetection": {
+  "headline": "accuracy",
+  "value": 0.3277119047619037,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4999999999999996,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "ParaSpeechCaps__EmotionAwareASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "5/7"
+  }
+ },
+ "ParaSpeechCaps__EmotionChangeDetection": {
+  "headline": "accuracy",
+  "value": 0.4153333333333314,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.42133333333333123,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "ParaSpeechCaps__F0Estimation": {
+  "headline": "within_1st",
+  "value": 0.125,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (150) for every item",
+  "extra": {
+   "constant": 150.0,
+   "models_beaten": "3/7"
+  }
+ },
+ "ParaSpeechCaps__PhonemeRecognition_IPA": {
+  "headline": "per",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "3/7"
+  }
+ },
+ "ParaSpeechCaps__PunctuatedASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "ParaSpeechCaps__SleepySpeechDetection": {
+  "headline": "accuracy",
+  "value": 0.47900512032770093,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.48,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "ParaSpeechCaps__SpeakerAttributeComparison": {
+  "headline": "accuracy",
+  "value": 0.3959619047619088,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4349999999999998,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "ParaSpeechCaps__SpeechEmotionRecognition": {
+  "headline": "example_f1",
+  "value": 0.18779979067160613,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.21357649768348919,
+   "majority_class": 0.203,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "ParaSpeechCaps__StressDetectionInSpeech": {
+  "headline": "accuracy",
+  "value": 0.479104865990112,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.47540983606557374,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "ParaSpeechCaps__StressMeaningChoice": {
+  "headline": "accuracy",
+  "value": 0.4046536796536799,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.39204545454545453,
+   "models_beaten": "4/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "ParaSpeechCaps__TextToAudioRetrieval": {
+  "headline": "accuracy",
+  "value": 0.3967499999999988,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.428,
+   "models_beaten": "1/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "ParaSpeechCaps__UtteranceLevelDurationAnalysis": {
+  "headline": "accuracy",
+  "value": 0.36120714285714267,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.41421666666666523,
+   "models_beaten": "0/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "ParaSpeechCaps__UtteranceLevelLoudnessAnalysis": {
+  "headline": "accuracy",
+  "value": 0.4179571428571438,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.48829999999999973,
+   "models_beaten": "1/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "ParaSpeechCaps__UtteranceLevelPitchAnalysis": {
+  "headline": "accuracy",
+  "value": 0.4090238095238107,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.46029999999999976,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "ParaSpeechCaps__WhisperedASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "ParaSpeechCaps__WordLevelDurationAnalysis": {
+  "headline": "accuracy",
+  "value": 0.34491666666666654,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3544499999999996,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "ParaSpeechCaps__WordLevelLoudnessAnalysis": {
+  "headline": "accuracy",
+  "value": 0.34583333333333277,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3680666666666659,
+   "models_beaten": "2/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "ParaSpeechCaps__WordLevelPitchAnalysis": {
+  "headline": "accuracy",
+  "value": 0.34438877755510994,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.32120908483633925,
+   "models_beaten": "2/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "PitchComparison__AudioSegmentLocalization": {
+  "headline": "accuracy",
+  "value": 0.2103023809523796,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.251,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "PitchComparison__MultipleAudio": {
+  "headline": "accuracy",
+  "value": 0.33431190476190337,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.327,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "PitchComparison__PitchLoudnessTempoContourDescription": {
+  "headline": "accuracy",
+  "value": 0.206005885500267,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.21743913857677902,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "PitchComparison__PitchPattern": {
+  "headline": "accuracy",
+  "value": 0.2079090683643989,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.31661611054937644,
+   "models_beaten": "0/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "PitchComparison__SingleAudio": {
+  "headline": "accuracy",
+  "value": 0.1986303891449037,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.27668571428571354,
+   "models_beaten": "1/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "PodSarc__SarcasmDetection": {
+  "headline": "accuracy",
+  "value": 0.47892021809747226,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.657393850658858,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "PodSarc__SarcasmExplanation": {
+  "headline": "accuracy",
+  "value": 0.36720867208672103,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.36788617886178876,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "PodSarc__SarcasmLocalization": {
+  "headline": "accuracy",
+  "value": 0.47316666666666674,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.47466666666666674,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "QualiSpeech__QualityDescription": {
+  "headline": "accuracy",
+  "value": 0.29358333333333336,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.29308333333333336,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "QualiSpeech__QualityDimensionRating": {
+  "headline": "mean_aspect_srcc",
+  "value": -0.005446429544064072,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set, per aspect), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "2/7"
+  }
+ },
+ "QualiSpeech__SpeechQualityAssessment": {
+  "headline": "srcc",
+  "value": 0.006567248458066455,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "QualiSpeech__SpeechQualityDimensionComparison": {
+  "headline": "accuracy",
+  "value": 0.3153666666666665,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.37166666666666476,
+   "models_beaten": "1/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "REVERB__ClarityIndexEstimation_Music": {
+  "headline": "mae",
+  "value": 6.38976989300584,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (16.969) for every item",
+  "extra": {
+   "constant": 16.968624530504275,
+   "constant_mean_mae": 6.555813606925234,
+   "models_beaten": "7/7"
+  }
+ },
+ "REVERB__ClarityIndexEstimation_Speech": {
+  "headline": "mae",
+  "value": 5.2778693237415215,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (13.723) for every item",
+  "extra": {
+   "constant": 13.722598867660619,
+   "constant_mean_mae": 5.315959461223885,
+   "models_beaten": "7/7"
+  }
+ },
+ "REVERB__DirectToReverberantRatioEstimation_Music": {
+  "headline": "mae",
+  "value": 3.6163435000000015,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (1.847) for every item",
+  "extra": {
+   "constant": 1.8469,
+   "constant_mean_mae": 3.6165705000000044,
+   "models_beaten": "7/7"
+  }
+ },
+ "REVERB__DirectToReverberantRatioEstimation_Speech": {
+  "headline": "mae",
+  "value": 3.715711422845692,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (2.163) for every item",
+  "extra": {
+   "constant": 2.1625,
+   "constant_mean_mae": 3.7249893987975957,
+   "models_beaten": "7/7"
+  }
+ },
+ "REVERB__ReverberationTimeEstimation_Music": {
+  "headline": "mae",
+  "value": 1.182799890148581,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (1.302) for every item",
+  "extra": {
+   "constant": 1.3024070922372342,
+   "constant_mean_mae": 1.2130770273113096,
+   "models_beaten": "7/7"
+  }
+ },
+ "REVERB__ReverberationTimeEstimation_Speech": {
+  "headline": "mae",
+  "value": 1.1619415030133458,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (1.231) for every item",
+  "extra": {
+   "constant": 1.2306169298973093,
+   "constant_mean_mae": 1.1927322980976598,
+   "models_beaten": "6/7"
+  }
+ },
+ "REVERB__RoomAcousticsComparison": {
+  "headline": "accuracy",
+  "value": 0.31946666666666607,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.48,
+   "models_beaten": "0/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "REVERB__RoomAcousticsVerification": {
+  "headline": "accuracy",
+  "value": 0.4831666666666669,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.489,
+   "models_beaten": "2/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "SEP28K__MultiUtteranceStutteringDetection": {
+  "headline": "accuracy",
+  "value": 0.30445833333333344,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.32999999999999996,
+   "models_beaten": "2/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "SEP28K__StutteringTypeClassification": {
+  "headline": "example_f1",
+  "value": 0.3576810848604381,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.2879365681787122,
+   "majority_class": 0.49201277955271566,
+   "models_beaten": "4/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "SEP28K__UtteranceLevelStutteringDetection": {
+  "headline": "accuracy",
+  "value": 0.48446659436044176,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5079872204472844,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Slakh2100__BeatAndDownbeatTracking": {
+  "headline": "f_measure",
+  "value": 0.15118846522353058,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The beat / downbeat times of another clip in the set, mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "5/7"
+  }
+ },
+ "Slakh2100__ChordTranscription": {
+  "headline": "wcsr_majmin",
+  "value": 0.0548379786992976,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The chord timeline of another clip in the set, mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.02079462195029837,
+   "most_common_chord_whole_clip": 0.12960193368079165,
+   "most_common_chord": "G major",
+   "models_beaten": "5/7"
+  }
+ },
+ "Slakh2100__DegradedCopyDetection": {
+  "headline": "accuracy",
+  "value": 0.33170476190476084,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4973333333333328,
+   "models_beaten": "2/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "Slakh2100__DrumHitDetection": {
+  "headline": "onset_f1",
+  "value": 0.08038913864202861,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The drum-hit times of another clip in the set (mapped onto this clip's drums), mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "6/7"
+  }
+ },
+ "Slakh2100__InstrumentDominanceComparison": {
+  "headline": "accuracy",
+  "value": 0.40570238095238104,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.43541666666666645,
+   "models_beaten": "1/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "Slakh2100__InstrumentQueriedLocalization": {
+  "headline": "event_f1",
+  "value": 0.050335804992985116,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference event times of another clip in the set (mapped onto this clip's labels), mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "6/7"
+  }
+ },
+ "Slakh2100__KeyDetection": {
+  "headline": "mirex_weighted",
+  "value": 0.08333333333333334,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random key among the 24 major/minor keys (expected MIREX score)",
+  "extra": {
+   "majority_class": 0.3416666666666667,
+   "models_beaten": "2/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "Slakh2100__MelodyExtraction": {
+  "headline": "note_error_rate",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "7/7"
+  }
+ },
+ "Slakh2100__MusicEventDetection": {
+  "headline": "psds1",
+  "value": 0.010831272230536348,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference event times of another clip in the set (mapped onto this clip's labels), mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "2/7"
+  }
+ },
+ "Slakh2100__MusicTemporalUnderstanding": {
+  "headline": "accuracy",
+  "value": 0.35652857142857125,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.40808333333333274,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "Slakh2100__RemovedInstrumentIdentification": {
+  "headline": "example_f1",
+  "value": 0.29247475749487883,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.30274048889626237,
+   "majority_class": 0.27466666666666606,
+   "models_beaten": "6/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "Slakh2100__StemMixMatching": {
+  "headline": "accuracy",
+  "value": 0.44508333333333255,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.46091666666666664,
+   "models_beaten": "4/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "SpatialAudio__SoundSourceDetection": {
+  "headline": "accuracy",
+  "value": 0.4409476190476188,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5004999999999995,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "SpatialAudio__SoundSourceLocalization": {
+  "headline": "accuracy",
+  "value": 0.08333333333333295,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.14,
+   "models_beaten": "0/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "SpatialAudio__SpatialAudioComparison": {
+  "headline": "accuracy",
+  "value": 0.37977619047618943,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.476,
+   "models_beaten": "0/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "SpatialAudio__SpatialReasoningQA": {
+  "headline": "accuracy",
+  "value": 0.5,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5200400801603207,
+   "models_beaten": "3/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "SpeakAndImprove2025__ASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "SpeakAndImprove2025__DisfluencyMarkedASR": {
+  "headline": "disfluency_f1",
+  "value": 0.15300546448087435,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Marked reference transcript of another item in the set, mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "models_beaten": "6/7"
+  }
+ },
+ "SpeakAndImprove2025__MispronunciationDetection": {
+  "headline": "accuracy",
+  "value": 0.4261619047619061,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.513,
+   "models_beaten": "0/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "SpeakAndImprove2025__ProficiencyComparison": {
+  "headline": "accuracy",
+  "value": 0.3068952380952405,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3913333333333322,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "SpeakAndImprove2025__ProficiencyEstimation_ByParts": {
+  "headline": "rmse",
+  "value": 0.7182252053679745,
+  "plain_value": null,
+  "method": "constant_mean",
+  "desc": "The set's mean gold value (3.906) for every item",
+  "extra": {
+   "constant": 3.9063706563706564,
+   "models_beaten": "7/7"
+  }
+ },
+ "SpeakAndImprove2025__SpokenGrammaticalErrorUnderstanding": {
+  "headline": "errant_f05",
+  "value": 0.0019,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Corrected reference of another item in the set, mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0,
+   "copy_fluent_transcript_needs_audio": 0.0,
+   "models_beaten": "0/7"
+  }
+ },
+ "SpeakAndImprove2025__SpokenQuestionMatching": {
+  "headline": "accuracy",
+  "value": 0.30154047619047897,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3170833333333339,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "SpeechCommands__KeywordSpotting": {
+  "headline": "accuracy",
+  "value": 0.1972235791090622,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2290265873015872,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Spoken-DREAM__MultiTalkerASR": {
+  "headline": "pc_cpwer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "Spoken-DREAM__ReasoningQA": {
+  "headline": "accuracy",
+  "value": 0.3333333333333318,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3359999999999984,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "Spoken-DREAM__SpeechDialogueSummarization": {
+  "headline": "geval_mean",
+  "value": null,
+  "plain_value": null,
+  "method": "not_computed",
+  "desc": "Not computed: G-Eval needs the GPU judge (shuffled-gold ROUGE given instead)",
+  "extra": {
+   "shuffled_gold_rouge1": 0.19785040141844076,
+   "shuffled_gold_rouge2": 0.05745344915032527,
+   "shuffled_gold_rougeL": 0.15884279878446503,
+   "models_beaten": "0/0"
+  }
+ },
+ "Spoken-DREAM__SummaryDialogueMatching": {
+  "headline": "accuracy",
+  "value": 0.41457414319647096,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4214172604908948,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "SpokenSQuAD__InstructionFollowingSpokenQA": {
+  "headline": "accuracy",
+  "value": 0.25264999999999954,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2556499999999995,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "SpokenSQuAD__LongFormASR": {
+  "headline": "pc_wer",
+  "value": 1.0,
+  "plain_value": 1.0,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "SpokenSQuAD__MultiSpokenQA": {
+  "headline": "accuracy",
+  "value": 0.255683333333333,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2564833333333329,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "SpokenSQuAD__PassageRoutingSpokenQA": {
+  "headline": "accuracy",
+  "value": 0.29606666666666703,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.42,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "SpokenSQuAD__SpokenQuestionAnswerabilityUnderstanding": {
+  "headline": "accuracy",
+  "value": 0.2538283130761547,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3281956432387993,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "StreamSegregation__AudioStreamCounting": {
+  "headline": "accuracy",
+  "value": 0.1942807987711188,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.309,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "StreamSegregation__SoundSourceDominanceComparison": {
+  "headline": "accuracy",
+  "value": 0.4445333333333323,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.45916666666666595,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "Stress17K__StressedSpeechComparison": {
+  "headline": "accuracy",
+  "value": 0.27828782482521963,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2905124653739612,
+   "models_beaten": "4/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "Stress17K__StressedSpeechUnderstanding": {
+  "headline": "accuracy",
+  "value": 0.37476065600547775,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.43483333333333324,
+   "models_beaten": "2/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "TUT2017__AcousticSceneClassification": {
+  "headline": "accuracy",
+  "value": 0.1415026113671274,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.15053849206349193,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "TUT2017__AcousticSceneComparison": {
+  "headline": "accuracy",
+  "value": 0.48102857142857164,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.488,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "TempoComparison__MultiAudio": {
+  "headline": "accuracy",
+  "value": 0.3085690476190475,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.375,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "TempoComparison__PitchLoudnessTempoContourDescription": {
+  "headline": "accuracy",
+  "value": 0.1919629707553124,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.22001893540921547,
+   "models_beaten": "4/7",
+   "majority_beats": "7/7"
+  }
+ },
+ "TempoComparison__SingleAudio": {
+  "headline": "accuracy",
+  "value": 0.30910476190476194,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.382,
+   "models_beaten": "1/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "TempoComparison__TempoLoudnessJointComparison": {
+  "headline": "accuracy",
+  "value": 0.19288333333333152,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.22341666666666454,
+   "models_beaten": "1/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "TemporalMasking__TemporalMaskingDetection": {
+  "headline": "accuracy",
+  "value": 0.34057380952380967,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.408,
+   "models_beaten": "2/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "TemporalMasking__TransientDetection": {
+  "headline": "accuracy",
+  "value": 0.41733333333333084,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.518,
+   "models_beaten": "1/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "TinyStress__StressMeaningChoice": {
+  "headline": "accuracy",
+  "value": 0.4201190476190514,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4315,
+   "models_beaten": "4/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "UASpeech__ASR": {
+  "headline": "wer",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "0/7"
+  }
+ },
+ "UASpeech__DysarthriaSeverityComparison": {
+  "headline": "accuracy",
+  "value": 0.3166190476190473,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.33899999999999936,
+   "models_beaten": "1/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "UASpeech__DysarthriaSeverityEstimation": {
+  "headline": "accuracy",
+  "value": 0.17997665130568177,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.405,
+   "models_beaten": "2/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "UASpeech__DysarthriaTypeClassification": {
+  "headline": "accuracy",
+  "value": 0.21766771633384505,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.374,
+   "models_beaten": "0/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "UASpeech__DysarthricSpeechDetection": {
+  "headline": "accuracy",
+  "value": 0.4771717357910907,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.547,
+   "models_beaten": "1/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "VIMSketch__ImitationClosenessRatingEstimation": {
+  "headline": "mae",
+  "value": 19.63235294117647,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (67) for every item",
+  "extra": {
+   "constant": 67.0,
+   "constant_mean_mae": 20.07744705882352,
+   "models_beaten": "7/7"
+  }
+ },
+ "VIMSketch__ImitationToRecordingRetrieval": {
+  "headline": "accuracy",
+  "value": 0.4094166666666653,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.42433333333333234,
+   "models_beaten": "1/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "VIMSketch__VocalImitationClassification": {
+  "headline": "accuracy",
+  "value": 0.21073714797746948,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.22066666666666573,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "VggSound__AudioEventClassification": {
+  "headline": "accuracy",
+  "value": 0.21744047619047507,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.22344404761904688,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "VocalSet__MelodyExtraction": {
+  "headline": "note_error_rate",
+  "value": 1.0,
+  "plain_value": null,
+  "method": "empty_output",
+  "desc": "Empty answer for every item (all reference tokens deleted)",
+  "extra": {
+   "models_beaten": "7/7"
+  }
+ },
+ "VocalSet__SingerVerification": {
+  "headline": "accuracy",
+  "value": 0.5,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.509,
+   "models_beaten": "2/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "VocalSet__VocalDynamicsClassification": {
+  "headline": "accuracy",
+  "value": 0.3931276053078056,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.4648206199930338,
+   "models_beaten": "1/7",
+   "majority_beats": "6/7"
+  }
+ },
+ "VocalSet__VocalTechniqueClassification": {
+  "headline": "accuracy",
+  "value": 0.24370170265609645,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2953366174055828,
+   "models_beaten": "0/7",
+   "majority_beats": "2/7"
+  }
+ },
+ "VocalSound__MultiLabelVocalSoundClassification": {
+  "headline": "example_f1",
+  "value": 0.2724332296541673,
+  "plain_value": null,
+  "method": "label_rate_random",
+  "desc": "Random ticks: each listed option chosen with its label's share of correct answers in this set",
+  "extra": {
+   "uniform_random_subset": 0.333347505668937,
+   "majority_class": 0.20233333333333298,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "VocalSound__NonSpeechSpeakerVerification": {
+  "headline": "accuracy",
+  "value": 0.5,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.502,
+   "models_beaten": "4/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "VocalSound__TextToVocalSoundRetrieval": {
+  "headline": "accuracy",
+  "value": 0.3674166666666656,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.378,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "VocalSound__VocalSoundClassification": {
+  "headline": "accuracy",
+  "value": 0.20957621607782792,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2234666666666669,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "VoxCeleb1__SpeakerDiscriminability_ABX": {
+  "headline": "accuracy",
+  "value": 0.33066666666666533,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.3366666666666657,
+   "models_beaten": "2/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "VoxCeleb1__SpeakerSimilarityComparison": {
+  "headline": "accuracy",
+  "value": 0.5,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.5185,
+   "models_beaten": "2/7",
+   "majority_beats": "5/7"
+  }
+ },
+ "VoxCeleb1__SpeakerSimilarityEstimation": {
+  "headline": "srcc",
+  "value": 0.020931198096872407,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within the set), mean of 10 seeds",
+  "extra": {
+   "models_beaten": "1/7"
+  }
+ },
+ "VoxCeleb1__SpeakerVerification": {
+  "headline": "accuracy",
+  "value": 0.49358571428571424,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.523,
+   "models_beaten": "0/7",
+   "majority_beats": "1/7"
+  }
+ },
+ "iNatSounds__SpeciesNameClassification": {
+  "headline": "accuracy",
+  "value": 0.18040012800819175,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.18879404761904708,
+   "models_beaten": "0/7",
+   "majority_beats": "0/7"
+  }
+ },
+ "iNatSounds__SpeciesPairComparison": {
+  "headline": "accuracy",
+  "value": 0.4366714285714272,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.47133333333333305,
+   "models_beaten": "2/7",
+   "majority_beats": "4/7"
+  }
+ },
+ "iNatSounds__SpeciesSupercategoryClassification": {
+  "headline": "accuracy",
+  "value": 0.18428632872503636,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.483,
+   "models_beaten": "0/7",
+   "majority_beats": "3/7"
+  }
+ },
+ "AudioActivityDetection__AudioActivityLocalization": {
+  "headline": "frame_f1",
+  "value": 0.4534054741313715,
+  "plain_value": null,
+  "method": "whole_clip_active",
+  "desc": "The whole clip marked active, for every item (user 2026-12-04)",
+  "extra": {
+   "none_everywhere": 0.0,
+   "whole_clip_everywhere": 0.4534054741313715,
+   "shuffled_gold": 0.29002872662957335
+  }
+ },
+ "AudioCaps__ConciseAudioCaptioning": {
+  "headline": "fense",
+  "value": 0.22735012775326705,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference caption of another clip in the set, mean of 3 seeds",
+  "extra": {}
+ },
+ "FusionAudio__AudioCaptioning": {
+  "headline": "fense",
+  "value": 0.4472215828448534,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference caption of another clip in the set, mean of 3 seeds",
+  "extra": {}
+ },
+ "GLOBE__SpeakerAttributeUnderstandingAndASR": {
+  "headline": "saua_score",
+  "value": 0.11679957416037244,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Each asked attribute guessed uniformly among the set's gold values, no transcript (expected score)",
+  "extra": {
+   "label_space_sizes": {
+    "gender": 2,
+    "age": 7,
+    "accent": 16
+   },
+   "expected_attribute_accuracy": 0.23359914832074488,
+   "shuffled_gold_same_family": 0.17979002624671914,
+   "shuffled_gold_same_family_seeds": [
+    0.17941507311586052,
+    0.18841394825646793,
+    0.17154105736782901
+   ],
+   "empty_output": 0.0
+  }
+ },
+ "HarmonixSet__MusicStructureAnalysis": {
+  "headline": "hr3_f",
+  "value": 0.2401290148039642,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The section list (times and labels) of another song in the set, mean of 3 seeds",
+  "extra": {
+   "empty_output": 0.0,
+   "one_section_whole_song": 0.0
+  }
+ },
+ "JamendoMaxCap__MusicCaptioning": {
+  "headline": "spider",
+  "value": 0.12797623457492155,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference description of another clip in the set, mean of 3 seeds",
+  "extra": {}
+ },
+ "JamendoQA__LyricLineLocalization": {
+  "headline": "within_tol",
+  "value": 0.012,
+  "plain_value": null,
+  "method": "constant_median",
+  "desc": "The set's median gold value (26) for every item",
+  "extra": {
+   "constant": 26.0
+  }
+ },
+ "JamendoQA__MusicCaptioning": {
+  "headline": "spider",
+  "value": 0.11396332005217909,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference description of another clip in the set, mean of 3 seeds",
+  "extra": {}
+ },
+ "LibriSpeech__ForceAlignment": {
+  "headline": "word_boundary_f1_050",
+  "value": 0.014248965399404637,
+  "plain_value": null,
+  "method": "shuffled_gold_mapped",
+  "desc": "The given transcript with another clip's word times (its k-th word's times on this item's k-th word), mean of 3 seeds",
+  "extra": {
+   "shuffled_gold_plain": 0.000556867715114158,
+   "proportional_whole_clip": 0.03594677112736909
+  }
+ },
+ "MELD__DeliveryTaggedASR": {
+  "headline": "delivery_balanced_score",
+  "value": 0.07157738095238096,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The tagged reference transcript of another item in the set, mean of 3 seeds",
+  "extra": {
+   "empty_output": 0.0
+  }
+ },
+ "MUStARD++__ValenceAndArousalEstimation": {
+  "headline": "srcc_mean",
+  "value": -0.0003705821754281968,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "Another item's gold rating (shuffled within each dimension, valence / arousal), mean of 10 seeds",
+  "extra": {
+   "shuffled_gold_srcc_valence": 0.009321444530924008,
+   "shuffled_gold_srcc_arousal": -0.0100626088817804
+  }
+ },
+ "ParaSpeechCaps__DeliveryTaggedASR": {
+  "headline": "delivery_balanced_score",
+  "value": 0.039099345808610984,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The tagged reference transcript of another item in the set, mean of 3 seeds",
+  "extra": {
+   "empty_output": 0.0
+  }
+ },
+ "ParaSpeechCaps__SpeakingStyleCaptioning": {
+  "headline": "fense",
+  "value": 0.6499936709950368,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference caption of another clip in the set, mean of 3 seeds",
+  "extra": {}
+ },
+ "ParaSpeechCaps__StressedSpeechASR": {
+  "headline": "balanced_tagged_word_f1",
+  "value": 0.02951094061159913,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The stress-marked reference transcript of another item in the set, mean of 3 seeds",
+  "extra": {
+   "empty_output": 0.0
+  }
+ },
+ "SpokenSQuAD__SpokenReadingComprehensionQA": {
+  "headline": "accuracy",
+  "value": 0.2465499999999994,
+  "plain_value": null,
+  "method": "uniform_random_option",
+  "desc": "Random guess among each question's allowed answers (expected accuracy)",
+  "extra": {
+   "majority_class": 0.2509333333333328
+  }
+ },
+ "Stress17K__StressedSpeechASR": {
+  "headline": "balanced_tagged_word_f1",
+  "value": 0.02521160390733225,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The stress-marked reference transcript of another item in the set, mean of 3 seeds",
+  "extra": {
+   "empty_output": 0.0
+  }
+ },
+ "TUT2017__AcousticSceneChangeDetection": {
+  "headline": "boundary_f_0.5s",
+  "value": 0.09266666666666667,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The reference answer (change time or \"no change\") of another clip in the set, mean of 3 seeds",
+  "extra": {
+   "always_no_change": 0.0,
+   "always_no_change_accuracy": 0.5
+  }
+ },
+ "TinyStress__StressedSpeechASR": {
+  "headline": "balanced_tagged_word_f1",
+  "value": 0.027135054128081523,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The stress-marked reference transcript of another item in the set, mean of 3 seeds",
+  "extra": {
+   "empty_output": 0.0
+  }
+ },
+ "VocalSet__MelodyExtractionFull": {
+  "headline": "psds1",
+  "value": 0.0,
+  "plain_value": null,
+  "method": "shuffled_gold",
+  "desc": "The timed notes of another recording in the set, mean of 3 seeds",
+  "extra": {
+   "none_or_empty": 0.0
+  }
+ }
+}

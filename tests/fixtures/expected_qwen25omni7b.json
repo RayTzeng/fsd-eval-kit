@@ -1,0 +1,84 @@
+{
+ "model": "Qwen2.5-Omni-7B",
+ "source": "published full-set report (passes 1-3), scored 2026-12",
+ "sets": {
+  "LibriSpeech__ASR": {
+   "n": 1000,
+   "failure_rate": 0.0,
+   "headline": "wer",
+   "metrics": {
+    "wer": 0.0444106463878327,
+    "wer_sub": 0.03482889733840304,
+    "wer_del": 0.006641318124207858,
+    "wer_ins": 0.0029404309252217997
+   }
+  },
+  "TUT2017__AcousticSceneClassification": {
+   "n": 1000,
+   "failure_rate": 0.0,
+   "headline": "accuracy",
+   "metrics": {
+    "accuracy": 0.646,
+    "n_single": 849,
+    "n_statements": 151,
+    "accuracy_single": 0.6749116607773852,
+    "accuracy_statements": 0.48344370860927155,
+    "statements_example_f1": 0.756890570797856,
+    "macro_f1_single": 0.674666621983829
+   }
+  },
+  "AMI__MultiTalkerASR": {
+   "n": 1000,
+   "failure_rate": 0.0,
+   "headline": "pc_cpwer",
+   "metrics": {
+    "pc_cpwer": 0.8075140681893412,
+    "pc_cpwer_sub": 0.17054858415335078,
+    "pc_cpwer_del": 0.39652733893051667,
+    "pc_cpwer_ins": 0.24043814510547382,
+    "pc_pyform_agree": 0.99,
+    "cpwer": 0.6731702865486403,
+    "cpwer_sub": 0.12204781894506296,
+    "cpwer_del": 0.327340755612338,
+    "cpwer_ins": 0.22378171199123928,
+    "missed_speaker_rate": 0.27552986512524086,
+    "falarm_speaker_per_item": 0.636,
+    "speaker_count_accuracy": 0.479,
+    "pyform_agree": 0.989,
+    "cpwer_spk_capped": 13
+   }
+  },
+  "CoVoST2__SpeechTranslation_de-en": {
+   "n": 1000,
+   "failure_rate": 0.0,
+   "headline": "comet22",
+   "metrics": {
+    "comet22": 0.8545881172716617,
+    "bleu": 38.73115965708354,
+    "chrf": 62.54377182932728
+   }
+  },
+  "AudioCaps__ConciseAudioCaptioning": {
+   "n": 879,
+   "failure_rate": 0.0,
+   "headline": "fense",
+   "metrics": {
+    "fense": 0.5967629074940164,
+    "sbert_sim": 0.5981671763149612,
+    "fer": 0.0034129692832764505,
+    "fense_std": 0.5967628746233092,
+    "sbert_sim_std": 0.5981671432916825,
+    "fer_std": 0.0034129692832764505,
+    "bleu_1": 0.6038969046737447,
+    "bleu_2": 0.4124846272872546,
+    "bleu_3": 0.27892416854473717,
+    "bleu_4": 0.18319249314550923,
+    "meteor": 0.22464498545164005,
+    "rouge_l": 0.4412456933781993,
+    "cider_d": 0.5686235894135204,
+    "spice": 0.16623969185008572,
+    "spider": 0.36743164063180306
+   }
+  }
+ }
+}

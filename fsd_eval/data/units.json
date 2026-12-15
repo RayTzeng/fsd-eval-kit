@@ -1,0 +1,5817 @@
+[
+ {
+  "key": "Ali_Meeting__ConversationDynamics",
+  "dataset": "Ali_Meeting",
+  "task": "ConversationDynamics",
+  "taxonomy_task": "Conversation dynamics",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: conversation dynamics on 14 s - 3 min meeting windows (talks most/least, turns, questions, chime-ins, backchannels, longest silence, interruptions)",
+  "qa_dir": "QA/Ali_Meeting/ConversationDynamics",
+  "test_files": [
+   "QA/Ali_Meeting/ConversationDynamics/test.jsonl.gz"
+  ],
+  "test_rows": 2567,
+  "test_clips": 807,
+  "test_hours": 18.043,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Ali_Meeting__MultiTalkerASR",
+  "dataset": "Ali_Meeting",
+  "task": "MultiTalkerASR",
+  "taxonomy_task": "Multi-talker ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: multi-talker ASR",
+  "qa_dir": "QA/Ali_Meeting/MultiTalkerASR",
+  "test_files": [
+   "QA/Ali_Meeting/MultiTalkerASR/test.jsonl.gz"
+  ],
+  "test_rows": 2771,
+  "test_clips": 2771,
+  "test_hours": 9.228,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "Ali_Meeting__MultiTargetSpeakerASR",
+  "dataset": "Ali_Meeting",
+  "task": "MultiTargetSpeakerASR",
+  "taxonomy_task": "Multi-target speaker ASR",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: multi-target-speaker ASR (2 voice samples + meeting; heard / heard-first / per-sample transcripts)",
+  "qa_dir": "QA/Ali_Meeting/MultiTargetSpeakerASR",
+  "test_files": [
+   "QA/Ali_Meeting/MultiTargetSpeakerASR/test.jsonl.gz"
+  ],
+  "test_rows": 3023,
+  "test_clips": 2659,
+  "test_hours": 14.58,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "Ali_Meeting__SpeakerCounting",
+  "dataset": "Ali_Meeting",
+  "task": "SpeakerCounting",
+  "taxonomy_task": "Speaker counting",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "regression: count (1-4)",
+  "qa_dir": "QA/Ali_Meeting/SpeakerCounting",
+  "test_files": [
+   "QA/Ali_Meeting/SpeakerCounting/test.jsonl.gz"
+  ],
+  "test_rows": 8313,
+  "test_clips": 2771,
+  "test_hours": 9.228,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Ali_Meeting__SpeakerDiarization",
+  "dataset": "Ali_Meeting",
+  "task": "SpeakerDiarization",
+  "taxonomy_task": "Speaker diarization",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: speaker diarization (who-spoke-when list, per-person intervals, timed transcript, point query, entry time)",
+  "qa_dir": "QA/Ali_Meeting/SpeakerDiarization",
+  "test_files": [
+   "QA/Ali_Meeting/SpeakerDiarization/test.jsonl.gz"
+  ],
+  "test_rows": 5187,
+  "test_clips": 2678,
+  "test_hours": 8.811,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Ali_Meeting__SpeakerDiarizationAndASR",
+  "dataset": "Ali_Meeting",
+  "task": "SpeakerDiarizationAndASR",
+  "taxonomy_task": "Speaker diarization with transcription",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: timed speaker-labelled transcript and time / quote queries",
+  "qa_dir": "QA/Ali_Meeting/SpeakerDiarizationAndASR",
+  "test_files": [
+   "QA/Ali_Meeting/SpeakerDiarizationAndASR/test.jsonl.gz"
+  ],
+  "test_rows": 2766,
+  "test_clips": 2766,
+  "test_hours": 9.196,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Ali_Meeting__SpokenConversationQuestionAnswering",
+  "dataset": "Ali_Meeting",
+  "task": "SpokenConversationQuestionAnswering",
+  "taxonomy_task": "Spoken conversation question answering",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: spoken QA over a Mandarin meeting excerpt in English and Chinese forms: factual short answer / 2-3-option MCQ, topic choice",
+  "qa_dir": "QA/Ali_Meeting/SpokenConversationQuestionAnswering",
+  "test_files": [
+   "QA/Ali_Meeting/SpokenConversationQuestionAnswering/test.jsonl.gz"
+  ],
+  "test_rows": 1580,
+  "test_clips": 900,
+  "test_hours": 6.906,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Ali_Meeting__TargetSpeakerASR",
+  "dataset": "Ali_Meeting",
+  "task": "TargetSpeakerASR",
+  "taxonomy_task": "Target-speaker ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: target-speaker ASR",
+  "qa_dir": "QA/Ali_Meeting/TargetSpeakerASR",
+  "test_files": [
+   "QA/Ali_Meeting/TargetSpeakerASR/test.jsonl.gz"
+  ],
+  "test_rows": 13101,
+  "test_clips": 12656,
+  "test_hours": 83.325,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "Ali_Meeting__TargetSpeakerDiarization",
+  "dataset": "Ali_Meeting",
+  "task": "TargetSpeakerDiarization",
+  "taxonomy_task": "Target-speaker diarization",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: target-speaker diarization (interval list, first/last time, point yes/no)",
+  "qa_dir": "QA/Ali_Meeting/TargetSpeakerDiarization",
+  "test_files": [
+   "QA/Ali_Meeting/TargetSpeakerDiarization/test.jsonl.gz"
+  ],
+  "test_rows": 14222,
+  "test_clips": 12656,
+  "test_hours": 83.297,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AMI__CloseTalkOrFarFieldDetection",
+  "dataset": "AMI",
+  "task": "CloseTalkOrFarFieldDetection",
+  "taxonomy_task": "Close-talk or far-field detection",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: close-talk (headset mix) vs far-field (room microphone); matched pair (which is which) and single clip",
+  "qa_dir": "QA/AMI/CloseTalkOrFarFieldDetection",
+  "test_files": [
+   "QA/AMI/CloseTalkOrFarFieldDetection/test.jsonl.gz"
+  ],
+  "test_rows": 3796,
+  "test_clips": 3502,
+  "test_hours": 25.302,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AMI__ConversationDynamics",
+  "dataset": "AMI",
+  "task": "ConversationDynamics",
+  "taxonomy_task": "Conversation dynamics",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: conversation dynamics on 14 s - 3 min meeting windows (talks most/least, turns, questions, chime-ins, backchannels, longest silence, interruptions)",
+  "qa_dir": "QA/AMI/ConversationDynamics",
+  "test_files": [
+   "QA/AMI/ConversationDynamics/test.jsonl.gz"
+  ],
+  "test_rows": 2018,
+  "test_clips": 666,
+  "test_hours": 15.695,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AMI__DialogueActQuestions",
+  "dataset": "AMI",
+  "task": "DialogueActQuestions",
+  "taxonomy_task": "Dialogue act recognition",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: dialogue-act questions (requests yes/no / quote / who, suggestions quote / count, function MCQ, function-tagged transcript)",
+  "qa_dir": "QA/AMI/DialogueActQuestions",
+  "test_files": [
+   "QA/AMI/DialogueActQuestions/test.jsonl.gz"
+  ],
+  "test_rows": 851,
+  "test_clips": 697,
+  "test_hours": 2.271,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AMI__MultiTalkerASR",
+  "dataset": "AMI",
+  "task": "MultiTalkerASR",
+  "taxonomy_task": "Multi-talker ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: multi-talker ASR",
+  "qa_dir": "QA/AMI/MultiTalkerASR",
+  "test_files": [
+   "QA/AMI/MultiTalkerASR/test.jsonl.gz"
+  ],
+  "test_rows": 3606,
+  "test_clips": 3606,
+  "test_hours": 15.219,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "AMI__MultiTargetSpeakerASR",
+  "dataset": "AMI",
+  "task": "MultiTargetSpeakerASR",
+  "taxonomy_task": "Multi-target speaker ASR",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: multi-target-speaker ASR (2 voice samples + meeting; heard / heard-first / per-sample transcripts)",
+  "qa_dir": "QA/AMI/MultiTargetSpeakerASR",
+  "test_files": [
+   "QA/AMI/MultiTargetSpeakerASR/test.jsonl.gz"
+  ],
+  "test_rows": 2786,
+  "test_clips": 2452,
+  "test_hours": 14.636,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "AMI__SpeakerCounting",
+  "dataset": "AMI",
+  "task": "SpeakerCounting",
+  "taxonomy_task": "Speaker counting",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "regression: count (1-5)",
+  "qa_dir": "QA/AMI/SpeakerCounting",
+  "test_files": [
+   "QA/AMI/SpeakerCounting/test.jsonl.gz"
+  ],
+  "test_rows": 10818,
+  "test_clips": 3606,
+  "test_hours": 15.219,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AMI__SpeakerDiarizationAndASR",
+  "dataset": "AMI",
+  "task": "SpeakerDiarizationAndASR",
+  "taxonomy_task": "Speaker diarization with transcription",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: timed speaker-labelled transcript and time / quote queries",
+  "qa_dir": "QA/AMI/SpeakerDiarizationAndASR",
+  "test_files": [
+   "QA/AMI/SpeakerDiarizationAndASR/test.jsonl.gz"
+  ],
+  "test_rows": 3602,
+  "test_clips": 3602,
+  "test_hours": 15.198,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AMI__SpokenConversationQuestionAnswering",
+  "dataset": "AMI",
+  "task": "SpokenConversationQuestionAnswering",
+  "taxonomy_task": "Spoken conversation question answering",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: spoken QA over a meeting excerpt: factual short answer / 2-3-option MCQ, topic MCQ (5 groups), summary-point MCQ",
+  "qa_dir": "QA/AMI/SpokenConversationQuestionAnswering",
+  "test_files": [
+   "QA/AMI/SpokenConversationQuestionAnswering/test.jsonl.gz"
+  ],
+  "test_rows": 1532,
+  "test_clips": 781,
+  "test_hours": 6.244,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AMI__TargetSpeakerASR",
+  "dataset": "AMI",
+  "task": "TargetSpeakerASR",
+  "taxonomy_task": "Target-speaker ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: target-speaker ASR",
+  "qa_dir": "QA/AMI/TargetSpeakerASR",
+  "test_files": [
+   "QA/AMI/TargetSpeakerASR/test.jsonl.gz"
+  ],
+  "test_rows": 16331,
+  "test_clips": 15607,
+  "test_hours": 134.256,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "AMI__TargetSpeakerDiarization",
+  "dataset": "AMI",
+  "task": "TargetSpeakerDiarization",
+  "taxonomy_task": "Target-speaker diarization",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: target-speaker diarization (interval list, first/last time, point yes/no)",
+  "qa_dir": "QA/AMI/TargetSpeakerDiarization",
+  "test_files": [
+   "QA/AMI/TargetSpeakerDiarization/test.jsonl.gz"
+  ],
+  "test_rows": 17741,
+  "test_clips": 16331,
+  "test_hours": 136.274,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "ASCEND__CodeSwitchingASR",
+  "dataset": "ASCEND",
+  "task": "CodeSwitchingASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: code-switching ASR",
+  "qa_dir": "QA/ASCEND/CodeSwitchingASR",
+  "test_files": [
+   "QA/ASCEND/CodeSwitchingASR/test.jsonl.gz"
+  ],
+  "test_rows": 1161,
+  "test_clips": 1161,
+  "test_hours": 0.86,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "ASVspoof2024__SyntheticSpeechDetection",
+  "dataset": "ASVspoof2024",
+  "task": "SyntheticSpeechDetection",
+  "taxonomy_task": "Synthetic speech detection",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/ASVspoof2024/SyntheticSpeechDetection",
+  "test_files": [
+   "QA/ASVspoof2024/SyntheticSpeechDetection/test.jsonl.gz"
+  ],
+  "test_rows": 18216,
+  "test_clips": 16394,
+  "test_hours": 32.294,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ASVspoof2024__VoiceAuthenticityClassification",
+  "dataset": "ASVspoof2024",
+  "task": "VoiceAuthenticityClassification",
+  "taxonomy_task": "Voice authenticity classification",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: 3-way (same / different / synthetic) + accept/reject, reference + test audio",
+  "qa_dir": "QA/ASVspoof2024/VoiceAuthenticityClassification",
+  "test_files": [
+   "QA/ASVspoof2024/VoiceAuthenticityClassification/test.jsonl.gz"
+  ],
+  "test_rows": 2640,
+  "test_clips": 2400,
+  "test_hours": 6.882,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "AudioActivityDetection__AudibilityDetection",
+  "dataset": "AudioActivityDetection",
+  "task": "AudibilityDetection",
+  "taxonomy_task": "Audibility detection",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/AudioActivityDetection/AudibilityDetection",
+  "test_files": [
+   "QA/AudioActivityDetection/AudibilityDetection/test.jsonl.gz"
+  ],
+  "test_rows": 993,
+  "test_clips": 993,
+  "test_hours": 4.862,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "AudioActivityDetection__AudioActivityLocalization",
+  "dataset": "AudioActivityDetection",
+  "task": "AudioActivityLocalization",
+  "taxonomy_task": "Audio activity localisation",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: temporal localization",
+  "qa_dir": "QA/AudioActivityDetection/AudioActivityLocalization",
+  "test_files": [
+   "QA/AudioActivityDetection/AudioActivityLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 1512,
+  "test_clips": 756,
+  "test_hours": 3.703,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "AudioCaps__AudioCaptionMatching",
+  "dataset": "AudioCaps",
+  "task": "AudioCaptionMatching",
+  "taxonomy_task": "Audio caption matching",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "verification: caption vs recording (yes/no, why, find-and-fix, minimal pair, multi-recording which-or-none)",
+  "qa_dir": "QA/AudioCaps/AudioCaptionMatching",
+  "test_files": [
+   "QA/AudioCaps/AudioCaptionMatching/test.jsonl.gz"
+  ],
+  "test_rows": 2887,
+  "test_clips": 713,
+  "test_hours": 1.951,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AudioCaps__AudioToTextRetrieval",
+  "dataset": "AudioCaps",
+  "task": "AudioToTextRetrieval",
+  "taxonomy_task": "Audio-to-text retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: audio-to-text (caption choice)",
+  "qa_dir": "QA/AudioCaps/AudioToTextRetrieval",
+  "test_files": [
+   "QA/AudioCaps/AudioToTextRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 4698,
+  "test_clips": 840,
+  "test_hours": 2.32,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AudioCaps__ConciseAudioCaptioning",
+  "dataset": "AudioCaps",
+  "task": "ConciseAudioCaptioning",
+  "taxonomy_task": "Audio captioning",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "generation: concise captioning",
+  "qa_dir": "QA/AudioCaps/ConciseAudioCaptioning",
+  "test_files": [
+   "QA/AudioCaps/ConciseAudioCaptioning/test.jsonl.gz"
+  ],
+  "test_rows": 879,
+  "test_clips": 879,
+  "test_hours": 2.408,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AudioCaps__TextToAudioRetrieval",
+  "dataset": "AudioCaps",
+  "task": "TextToAudioRetrieval",
+  "taxonomy_task": "Text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (clip choice)",
+  "qa_dir": "QA/AudioCaps/TextToAudioRetrieval",
+  "test_files": [
+   "QA/AudioCaps/TextToAudioRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 4361,
+  "test_clips": 3727,
+  "test_hours": 32.887,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AudioSet__AudioCaptionMatching",
+  "dataset": "AudioSet",
+  "task": "AudioCaptionMatching",
+  "taxonomy_task": "Audio caption matching",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "verification: caption vs recording (yes/no, why, minimal pair, multi-recording which-or-none)",
+  "qa_dir": "QA/AudioSet/AudioCaptionMatching",
+  "test_files": [
+   "QA/AudioSet/AudioCaptionMatching/test.jsonl.gz"
+  ],
+  "test_rows": 3293,
+  "test_clips": 2356,
+  "test_hours": 6.519,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AudioSet__AudioToTextRetrieval",
+  "dataset": "AudioSet",
+  "task": "AudioToTextRetrieval",
+  "taxonomy_task": "Audio-to-text retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: audio-to-text (caption choice)",
+  "qa_dir": "QA/AudioSet/AudioToTextRetrieval",
+  "test_files": [
+   "QA/AudioSet/AudioToTextRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 27312,
+  "test_clips": 22713,
+  "test_hours": 62.76,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AudioSet__MultiLabelAudioEventClassification",
+  "dataset": "AudioSet",
+  "task": "MultiLabelAudioEventClassification",
+  "taxonomy_task": "Sound event tagging (multi-label)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/AudioSet/MultiLabelAudioEventClassification",
+  "test_files": [
+   "QA/AudioSet/MultiLabelAudioEventClassification/test.jsonl.gz"
+  ],
+  "test_rows": 40123,
+  "test_clips": 17217,
+  "test_hours": 47.484,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "AudioSet__TextToAudioRetrieval",
+  "dataset": "AudioSet",
+  "task": "TextToAudioRetrieval",
+  "taxonomy_task": "Text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (clip choice, multi-audio)",
+  "qa_dir": "QA/AudioSet/TextToAudioRetrieval",
+  "test_files": [
+   "QA/AudioSet/TextToAudioRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 25073,
+  "test_clips": 18738,
+  "test_hours": 147.382,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AudioSet__VocalSoundClassification",
+  "dataset": "AudioSet",
+  "task": "VocalSoundClassification",
+  "taxonomy_task": "Vocal sound tagging (multi-label)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/AudioSet/VocalSoundClassification",
+  "test_files": [
+   "QA/AudioSet/VocalSoundClassification/test.jsonl.gz"
+  ],
+  "test_rows": 2797,
+  "test_clips": 1463,
+  "test_hours": 4.033,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "AudioSet-Strong__AudioQueriedSoundEventLocalization",
+  "dataset": "AudioSet-Strong",
+  "task": "AudioQueriedSoundEventLocalization",
+  "taxonomy_task": "Audio-queried sound event localization",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: reference-queried sound event localization (multi-audio: example crop + target clips)",
+  "qa_dir": "QA/AudioSet-Strong/AudioQueriedSoundEventLocalization",
+  "test_files": [
+   "QA/AudioSet-Strong/AudioQueriedSoundEventLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 2726,
+  "test_clips": 2598,
+  "test_hours": 11.322,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "AudioSet-Strong__AudioTemporalUnderstanding",
+  "dataset": "AudioSet-Strong",
+  "task": "AudioTemporalUnderstanding",
+  "taxonomy_task": "Sound event temporal understanding",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: event-anchored temporal relations (order, overlap, duration, what plays when X starts/stops, within, count during)",
+  "qa_dir": "QA/AudioSet-Strong/AudioTemporalUnderstanding",
+  "test_files": [
+   "QA/AudioSet-Strong/AudioTemporalUnderstanding/test.jsonl.gz"
+  ],
+  "test_rows": 23800,
+  "test_clips": 15809,
+  "test_hours": 43.62,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "AudioSet-Strong__SoundEventDetection",
+  "dataset": "AudioSet-Strong",
+  "task": "SoundEventDetection",
+  "taxonomy_task": "Sound event detection (timestamps)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: sound event detection",
+  "qa_dir": "QA/AudioSet-Strong/SoundEventDetection",
+  "test_files": [
+   "QA/AudioSet-Strong/SoundEventDetection/test.jsonl.gz"
+  ],
+  "test_rows": 35811,
+  "test_clips": 16589,
+  "test_hours": 45.759,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "AudioSet-Strong__TimeAwareTextToAudioRetrieval",
+  "dataset": "AudioSet-Strong",
+  "task": "TimeAwareTextToAudioRetrieval",
+  "taxonomy_task": "Time-aware text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (clip choice, multi-audio)",
+  "qa_dir": "QA/AudioSet-Strong/TimeAwareTextToAudioRetrieval",
+  "test_files": [
+   "QA/AudioSet-Strong/TimeAwareTextToAudioRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 12923,
+  "test_clips": 6927,
+  "test_hours": 35.695,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "AVID__SoundPressureLevelEstimation",
+  "dataset": "AVID",
+  "task": "SoundPressureLevelEstimation",
+  "taxonomy_task": "Sound pressure level estimation",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/AVID/SoundPressureLevelEstimation",
+  "test_files": [
+   "QA/AVID/SoundPressureLevelEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 1600,
+  "test_clips": 800,
+  "test_hours": 0.854,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "AVID__VocalIntensityClassification",
+  "dataset": "AVID",
+  "task": "VocalIntensityClassification",
+  "taxonomy_task": "Vocal intensity classification",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: single-label (ordinal)",
+  "qa_dir": "QA/AVID/VocalIntensityClassification",
+  "test_files": [
+   "QA/AVID/VocalIntensityClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1600,
+  "test_clips": 800,
+  "test_hours": 0.854,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "BVCC__QualityPreferencePair",
+  "dataset": "BVCC",
+  "task": "QualityPreferencePair",
+  "taxonomy_task": "Quality comparison",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio (2-3 recordings, which rated higher / coarse gap / rank / odd one out)",
+  "qa_dir": "QA/BVCC/QualityPreferencePair",
+  "test_files": [
+   "QA/BVCC/QualityPreferencePair/test.jsonl.gz"
+  ],
+  "test_rows": 3098,
+  "test_clips": 1549,
+  "test_hours": 3.435,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "BVCC__SpeechQualityAssessment",
+  "dataset": "BVCC",
+  "task": "SpeechQualityAssessment",
+  "taxonomy_task": "Quality rating (MOS)",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/BVCC/SpeechQualityAssessment",
+  "test_files": [
+   "QA/BVCC/SpeechQualityAssessment/test.jsonl.gz"
+  ],
+  "test_rows": 8528,
+  "test_clips": 1066,
+  "test_hours": 1.195,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "Clotho__AudioCaptionMatching",
+  "dataset": "Clotho",
+  "task": "AudioCaptionMatching",
+  "taxonomy_task": "Audio caption matching",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "verification: caption vs recording (yes/no, why, find-and-fix, minimal pair, multi-recording which-or-none)",
+  "qa_dir": "QA/Clotho/AudioCaptionMatching",
+  "test_files": [
+   "QA/Clotho/AudioCaptionMatching/test.jsonl.gz"
+  ],
+  "test_rows": 1745,
+  "test_clips": 524,
+  "test_hours": 3.285,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Clotho__AudioToTextRetrieval",
+  "dataset": "Clotho",
+  "task": "AudioToTextRetrieval",
+  "taxonomy_task": "Audio-to-text retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: audio-to-text (caption choice)",
+  "qa_dir": "QA/Clotho/AudioToTextRetrieval",
+  "test_files": [
+   "QA/Clotho/AudioToTextRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 4142,
+  "test_clips": 900,
+  "test_hours": 5.617,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Clotho__TextToAudioRetrieval",
+  "dataset": "Clotho",
+  "task": "TextToAudioRetrieval",
+  "taxonomy_task": "Text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (clip choice)",
+  "qa_dir": "QA/Clotho/TextToAudioRetrieval",
+  "test_files": [
+   "QA/Clotho/TextToAudioRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 3830,
+  "test_clips": 3242,
+  "test_hours": 63.951,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Counting__SoundEventCounting",
+  "dataset": "Counting",
+  "task": "SoundEventCounting",
+  "taxonomy_task": "Sound-event repetition counting",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: count",
+  "qa_dir": "QA/Counting/SoundEventCounting",
+  "test_files": [
+   "QA/Counting/SoundEventCounting/test.jsonl.gz"
+  ],
+  "test_rows": 2432,
+  "test_clips": 2432,
+  "test_hours": 10.133,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Counting__TimeWindowedEventCounting",
+  "dataset": "Counting",
+  "task": "TimeWindowedEventCounting",
+  "taxonomy_task": "Time-windowed event counting",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: count",
+  "qa_dir": "QA/Counting/TimeWindowedEventCounting",
+  "test_files": [
+   "QA/Counting/TimeWindowedEventCounting/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 2000,
+  "test_hours": 8.333,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "CoVoST2__CrossLingualClipMatching",
+  "dataset": "CoVoST2",
+  "task": "CrossLingualClipMatching",
+  "taxonomy_task": "Cross-lingual clip matching",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "retrieval: cross-lingual text-to-audio (2-3 same-speaker clips) and audio-to-text (2-4 English options) + verify",
+  "qa_dir": "QA/CoVoST2/CrossLingualClipMatching",
+  "test_files": [
+   "QA/CoVoST2/CrossLingualClipMatching/test.jsonl.gz"
+  ],
+  "test_rows": 10135,
+  "test_clips": 8424,
+  "test_hours": 22.989,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "CoVoST2__SpeechTranslation_de-en",
+  "dataset": "CoVoST2",
+  "task": "SpeechTranslation_de-en",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: speech translation",
+  "qa_dir": "QA/CoVoST2/SpeechTranslation_de-en",
+  "test_files": [
+   "QA/CoVoST2/SpeechTranslation_de-en/test.jsonl.gz"
+  ],
+  "test_rows": 27022,
+  "test_clips": 13511,
+  "test_hours": 21.546,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "CoVoST2__SpeechTranslation_es-en",
+  "dataset": "CoVoST2",
+  "task": "SpeechTranslation_es-en",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: speech translation",
+  "qa_dir": "QA/CoVoST2/SpeechTranslation_es-en",
+  "test_files": [
+   "QA/CoVoST2/SpeechTranslation_es-en/test.jsonl.gz"
+  ],
+  "test_rows": 26442,
+  "test_clips": 13221,
+  "test_hours": 22.713,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "CoVoST2__SpeechTranslation_zh-en",
+  "dataset": "CoVoST2",
+  "task": "SpeechTranslation_zh-en",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: speech translation",
+  "qa_dir": "QA/CoVoST2/SpeechTranslation_zh-en",
+  "test_files": [
+   "QA/CoVoST2/SpeechTranslation_zh-en/test.jsonl.gz"
+  ],
+  "test_rows": 73470,
+  "test_clips": 4898,
+  "test_hours": 8.244,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "CS-FLEURS__CodeSwitchedTranslation",
+  "dataset": "CS-FLEURS",
+  "task": "CodeSwitchedTranslation",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: code-switched speech translation",
+  "qa_dir": "QA/CS-FLEURS/CodeSwitchedTranslation",
+  "test_files": [
+   "QA/CS-FLEURS/CodeSwitchedTranslation/test.jsonl.gz"
+  ],
+  "test_rows": 22642,
+  "test_clips": 11321,
+  "test_hours": 35.821,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "CS-FLEURS__CodeSwitchedWordAlignedASR",
+  "dataset": "CS-FLEURS",
+  "task": "CodeSwitchedWordAlignedASR",
+  "taxonomy_task": "Word-timestamped ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: code-switched word-timestamped ASR + time-cut transcription + speech offset + word duration (MCQ/pair)",
+  "qa_dir": "QA/CS-FLEURS/CodeSwitchedWordAlignedASR",
+  "test_files": [
+   "QA/CS-FLEURS/CodeSwitchedWordAlignedASR/test.jsonl.gz"
+  ],
+  "test_rows": 8492,
+  "test_clips": 8492,
+  "test_hours": 26.874,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "CS-FLEURS__CodeSwitchingASR",
+  "dataset": "CS-FLEURS",
+  "task": "CodeSwitchingASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: code-switching ASR",
+  "qa_dir": "QA/CS-FLEURS/CodeSwitchingASR",
+  "test_files": [
+   "QA/CS-FLEURS/CodeSwitchingASR/test.jsonl.gz"
+  ],
+  "test_rows": 11321,
+  "test_clips": 11321,
+  "test_hours": 35.821,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "CS-FLEURS__LanguagePairIdentification",
+  "dataset": "CS-FLEURS",
+  "task": "LanguagePairIdentification",
+  "taxonomy_task": "Code-switched language pair identification",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/CS-FLEURS/LanguagePairIdentification",
+  "test_files": [
+   "QA/CS-FLEURS/LanguagePairIdentification/test.jsonl.gz"
+  ],
+  "test_rows": 11321,
+  "test_clips": 11321,
+  "test_hours": 35.821,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "DurationComparison__AudioSegmentLocalization",
+  "dataset": "DurationComparison",
+  "task": "AudioSegmentLocalization",
+  "taxonomy_task": "Audio segment localization",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: segment localisation in a sequence clip (k-th / extreme sound times, sound at T incl. silence, at-T comparison, timeline, time / position MCQ)",
+  "qa_dir": "QA/DurationComparison/AudioSegmentLocalization",
+  "test_files": [
+   "QA/DurationComparison/AudioSegmentLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 1250,
+  "test_clips": 1,
+  "test_hours": 0.01,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "DurationComparison__DurationLoudnessJointComparison",
+  "dataset": "DurationComparison",
+  "task": "DurationLoudnessJointComparison",
+  "taxonomy_task": "Duration/tempo + loudness joint comparison",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio, two quantities (duration + loudness; joint extremes / coincidence / pair / combination MCQ / filter / cross-extreme / two rankings)",
+  "qa_dir": "QA/DurationComparison/DurationLoudnessJointComparison",
+  "test_files": [
+   "QA/DurationComparison/DurationLoudnessJointComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1109,
+  "test_clips": 976,
+  "test_hours": 2.506,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "DurationComparison__MultipleAudio",
+  "dataset": "DurationComparison",
+  "task": "MultipleAudio",
+  "taxonomy_task": "Duration comparison across clips",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio",
+  "qa_dir": "QA/DurationComparison/MultipleAudio",
+  "test_files": [
+   "QA/DurationComparison/MultipleAudio/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 2.858,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "DurationComparison__SingleAudio",
+  "dataset": "DurationComparison",
+  "task": "SingleAudio",
+  "taxonomy_task": "Duration comparison within a clip",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-segment",
+  "qa_dir": "QA/DurationComparison/SingleAudio",
+  "test_files": [
+   "QA/DurationComparison/SingleAudio/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 5.927,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "EasyCall__DysarthriaSeverityComparison",
+  "dataset": "EasyCall",
+  "task": "DysarthriaSeverityComparison",
+  "taxonomy_task": "Dysarthria severity comparison",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio (2-3 speakers, same prompt; whose dysarthria is rated more severe / which has none / how many / same level / order)",
+  "qa_dir": "QA/EasyCall/DysarthriaSeverityComparison",
+  "test_files": [
+   "QA/EasyCall/DysarthriaSeverityComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1175,
+  "test_clips": 969,
+  "test_hours": 1.101,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "EasyCall__DysarthriaSeverityEstimation",
+  "dataset": "EasyCall",
+  "task": "DysarthriaSeverityEstimation",
+  "taxonomy_task": "Dysarthria severity",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "regression: ordinal scale (0-5)",
+  "qa_dir": "QA/EasyCall/DysarthriaSeverityEstimation",
+  "test_files": [
+   "QA/EasyCall/DysarthriaSeverityEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 8648,
+  "test_clips": 8648,
+  "test_hours": 9.835,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "EasyCall__DysarthriaTypeClassification",
+  "dataset": "EasyCall",
+  "task": "DysarthriaTypeClassification",
+  "taxonomy_task": "Dysarthria type",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/EasyCall/DysarthriaTypeClassification",
+  "test_files": [
+   "QA/EasyCall/DysarthriaTypeClassification/test.jsonl.gz"
+  ],
+  "test_rows": 8648,
+  "test_clips": 8648,
+  "test_hours": 9.835,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "EasyCall__DysarthricSpeechDetection",
+  "dataset": "EasyCall",
+  "task": "DysarthricSpeechDetection",
+  "taxonomy_task": "Dysarthria detection",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/EasyCall/DysarthricSpeechDetection",
+  "test_files": [
+   "QA/EasyCall/DysarthricSpeechDetection/test.jsonl.gz"
+  ],
+  "test_rows": 9047,
+  "test_clips": 9047,
+  "test_hours": 10.335,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "FLEURS__ConcatenatedMultilingualASR",
+  "dataset": "FLEURS",
+  "task": "ConcatenatedMultilingualASR",
+  "taxonomy_task": "Concatenated multilingual ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: concatenated multilingual ASR (2-3 utterances in one rendered clip): per-part transcript with language, language-selected / positional transcription, language order, language at position, language count, presence",
+  "qa_dir": "QA/FLEURS/ConcatenatedMultilingualASR",
+  "test_files": [
+   "QA/FLEURS/ConcatenatedMultilingualASR/test.jsonl.gz"
+  ],
+  "test_rows": 1249,
+  "test_clips": 1000,
+  "test_hours": 8.294,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "FLEURS__LanguageGroupClassification",
+  "dataset": "FLEURS",
+  "task": "LanguageGroupClassification",
+  "taxonomy_task": "Language group classification",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/FLEURS/LanguageGroupClassification",
+  "test_files": [
+   "QA/FLEURS/LanguageGroupClassification/test.jsonl.gz"
+  ],
+  "test_rows": 77810,
+  "test_clips": 77810,
+  "test_hours": 282.805,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "FLEURS__LanguageIdentification",
+  "dataset": "FLEURS",
+  "task": "LanguageIdentification",
+  "taxonomy_task": "Language identification",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/FLEURS/LanguageIdentification",
+  "test_files": [
+   "QA/FLEURS/LanguageIdentification/test.jsonl.gz"
+  ],
+  "test_rows": 77810,
+  "test_clips": 77810,
+  "test_hours": 282.805,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "FLEURS__MultilingualASR",
+  "dataset": "FLEURS",
+  "task": "MultilingualASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: multilingual ASR",
+  "qa_dir": "QA/FLEURS/MultilingualASR",
+  "test_files": [
+   "QA/FLEURS/MultilingualASR/test.jsonl.gz"
+  ],
+  "test_rows": 77810,
+  "test_clips": 77810,
+  "test_hours": 282.805,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "FLEURS__MultilingualSemanticMatching",
+  "dataset": "FLEURS",
+  "task": "MultilingualSemanticMatching",
+  "taxonomy_task": "Multilingual semantic matching",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio cross-lingual sentence matching (2-3 clips)",
+  "qa_dir": "QA/FLEURS/MultilingualSemanticMatching",
+  "test_files": [
+   "QA/FLEURS/MultilingualSemanticMatching/test.jsonl.gz"
+  ],
+  "test_rows": 10870,
+  "test_clips": 10870,
+  "test_hours": 99.925,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "FLEURS__MultilingualSpokenQuestionAnswering",
+  "dataset": "FLEURS",
+  "task": "MultilingualSpokenQuestionAnswering",
+  "taxonomy_task": "Multilingual spoken question answering",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: cross-lingual spoken QA (English question, non-English speech, English span answer; 2-4 option MCQ slice)",
+  "qa_dir": "QA/FLEURS/MultilingualSpokenQuestionAnswering",
+  "test_files": [
+   "QA/FLEURS/MultilingualSpokenQuestionAnswering/test.jsonl.gz"
+  ],
+  "test_rows": 6000,
+  "test_clips": 6000,
+  "test_hours": 22.741,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "FLEURS__MultilingualWordAlignedASR",
+  "dataset": "FLEURS",
+  "task": "MultilingualWordAlignedASR",
+  "taxonomy_task": "Word-timestamped ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: word-timestamped ASR + time-cut transcription + speech onset/offset + word duration (MCQ/pair)",
+  "qa_dir": "QA/FLEURS/MultilingualWordAlignedASR",
+  "test_files": [
+   "QA/FLEURS/MultilingualWordAlignedASR/test.jsonl.gz"
+  ],
+  "test_rows": 68154,
+  "test_clips": 68154,
+  "test_hours": 252.306,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "FLEURS__SpeakerGenderClassification",
+  "dataset": "FLEURS",
+  "task": "SpeakerGenderClassification",
+  "taxonomy_task": "Speaker gender",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/FLEURS/SpeakerGenderClassification",
+  "test_files": [
+   "QA/FLEURS/SpeakerGenderClassification/test.jsonl.gz"
+  ],
+  "test_rows": 77810,
+  "test_clips": 77810,
+  "test_hours": 282.805,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "FLEURS__SpeechTranslation",
+  "dataset": "FLEURS",
+  "task": "SpeechTranslation",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: speech translation",
+  "qa_dir": "QA/FLEURS/SpeechTranslation",
+  "test_files": [
+   "QA/FLEURS/SpeechTranslation/test.jsonl.gz"
+  ],
+  "test_rows": 107697,
+  "test_clips": 77546,
+  "test_hours": 281.906,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "FSD50k__MultiLabelAudioEventClassification",
+  "dataset": "FSD50k",
+  "task": "MultiLabelAudioEventClassification",
+  "taxonomy_task": "Sound event tagging (multi-label)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/FSD50k/MultiLabelAudioEventClassification",
+  "test_files": [
+   "QA/FSD50k/MultiLabelAudioEventClassification/test.jsonl.gz"
+  ],
+  "test_rows": 16727,
+  "test_clips": 10231,
+  "test_hours": 27.846,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "FSD50k__SoundEventComparison",
+  "dataset": "FSD50k",
+  "task": "SoundEventComparison",
+  "taxonomy_task": "Sound pair comparison",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "comparison: multi-audio (2 clips; same kind of sound, which contains X, shared sound, broad group, name both)",
+  "qa_dir": "QA/FSD50k/SoundEventComparison",
+  "test_files": [
+   "QA/FSD50k/SoundEventComparison/test.jsonl.gz"
+  ],
+  "test_rows": 7489,
+  "test_clips": 5940,
+  "test_hours": 13.751,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "FSD50k__SoundEventPredominanceClassification",
+  "dataset": "FSD50k",
+  "task": "SoundEventPredominanceClassification",
+  "taxonomy_task": "Sound event predominance classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: binary per (clip, label) (predominant / not predominant) + pair form",
+  "qa_dir": "QA/FSD50k/SoundEventPredominanceClassification",
+  "test_files": [
+   "QA/FSD50k/SoundEventPredominanceClassification/test.jsonl.gz"
+  ],
+  "test_rows": 5760,
+  "test_clips": 2004,
+  "test_hours": 8.618,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "FusionAudio__AudioCaptioning",
+  "dataset": "FusionAudio",
+  "task": "AudioCaptioning",
+  "taxonomy_task": "Audio captioning",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "generation: captioning",
+  "qa_dir": "QA/FusionAudio/AudioCaptioning",
+  "test_files": [
+   "QA/FusionAudio/AudioCaptioning/test.jsonl.gz"
+  ],
+  "test_rows": 26721,
+  "test_clips": 26721,
+  "test_hours": 73.858,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "GiantStepKeys__GenreClassification",
+  "dataset": "GiantStepKeys",
+  "task": "GenreClassification",
+  "taxonomy_task": "Genre classification (single label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/GiantStepKeys/GenreClassification",
+  "test_files": [
+   "QA/GiantStepKeys/GenreClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1130,
+  "test_clips": 565,
+  "test_hours": 7.599,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "GiantStepKeys__HarmonicMixCompatibility",
+  "dataset": "GiantStepKeys",
+  "task": "HarmonicMixCompatibility",
+  "taxonomy_task": "Harmonic mix compatibility",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "comparison: multi-audio (2-3 clips; harmonic-mix verdict / key-relation MCQ / relation name / compatible-candidate pick)",
+  "qa_dir": "QA/GiantStepKeys/HarmonicMixCompatibility",
+  "test_files": [
+   "QA/GiantStepKeys/HarmonicMixCompatibility/test.jsonl.gz"
+  ],
+  "test_rows": 1704,
+  "test_clips": 1499,
+  "test_hours": 26.851,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "GiantStepKeys__MusicalKeyDetection",
+  "dataset": "GiantStepKeys",
+  "task": "MusicalKeyDetection",
+  "taxonomy_task": "Key detection",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/GiantStepKeys/MusicalKeyDetection",
+  "test_files": [
+   "QA/GiantStepKeys/MusicalKeyDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1208,
+  "test_clips": 604,
+  "test_hours": 8.099,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "GigaSpeech__ASR",
+  "dataset": "GigaSpeech",
+  "task": "ASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: ASR",
+  "qa_dir": "QA/GigaSpeech/ASR",
+  "test_files": [
+   "QA/GigaSpeech/ASR/test.jsonl.gz"
+  ],
+  "test_rows": 25618,
+  "test_clips": 25618,
+  "test_hours": 40.332,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "GigaSpeech__PunctuatedASR",
+  "dataset": "GigaSpeech",
+  "task": "PunctuatedASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: punctuated ASR",
+  "qa_dir": "QA/GigaSpeech/PunctuatedASR",
+  "test_files": [
+   "QA/GigaSpeech/PunctuatedASR/test.jsonl.gz"
+  ],
+  "test_rows": 25618,
+  "test_clips": 25618,
+  "test_hours": 40.332,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "GLOBE__AccentRobustASR",
+  "dataset": "GLOBE",
+  "task": "AccentRobustASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: ASR",
+  "qa_dir": "QA/GLOBE/AccentRobustASR",
+  "test_files": [
+   "QA/GLOBE/AccentRobustASR/test.jsonl.gz"
+  ],
+  "test_rows": 9179,
+  "test_clips": 9179,
+  "test_hours": 13.092,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "GLOBE__EnglishAccentClassification",
+  "dataset": "GLOBE",
+  "task": "EnglishAccentClassification",
+  "taxonomy_task": "Accent classification",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/GLOBE/EnglishAccentClassification",
+  "test_files": [
+   "QA/GLOBE/EnglishAccentClassification/test.jsonl.gz"
+  ],
+  "test_rows": 8941,
+  "test_clips": 8941,
+  "test_hours": 12.734,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "GLOBE__SpeakerAgeEstimation",
+  "dataset": "GLOBE",
+  "task": "SpeakerAgeEstimation",
+  "taxonomy_task": "Speaker age",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: single-label (ordinal)",
+  "qa_dir": "QA/GLOBE/SpeakerAgeEstimation",
+  "test_files": [
+   "QA/GLOBE/SpeakerAgeEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 9179,
+  "test_clips": 9179,
+  "test_hours": 13.092,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "GLOBE__SpeakerAttributeComparison",
+  "dataset": "GLOBE",
+  "task": "SpeakerAttributeComparison",
+  "taxonomy_task": "Speaker attribute comparison",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio (2-3 speakers; gender / accent / age relations)",
+  "qa_dir": "QA/GLOBE/SpeakerAttributeComparison",
+  "test_files": [
+   "QA/GLOBE/SpeakerAttributeComparison/test.jsonl.gz"
+  ],
+  "test_rows": 4713,
+  "test_clips": 2830,
+  "test_hours": 9.417,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "GLOBE__SpeakerAttributeUnderstandingAndASR",
+  "dataset": "GLOBE",
+  "task": "SpeakerAttributeUnderstandingAndASR",
+  "taxonomy_task": "Speaker attribute understanding and ASR",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: compositional (gender + accent + ASR; conditional routing)",
+  "qa_dir": "QA/GLOBE/SpeakerAttributeUnderstandingAndASR",
+  "test_files": [
+   "QA/GLOBE/SpeakerAttributeUnderstandingAndASR/test.jsonl.gz"
+  ],
+  "test_rows": 1324,
+  "test_clips": 662,
+  "test_hours": 0.903,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "GLOBE__SpeakerGenderClassification",
+  "dataset": "GLOBE",
+  "task": "SpeakerGenderClassification",
+  "taxonomy_task": "Speaker gender",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/GLOBE/SpeakerGenderClassification",
+  "test_files": [
+   "QA/GLOBE/SpeakerGenderClassification/test.jsonl.gz"
+  ],
+  "test_rows": 9175,
+  "test_clips": 9175,
+  "test_hours": 13.088,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "Harmonicity__HarmonicityClassification",
+  "dataset": "Harmonicity",
+  "task": "HarmonicityClassification",
+  "taxonomy_task": "Harmonicity classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/Harmonicity/HarmonicityClassification",
+  "test_files": [
+   "QA/Harmonicity/HarmonicityClassification/test.jsonl.gz"
+  ],
+  "test_rows": 942,
+  "test_clips": 848,
+  "test_hours": 1.617,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Harmonicity__PitchedEventCounting",
+  "dataset": "Harmonicity",
+  "task": "PitchedEventCounting",
+  "taxonomy_task": "Pitched event counting",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: count",
+  "qa_dir": "QA/Harmonicity/PitchedEventCounting",
+  "test_files": [
+   "QA/Harmonicity/PitchedEventCounting/test.jsonl.gz"
+  ],
+  "test_rows": 820,
+  "test_clips": 820,
+  "test_hours": 3.417,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "HarmonixSet__BeatAndDownbeatTracking",
+  "dataset": "HarmonixSet",
+  "task": "BeatAndDownbeatTracking",
+  "taxonomy_task": "Beat and downbeat tracking",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: beat/downbeat timestamps + bar counts",
+  "qa_dir": "QA/HarmonixSet/BeatAndDownbeatTracking",
+  "test_files": [
+   "QA/HarmonixSet/BeatAndDownbeatTracking/test.jsonl.gz"
+  ],
+  "test_rows": 727,
+  "test_clips": 511,
+  "test_hours": 6.283,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "HarmonixSet__GenreClassification",
+  "dataset": "HarmonixSet",
+  "task": "GenreClassification",
+  "taxonomy_task": "Genre classification (single label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/HarmonixSet/GenreClassification",
+  "test_files": [
+   "QA/HarmonixSet/GenreClassification/test.jsonl.gz"
+  ],
+  "test_rows": 192,
+  "test_clips": 96,
+  "test_hours": 0.8,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "HarmonixSet__MusicExcerptLocalization",
+  "dataset": "HarmonixSet",
+  "task": "MusicExcerptLocalization",
+  "taxonomy_task": "Music excerpt localization",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: excerpt localisation (multi-audio: full song + 10 s crop of the same file)",
+  "qa_dir": "QA/HarmonixSet/MusicExcerptLocalization",
+  "test_files": [
+   "QA/HarmonixSet/MusicExcerptLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 1840,
+  "test_clips": 1580,
+  "test_hours": 101.474,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "HarmonixSet__MusicStructureAnalysis",
+  "dataset": "HarmonixSet",
+  "task": "MusicStructureAnalysis",
+  "taxonomy_task": "Music structure analysis",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: timestamped segmentation",
+  "qa_dir": "QA/HarmonixSet/MusicStructureAnalysis",
+  "test_files": [
+   "QA/HarmonixSet/MusicStructureAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 931,
+  "test_clips": 95,
+  "test_hours": 5.726,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "HarmonixSet__TempoEstimation",
+  "dataset": "HarmonixSet",
+  "task": "TempoEstimation",
+  "taxonomy_task": "Tempo estimation",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/HarmonixSet/TempoEstimation",
+  "test_files": [
+   "QA/HarmonixSet/TempoEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 180,
+  "test_clips": 90,
+  "test_hours": 0.75,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "HarmonixSet__TimeSignatureClassification",
+  "dataset": "HarmonixSet",
+  "task": "TimeSignatureClassification",
+  "taxonomy_task": "Time signature classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/HarmonixSet/TimeSignatureClassification",
+  "test_files": [
+   "QA/HarmonixSet/TimeSignatureClassification/test.jsonl.gz"
+  ],
+  "test_rows": 234,
+  "test_clips": 117,
+  "test_hours": 0.975,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "ICSD__InfantCryAndSnoreLocalization",
+  "dataset": "ICSD",
+  "task": "InfantCryAndSnoreLocalization",
+  "taxonomy_task": "Sound event detection (timestamps)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: event localisation (first onset, first/last bout, span list, class+onset, time MCQ, window/point/before-after yes/no)",
+  "qa_dir": "QA/ICSD/InfantCryAndSnoreLocalization",
+  "test_files": [
+   "QA/ICSD/InfantCryAndSnoreLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 1175,
+  "test_clips": 1081,
+  "test_hours": 3.002,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "ICSD__InfantCryAndSnoringDetection",
+  "dataset": "ICSD",
+  "task": "InfantCryAndSnoringDetection",
+  "taxonomy_task": "Infant cry / snoring classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/ICSD/InfantCryAndSnoringDetection",
+  "test_files": [
+   "QA/ICSD/InfantCryAndSnoringDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1201,
+  "test_clips": 1081,
+  "test_hours": 3.002,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "iNatSounds__SpeciesNameClassification",
+  "dataset": "iNatSounds",
+  "task": "SpeciesNameClassification",
+  "taxonomy_task": "Species classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/iNatSounds/SpeciesNameClassification",
+  "test_files": [
+   "QA/iNatSounds/SpeciesNameClassification/test.jsonl.gz"
+  ],
+  "test_rows": 6015,
+  "test_clips": 6015,
+  "test_hours": 31.948,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "iNatSounds__SpeciesPairComparison",
+  "dataset": "iNatSounds",
+  "task": "SpeciesPairComparison",
+  "taxonomy_task": "Sound pair comparison",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "comparison: multi-audio (2-3 field recordings: same species, example matching, named species pick, species count / odd one out, taxonomic relation level)",
+  "qa_dir": "QA/iNatSounds/SpeciesPairComparison",
+  "test_files": [
+   "QA/iNatSounds/SpeciesPairComparison/test.jsonl.gz"
+  ],
+  "test_rows": 5263,
+  "test_clips": 4998,
+  "test_hours": 45.6,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "iNatSounds__SpeciesSupercategoryClassification",
+  "dataset": "iNatSounds",
+  "task": "SpeciesSupercategoryClassification",
+  "taxonomy_task": "Species group classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/iNatSounds/SpeciesSupercategoryClassification",
+  "test_files": [
+   "QA/iNatSounds/SpeciesSupercategoryClassification/test.jsonl.gz"
+  ],
+  "test_rows": 5005,
+  "test_clips": 5005,
+  "test_hours": 26.464,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "JamendoMaxCap__AudioCaptionMatching",
+  "dataset": "JamendoMaxCap",
+  "task": "AudioCaptionMatching",
+  "taxonomy_task": "Audio caption matching",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "verification: music description vs excerpt (yes/no, why, find-and-fix, minimal pair, multi-recording which-or-none)",
+  "qa_dir": "QA/JamendoMaxCap/AudioCaptionMatching",
+  "test_files": [
+   "QA/JamendoMaxCap/AudioCaptionMatching/test.jsonl.gz"
+  ],
+  "test_rows": 1067,
+  "test_clips": 615,
+  "test_hours": 5.017,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "JamendoMaxCap__AudioToTextRetrieval",
+  "dataset": "JamendoMaxCap",
+  "task": "AudioToTextRetrieval",
+  "taxonomy_task": "Audio-to-text retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: audio-to-text (caption choice)",
+  "qa_dir": "QA/JamendoMaxCap/AudioToTextRetrieval",
+  "test_files": [
+   "QA/JamendoMaxCap/AudioToTextRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 1199,
+  "test_clips": 994,
+  "test_hours": 8.056,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "JamendoMaxCap__MusicCaptioning",
+  "dataset": "JamendoMaxCap",
+  "task": "MusicCaptioning",
+  "taxonomy_task": "Audio captioning",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "generation: captioning",
+  "qa_dir": "QA/JamendoMaxCaps/MusicCaptioning",
+  "test_files": [
+   "eval/tasks/JamendoMaxCap__MusicCaptioning/pool/heldout_test.jsonl.gz"
+  ],
+  "test_rows": 2028,
+  "test_clips": 2028,
+  "test_hours": 16.529,
+  "status": "draft",
+  "lane": "L2",
+  "test_source": "held-out corpus clips, not train rows: the 30-s captioned clips of the tracks the training fixes of 2026-10-13 removed (JamendoMaxCap A2T/T2A test, TempoEstimation test) that are in a sibling JamendoMaxCap test split, references fixed as in training (eval/tasks/JamendoMaxCap__MusicCaptioning/make_pool.py)"
+ },
+ {
+  "key": "JamendoMaxCap__MusicExcerptLocalization",
+  "dataset": "JamendoMaxCap",
+  "task": "MusicExcerptLocalization",
+  "taxonomy_task": "Music excerpt localization",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: excerpt localisation (multi-audio: full piece + 10 s crop of the same file)",
+  "qa_dir": "QA/JamendoMaxCap/MusicExcerptLocalization",
+  "test_files": [
+   "QA/JamendoMaxCap/MusicExcerptLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 1216,
+  "test_clips": 1151,
+  "test_hours": 56.513,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "JamendoMaxCap__TempoEstimation",
+  "dataset": "JamendoMaxCap",
+  "task": "TempoEstimation",
+  "taxonomy_task": "Tempo estimation",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/JamendoMaxCaps/TempoEstimation",
+  "test_files": [
+   "QA/JamendoMaxCaps/TempoEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 8.194,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "JamendoMaxCap__TextToAudioRetrieval",
+  "dataset": "JamendoMaxCap",
+  "task": "TextToAudioRetrieval",
+  "taxonomy_task": "Text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (clip choice, multi-audio)",
+  "qa_dir": "QA/JamendoMaxCap/TextToAudioRetrieval",
+  "test_files": [
+   "QA/JamendoMaxCap/TextToAudioRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 1087,
+  "test_clips": 633,
+  "test_hours": 11.71,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "JamendoQA__LyricLineLocalization",
+  "dataset": "JamendoQA",
+  "task": "LyricLineLocalization",
+  "taxonomy_task": "Lyric line localization",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "compositional timing on text + audio: when a lyric line is first sung (whole s), order of 2 / 3-4 lines, line in a stretch, before-N yes/no, line in a 30 s excerpt",
+  "qa_dir": "QA/JamendoQA/LyricLineLocalization",
+  "test_files": [
+   "QA/JamendoQA/LyricLineLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 2267,
+  "test_clips": 1184,
+  "test_hours": 18.364,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "JamendoQA__LyricLineVerification",
+  "dataset": "JamendoQA",
+  "task": "LyricLineVerification",
+  "taxonomy_task": "Sung lyric matching",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: sung lyric matching (line yes/no, line MCQ, select-all lines, which of two songs)",
+  "qa_dir": "QA/JamendoQA/LyricLineVerification",
+  "test_files": [
+   "QA/JamendoQA/LyricLineVerification/test.jsonl.gz"
+  ],
+  "test_rows": 1481,
+  "test_clips": 306,
+  "test_hours": 21.462,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "JamendoQA__MusicCaptioning",
+  "dataset": "JamendoQA",
+  "task": "MusicCaptioning",
+  "taxonomy_task": "Audio captioning",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "generation: captioning",
+  "qa_dir": "QA/JamendoQA/MusicCaptioning",
+  "test_files": [
+   "QA/JamendoQA/MusicCaptioning/test.jsonl.gz"
+  ],
+  "test_rows": 696,
+  "test_clips": 350,
+  "test_hours": 21.011,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "JamendoQA__ReasoningQA",
+  "dataset": "JamendoQA",
+  "task": "ReasoningQA",
+  "taxonomy_task": "JamendoQA ReasoningQA",
+  "family": "Pre-built QA sets",
+  "domain": "Cross-domain",
+  "task_type": "open-ended QA",
+  "qa_dir": "QA/JamendoQA/ReasoningQA",
+  "test_files": [
+   "QA/JamendoQA/ReasoningQA/test.jsonl.gz"
+  ],
+  "test_rows": 2744,
+  "test_clips": 350,
+  "test_hours": 21.011,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "JamendoQA__SingerGenderClassification",
+  "dataset": "JamendoQA",
+  "task": "SingerGenderClassification",
+  "taxonomy_task": "Speaker gender",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification, binary: lead singer male / female on 60 s song crops",
+  "qa_dir": "QA/JamendoQA/SingerGenderClassification",
+  "test_files": [
+   "QA/JamendoQA/SingerGenderClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1033,
+  "test_clips": 1033,
+  "test_hours": 13.829,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "L2-Arctic__MispronunciationDetection",
+  "dataset": "L2-Arctic",
+  "task": "MispronunciationDetection",
+  "taxonomy_task": "Mispronunciation detection",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: mispronunciation annotation",
+  "qa_dir": "QA/L2-Arctic/MispronunciationDetection",
+  "test_files": [
+   "QA/L2-Arctic/MispronunciationDetection/test.jsonl.gz"
+  ],
+  "test_rows": 3353,
+  "test_clips": 2687,
+  "test_hours": 2.7,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "L2-Arctic__PunctuatedASR",
+  "dataset": "L2-Arctic",
+  "task": "PunctuatedASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: punctuated ASR",
+  "qa_dir": "QA/L2-Arctic/PunctuatedASR",
+  "test_files": [
+   "QA/L2-Arctic/PunctuatedASR/test.jsonl.gz"
+  ],
+  "test_rows": 2687,
+  "test_clips": 2687,
+  "test_hours": 2.7,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__ASR",
+  "dataset": "LibriSpeech",
+  "task": "ASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: ASR",
+  "qa_dir": "QA/LibriSpeech/ASR",
+  "test_files": [
+   "QA/LibriSpeech/ASR/test.jsonl.gz"
+  ],
+  "test_rows": 5559,
+  "test_clips": 5559,
+  "test_hours": 10.745,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__ForceAlignment",
+  "dataset": "LibriSpeech",
+  "task": "ForceAlignment",
+  "taxonomy_task": "Forced alignment",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: forced alignment",
+  "qa_dir": "QA/LibriSpeech/ForceAlignment",
+  "test_files": [
+   "QA/LibriSpeech/ForceAlignment/test.jsonl.gz"
+  ],
+  "test_rows": 2201,
+  "test_clips": 2201,
+  "test_hours": 3.799,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__InstructionFollowingASR_TextAnchor",
+  "dataset": "LibriSpeech",
+  "task": "InstructionFollowingASR_TextAnchor",
+  "taxonomy_task": "Text-anchored partial transcription",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: anchor-constrained ASR (span by anchor word(s), first/last N, N-th word, sentence, question sentence; open / raw / MCQ)",
+  "qa_dir": "QA/LibriSpeech/InstructionFollowingASR_TextAnchor",
+  "test_files": [
+   "QA/LibriSpeech/InstructionFollowingASR_TextAnchor/test.jsonl.gz"
+  ],
+  "test_rows": 5152,
+  "test_clips": 5152,
+  "test_hours": 10.044,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__InstructionFollowingASR_TextReplacement",
+  "dataset": "LibriSpeech",
+  "task": "InstructionFollowingASR_TextReplacement",
+  "taxonomy_task": "Rule-constrained transcription",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: rule-constrained ASR (transcript rewritten by 1-2 stated rules)",
+  "qa_dir": "QA/LibriSpeech/InstructionFollowingASR_TextReplacement",
+  "test_files": [
+   "QA/LibriSpeech/InstructionFollowingASR_TextReplacement/test.jsonl.gz"
+  ],
+  "test_rows": 7728,
+  "test_clips": 5152,
+  "test_hours": 10.044,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__InstructionFollowingASR_TimeInterval",
+  "dataset": "LibriSpeech",
+  "task": "InstructionFollowingASR_TimeInterval",
+  "taxonomy_task": "Time-interval ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: time-interval ASR",
+  "qa_dir": "QA/LibriSpeech/InstructionFollowingASR_TimeInterval",
+  "test_files": [
+   "QA/LibriSpeech/InstructionFollowingASR_TimeInterval/test.jsonl.gz"
+  ],
+  "test_rows": 1834,
+  "test_clips": 1834,
+  "test_hours": 4.517,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__KeywordSpottingAndLocalization",
+  "dataset": "LibriSpeech",
+  "task": "KeywordSpottingAndLocalization",
+  "taxonomy_task": "Keyword spotting and localization",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "compositional: keyword presence / timing / reverse lookup / count / which of 2-3 clips (single- and multi-audio rows)",
+  "qa_dir": "QA/LibriSpeech/KeywordSpottingAndLocalization",
+  "test_files": [
+   "QA/LibriSpeech/KeywordSpottingAndLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 8822,
+  "test_clips": 5557,
+  "test_hours": 13.052,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__LongFormASR",
+  "dataset": "LibriSpeech",
+  "task": "LongFormASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: long-form ASR over 20-90 s windows (punctuated; raw-marked on 309 train windows) + word count + keyword presence / count",
+  "qa_dir": "QA/LibriSpeech/LongFormASR",
+  "test_files": [
+   "QA/LibriSpeech/LongFormASR/test.jsonl.gz"
+  ],
+  "test_rows": 1132,
+  "test_clips": 566,
+  "test_hours": 9.784,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__PhonemeRecognition_ARPABET",
+  "dataset": "LibriSpeech",
+  "task": "PhonemeRecognition_ARPABET",
+  "taxonomy_task": "Phoneme recognition",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: phoneme recognition",
+  "qa_dir": "QA/LibriSpeech/PhonemeRecognition_ARPABET",
+  "test_files": [
+   "QA/LibriSpeech/PhonemeRecognition_ARPABET/test.jsonl.gz"
+  ],
+  "test_rows": 2361,
+  "test_clips": 2361,
+  "test_hours": 4.932,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__PunctuatedASR",
+  "dataset": "LibriSpeech",
+  "task": "PunctuatedASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: punctuated ASR",
+  "qa_dir": "QA/LibriSpeech/PunctuatedASR",
+  "test_files": [
+   "QA/LibriSpeech/PunctuatedASR/test.jsonl.gz"
+  ],
+  "test_rows": 5152,
+  "test_clips": 5152,
+  "test_hours": 10.044,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__SpeakingRateComparison",
+  "dataset": "LibriSpeech",
+  "task": "SpeakingRateComparison",
+  "taxonomy_task": "Speaking rate comparison",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio (2-3 clips; faster / slower, yes-no, fastest / slowest, rank by speaking rate)",
+  "qa_dir": "QA/LibriSpeech/SpeakingRateComparison",
+  "test_files": [
+   "QA/LibriSpeech/SpeakingRateComparison/test.jsonl.gz"
+  ],
+  "test_rows": 2373,
+  "test_clips": 1389,
+  "test_hours": 15.779,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__SpeakingRateEstimation",
+  "dataset": "LibriSpeech",
+  "task": "SpeakingRateEstimation",
+  "taxonomy_task": "Speaking rate estimation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/LibriSpeech/SpeakingRateEstimation",
+  "test_files": [
+   "QA/LibriSpeech/SpeakingRateEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 2980,
+  "test_clips": 1490,
+  "test_hours": 7.558,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__SpeechPauseAnalysis",
+  "dataset": "LibriSpeech",
+  "task": "SpeechPauseAnalysis",
+  "taxonomy_task": "Speech pause analysis",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "compositional: between-word pauses (count >= 0.5 s, longest span / length, word before / after, pause between two words, [pause]-marked transcript, total >= 0.3 s)",
+  "qa_dir": "QA/LibriSpeech/SpeechPauseAnalysis",
+  "test_files": [
+   "QA/LibriSpeech/SpeechPauseAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 2837,
+  "test_clips": 1380,
+  "test_hours": 2.97,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__UtteranceAlignedASR",
+  "dataset": "LibriSpeech",
+  "task": "UtteranceAlignedASR",
+  "taxonomy_task": "Utterance-timestamped ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: timestamped ASR",
+  "qa_dir": "QA/LibriSpeech/UtteranceAlignedASR",
+  "test_files": [
+   "QA/LibriSpeech/UtteranceAlignedASR/test.jsonl.gz"
+  ],
+  "test_rows": 2272,
+  "test_clips": 2272,
+  "test_hours": 4.782,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__UtteranceContinuationClassification",
+  "dataset": "LibriSpeech",
+  "task": "UtteranceContinuationClassification",
+  "taxonomy_task": "Segment continuation and order",
+  "family": "Recording structure",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio (same reader; does clip 2 follow directly on clip 1 / which comes first / which candidate follows)",
+  "qa_dir": "QA/LibriSpeech/UtteranceContinuationClassification",
+  "test_files": [
+   "QA/LibriSpeech/UtteranceContinuationClassification/test.jsonl.gz"
+  ],
+  "test_rows": 3900,
+  "test_clips": 3708,
+  "test_hours": 16.723,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "LibriSpeech__WordAlignedASR",
+  "dataset": "LibriSpeech",
+  "task": "WordAlignedASR",
+  "taxonomy_task": "Word-timestamped ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: timestamped ASR",
+  "qa_dir": "QA/LibriSpeech/WordAlignedASR",
+  "test_files": [
+   "QA/LibriSpeech/WordAlignedASR/test.jsonl.gz"
+  ],
+  "test_rows": 2201,
+  "test_clips": 2201,
+  "test_hours": 3.799,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LibriSpeech__WordCounting",
+  "dataset": "LibriSpeech",
+  "task": "WordCounting",
+  "taxonomy_task": "Word counting",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "regression: count",
+  "qa_dir": "QA/LibriSpeech/WordCounting",
+  "test_files": [
+   "QA/LibriSpeech/WordCounting/test.jsonl.gz"
+  ],
+  "test_rows": 5240,
+  "test_clips": 2620,
+  "test_hours": 5.403,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "LoudnessComparison__AudioSegmentLocalization",
+  "dataset": "LoudnessComparison",
+  "task": "AudioSegmentLocalization",
+  "taxonomy_task": "Audio segment localization",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: segment localisation in a sequence clip",
+  "qa_dir": "QA/LoudnessComparison/AudioSegmentLocalization",
+  "test_files": [
+   "QA/LoudnessComparison/AudioSegmentLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 1125,
+  "test_clips": 900,
+  "test_hours": 4.677,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "LoudnessComparison__LoudnessPattern",
+  "dataset": "LoudnessComparison",
+  "task": "LoudnessPattern",
+  "taxonomy_task": "Loudness pattern description",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: pattern description",
+  "qa_dir": "QA/LoudnessComparison/LoudnessPattern",
+  "test_files": [
+   "QA/LoudnessComparison/LoudnessPattern/test.jsonl.gz"
+  ],
+  "test_rows": 1880,
+  "test_clips": 940,
+  "test_hours": 2.618,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "LoudnessComparison__MultipleAudio",
+  "dataset": "LoudnessComparison",
+  "task": "MultipleAudio",
+  "taxonomy_task": "Loudness comparison across clips",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio",
+  "qa_dir": "QA/LoudnessComparison/MultipleAudio",
+  "test_files": [
+   "QA/LoudnessComparison/MultipleAudio/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 1.547,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "LoudnessComparison__PitchLoudnessTempoContourDescription",
+  "dataset": "LoudnessComparison",
+  "task": "PitchLoudnessTempoContourDescription",
+  "taxonomy_task": "Pitch, loudness and tempo contour description",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: pattern description (pitch + loudness + tempo contours, 7 types each; describe all/two/one, MCQ, sudden-change time, end vs start, relations, magnitude, statements)",
+  "qa_dir": "QA/LoudnessComparison/PitchLoudnessTempoContourDescription",
+  "test_files": [
+   "QA/LoudnessComparison/PitchLoudnessTempoContourDescription/test.jsonl.gz"
+  ],
+  "test_rows": 200,
+  "test_clips": 200,
+  "test_hours": 0.563,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "LoudnessComparison__SingleAudio",
+  "dataset": "LoudnessComparison",
+  "task": "SingleAudio",
+  "taxonomy_task": "Loudness comparison within a clip",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "classification: positional (multi-segment)",
+  "qa_dir": "QA/LoudnessComparison/SingleAudio",
+  "test_files": [
+   "QA/LoudnessComparison/SingleAudio/test.jsonl.gz"
+  ],
+  "test_rows": 1874,
+  "test_clips": 937,
+  "test_hours": 4.908,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MagnaTagATune__MusicalInstrumentClassification",
+  "dataset": "MagnaTagATune",
+  "task": "MusicalInstrumentClassification",
+  "taxonomy_task": "Instrument tagging (multi-label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/MagnaTagATune/MusicalInstrumentClassification",
+  "test_files": [
+   "QA/MagnaTagATune/MusicalInstrumentClassification/test.jsonl.gz"
+  ],
+  "test_rows": 10396,
+  "test_clips": 5329,
+  "test_hours": 43.112,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MagnaTagATune__MusicCharacterClassification",
+  "dataset": "MagnaTagATune",
+  "task": "MusicCharacterClassification",
+  "taxonomy_task": "Mood/theme tagging (multi-label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/MagnaTagATune/MusicCharacterClassification",
+  "test_files": [
+   "QA/MagnaTagATune/MusicCharacterClassification/test.jsonl.gz"
+  ],
+  "test_rows": 10430,
+  "test_clips": 5215,
+  "test_hours": 42.189,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MagnaTagATune__MusicGenreClassification",
+  "dataset": "MagnaTagATune",
+  "task": "MusicGenreClassification",
+  "taxonomy_task": "Genre tagging (multi-label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/MagnaTagATune/MusicGenreClassification",
+  "test_files": [
+   "QA/MagnaTagATune/MusicGenreClassification/test.jsonl.gz"
+  ],
+  "test_rows": 10434,
+  "test_clips": 5217,
+  "test_hours": 42.206,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MagnaTagATune__MusicGenreInstrumentAndMoodClassification",
+  "dataset": "MagnaTagATune",
+  "task": "MusicGenreInstrumentAndMoodClassification",
+  "taxonomy_task": "Music genre, instrument and mood classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: compositional multi-label (lists, conditional, pick, cross-group select-all; Stage 2 describe / describe-MCQ / what-is-wrong)",
+  "qa_dir": "QA/MagnaTagATune/MusicGenreInstrumentAndMoodClassification",
+  "test_files": [
+   "QA/MagnaTagATune/MusicGenreInstrumentAndMoodClassification/test.jsonl.gz"
+  ],
+  "test_rows": 9880,
+  "test_clips": 5323,
+  "test_hours": 43.063,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MediaSum__ConciseSpeechSummarization",
+  "dataset": "MediaSum",
+  "task": "ConciseSpeechSummarization",
+  "taxonomy_task": "Speech summarisation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: summarization",
+  "qa_dir": "QA/MediaSum/ConciseSpeechSummarization",
+  "test_files": [
+   "QA/MediaSum/ConciseSpeechSummarization/test.jsonl.gz"
+  ],
+  "test_rows": 800,
+  "test_clips": 200,
+  "test_hours": 9.654,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "MediaSum__DetailedSpeechSummarization",
+  "dataset": "MediaSum",
+  "task": "DetailedSpeechSummarization",
+  "taxonomy_task": "Speech summarisation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: summarization",
+  "qa_dir": "QA/MediaSum/DetailedSpeechSummarization",
+  "test_files": [
+   "QA/MediaSum/DetailedSpeechSummarization/test.jsonl.gz"
+  ],
+  "test_rows": 168,
+  "test_clips": 14,
+  "test_hours": 0.832,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "MediaSum__InterviewComprehensionQA",
+  "dataset": "MediaSum",
+  "task": "InterviewComprehensionQA",
+  "taxonomy_task": "Interview comprehension QA",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "audio + text MCQ: listening comprehension (3 options, letter answer)",
+  "qa_dir": "QA/MediaSum/InterviewComprehensionQA",
+  "test_files": [
+   "QA/MediaSum/InterviewComprehensionQA/test.jsonl.gz"
+  ],
+  "test_rows": 625,
+  "test_clips": 204,
+  "test_hours": 10.162,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "MediaSum__InterviewHeadlineSelection",
+  "dataset": "MediaSum",
+  "task": "InterviewHeadlineSelection",
+  "taxonomy_task": "Interview headline selection",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "MCQ over free-text headlines (2-4 options) + train-only headline writing",
+  "qa_dir": "QA/MediaSum/InterviewHeadlineSelection",
+  "test_files": [
+   "QA/MediaSum/InterviewHeadlineSelection/test.jsonl.gz"
+  ],
+  "test_rows": 189,
+  "test_clips": 189,
+  "test_hours": 9.129,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "MediaSum__LongFormMultiTalkerASR",
+  "dataset": "MediaSum",
+  "task": "LongFormMultiTalkerASR",
+  "taxonomy_task": "Multi-talker ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: long-form multi-talker ASR (plain / Speaker-N attributed / + speaker count)",
+  "qa_dir": "QA/MediaSum/LongFormMultiTalkerASR",
+  "test_files": [
+   "QA/MediaSum/LongFormMultiTalkerASR/test.jsonl.gz"
+  ],
+  "test_rows": 1055,
+  "test_clips": 519,
+  "test_hours": 15.591,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MediaSum__SummaryToSpokenDialogueRetrieval",
+  "dataset": "MediaSum",
+  "task": "SummaryToSpokenDialogueRetrieval",
+  "taxonomy_task": "Summary-to-spoken-dialogue retrieval",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "retrieval: text-to-audio (2-3 opening minutes) + yes/no verification",
+  "qa_dir": "QA/MediaSum/SummaryToSpokenDialogueRetrieval",
+  "test_files": [
+   "QA/MediaSum/SummaryToSpokenDialogueRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 309,
+  "test_clips": 265,
+  "test_hours": 9.5,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "MELD__DeliveryTaggedASR",
+  "dataset": "MELD",
+  "task": "DeliveryTaggedASR",
+  "taxonomy_task": "Delivery-tagged ASR",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: emotion-tagged transcript of 2-4 consecutive lines, tag at start and at changes, line per speaker turn",
+  "qa_dir": "QA/MELD/DeliveryTaggedASR",
+  "test_files": [
+   "QA/MELD/DeliveryTaggedASR/test.jsonl.gz"
+  ],
+  "test_rows": 552,
+  "test_clips": 552,
+  "test_hours": 1.275,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MELD__EmotionAwareASR",
+  "dataset": "MELD",
+  "task": "EmotionAwareASR",
+  "taxonomy_task": "Emotion-aware transcription",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: emotion-dependent transcription of TV dialogue (transcript + emotion or sentiment line; transcribe only the line / turns said with a named emotion; one named turn + its emotion)",
+  "qa_dir": "QA/MELD/EmotionAwareASR",
+  "test_files": [
+   "QA/MELD/EmotionAwareASR/test.jsonl.gz"
+  ],
+  "test_rows": 2562,
+  "test_clips": 2316,
+  "test_hours": 2.849,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MELD__EmotionChangeDetection",
+  "dataset": "MELD",
+  "task": "EmotionChangeDetection",
+  "taxonomy_task": "Emotion change detection",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "comparison: two consecutive turns (same emotion / tone direction / emotion pair / negative turn)",
+  "qa_dir": "QA/MELD/EmotionChangeDetection",
+  "test_files": [
+   "QA/MELD/EmotionChangeDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1913,
+  "test_clips": 1913,
+  "test_hours": 3.295,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MELD__EmotionRecognition",
+  "dataset": "MELD",
+  "task": "EmotionRecognition",
+  "taxonomy_task": "Emotion recognition (single label)",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/MELD/EmotionRecognition",
+  "test_files": [
+   "QA/MELD/EmotionRecognition/test.jsonl.gz"
+  ],
+  "test_rows": 10080,
+  "test_clips": 2520,
+  "test_hours": 2.24,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MELD__EmotionStructureUnderstanding",
+  "dataset": "MELD",
+  "task": "EmotionStructureUnderstanding",
+  "taxonomy_task": "Emotion structure understanding",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "compositional: emotion structure of a multi-turn conversation clip",
+  "qa_dir": "QA/MELD/EmotionStructureUnderstanding",
+  "test_files": [
+   "QA/MELD/EmotionStructureUnderstanding/test.jsonl.gz"
+  ],
+  "test_rows": 1927,
+  "test_clips": 543,
+  "test_hours": 2.698,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MELD__LongFormASR",
+  "dataset": "MELD",
+  "task": "LongFormASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: long-form conversational ASR, one line per speaker turn, no names",
+  "qa_dir": "QA/MELD/LongFormASR",
+  "test_files": [
+   "QA/MELD/LongFormASR/test.jsonl.gz"
+  ],
+  "test_rows": 287,
+  "test_clips": 287,
+  "test_hours": 2.185,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MELD__PunctuatedASR",
+  "dataset": "MELD",
+  "task": "PunctuatedASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: punctuated transcription of one TV-dialogue line, or only one named turn of a 2-4-turn clip",
+  "qa_dir": "QA/MELD/PunctuatedASR",
+  "test_files": [
+   "QA/MELD/PunctuatedASR/test.jsonl.gz"
+  ],
+  "test_rows": 2508,
+  "test_clips": 2508,
+  "test_hours": 3.154,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MELD__SentimentClassification",
+  "dataset": "MELD",
+  "task": "SentimentClassification",
+  "taxonomy_task": "Sentiment classification",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: single-label (ordinal)",
+  "qa_dir": "QA/MELD/SentimentClassification",
+  "test_files": [
+   "QA/MELD/SentimentClassification/test.jsonl.gz"
+  ],
+  "test_rows": 10080,
+  "test_clips": 2520,
+  "test_hours": 2.24,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "Modulation__AMRateEstimation",
+  "dataset": "Modulation",
+  "task": "AMRateEstimation",
+  "taxonomy_task": "AM rate estimation",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: volume-pulse rate 2-150/s (numeric <= 16, band above) + listed band",
+  "qa_dir": "QA/Modulation/AMRateEstimation",
+  "test_files": [
+   "QA/Modulation/AMRateEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 413,
+  "test_clips": 413,
+  "test_hours": 0.659,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Modulation__BeatRateEstimation",
+  "dataset": "Modulation",
+  "task": "BeatRateEstimation",
+  "taxonomy_task": "Beat rate estimation",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: beat rate 2-20/s of two close tones (numeric <= 12) + beating yes/no",
+  "qa_dir": "QA/Modulation/BeatRateEstimation",
+  "test_files": [
+   "QA/Modulation/BeatRateEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 250,
+  "test_clips": 250,
+  "test_hours": 0.399,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Modulation__FMRateEstimation",
+  "dataset": "Modulation",
+  "task": "FMRateEstimation",
+  "taxonomy_task": "FM rate estimation",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: pitch-waver rate 2-16/s (numeric <= 12)",
+  "qa_dir": "QA/Modulation/FMRateEstimation",
+  "test_files": [
+   "QA/Modulation/FMRateEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 310,
+  "test_clips": 310,
+  "test_hours": 0.494,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Modulation__ModulationTypeClassification",
+  "dataset": "Modulation",
+  "task": "ModulationTypeClassification",
+  "taxonomy_task": "Modulation type classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: 4 classes (none / volume pulsing / pitch wavering / both) + noise pulsing slice",
+  "qa_dir": "QA/Modulation/ModulationTypeClassification",
+  "test_files": [
+   "QA/Modulation/ModulationTypeClassification/test.jsonl.gz"
+  ],
+  "test_rows": 733,
+  "test_clips": 674,
+  "test_hours": 1.075,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "MTG-Jamendo__MusicalInstrumentClassification",
+  "dataset": "MTG-Jamendo",
+  "task": "MusicalInstrumentClassification",
+  "taxonomy_task": "Instrument tagging (multi-label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/MTG-Jamendo/MusicalInstrumentClassification",
+  "test_files": [
+   "QA/MTG-Jamendo/MusicalInstrumentClassification/test.jsonl.gz"
+  ],
+  "test_rows": 10224,
+  "test_clips": 5112,
+  "test_hours": 100.108,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MTG-Jamendo__MusicGenreClassification",
+  "dataset": "MTG-Jamendo",
+  "task": "MusicGenreClassification",
+  "taxonomy_task": "Genre tagging (multi-label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/MTG-Jamendo/MusicGenreClassification",
+  "test_files": [
+   "QA/MTG-Jamendo/MusicGenreClassification/test.jsonl.gz"
+  ],
+  "test_rows": 22958,
+  "test_clips": 11479,
+  "test_hours": 220.625,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MTG-Jamendo__MusicGenreInstrumentAndMoodClassification",
+  "dataset": "MTG-Jamendo",
+  "task": "MusicGenreInstrumentAndMoodClassification",
+  "taxonomy_task": "Music genre, instrument and mood classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: compositional multi-label (joint / two-group lists, probe conditionals, tag routing, cross-group select-all)",
+  "qa_dir": "QA/MTG-Jamendo/MusicGenreInstrumentAndMoodClassification",
+  "test_files": [
+   "QA/MTG-Jamendo/MusicGenreInstrumentAndMoodClassification/test.jsonl.gz"
+  ],
+  "test_rows": 13861,
+  "test_clips": 6931,
+  "test_hours": 133.377,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MTG-Jamendo__MusicMoodThemeClassification",
+  "dataset": "MTG-Jamendo",
+  "task": "MusicMoodThemeClassification",
+  "taxonomy_task": "Mood/theme tagging (multi-label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/MTG-Jamendo/MusicMoodThemeClassification",
+  "test_files": [
+   "QA/MTG-Jamendo/MusicMoodThemeClassification/test.jsonl.gz"
+  ],
+  "test_rows": 8458,
+  "test_clips": 4229,
+  "test_hours": 81.319,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MulJam2__AutomaticLyricsTranscription",
+  "dataset": "MulJam2",
+  "task": "AutomaticLyricsTranscription",
+  "taxonomy_task": "Lyrics transcription",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: lyrics transcription",
+  "qa_dir": "QA/MulJam2/AutomaticLyricsTranscription",
+  "test_files": [
+   "QA/MulJam2/AutomaticLyricsTranscription/test.jsonl.gz"
+  ],
+  "test_rows": 2170,
+  "test_clips": 2170,
+  "test_hours": 3.388,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MulJam2__LyricToSongRetrieval",
+  "dataset": "MulJam2",
+  "task": "LyricToSongRetrieval",
+  "taxonomy_task": "Sung lyric matching",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: sung lyric matching (word yes/no, word MCQ, which clip sings a line, same-line pair)",
+  "qa_dir": "QA/MulJam2/LyricToSongRetrieval",
+  "test_files": [
+   "QA/MulJam2/LyricToSongRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 3245,
+  "test_clips": 2910,
+  "test_hours": 6.648,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "MulJam2__SungLanguageIdentification",
+  "dataset": "MulJam2",
+  "task": "SungLanguageIdentification",
+  "taxonomy_task": "Language identification",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "classification: 6 languages (single clip S1/S2 + multi-audio same-language / which-clip / odd-one-out / name-both)",
+  "qa_dir": "QA/MulJam2/SungLanguageIdentification",
+  "test_files": [
+   "QA/MulJam2/SungLanguageIdentification/test.jsonl.gz"
+  ],
+  "test_rows": 4820,
+  "test_clips": 4237,
+  "test_hours": 11.518,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MusicEval__MusicQualityAndAlignmentEstimation",
+  "dataset": "MusicEval",
+  "task": "MusicQualityAndAlignmentEstimation",
+  "taxonomy_task": "Quality and alignment estimation",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: two scalars per clip (joint report)",
+  "qa_dir": "QA/MusicEval/MusicQualityAndAlignmentEstimation",
+  "test_files": [
+   "QA/MusicEval/MusicQualityAndAlignmentEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 814,
+  "test_clips": 407,
+  "test_hours": 2.321,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MusicEval__MusicQualityAssessment",
+  "dataset": "MusicEval",
+  "task": "MusicQualityAssessment",
+  "taxonomy_task": "Quality rating (MOS)",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/MusicEval/MusicQualityAssessment",
+  "test_files": [
+   "QA/MusicEval/MusicQualityAssessment/test.jsonl.gz"
+  ],
+  "test_rows": 826,
+  "test_clips": 413,
+  "test_hours": 2.467,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MusicEval__MusicQualityComparison",
+  "dataset": "MusicEval",
+  "task": "MusicQualityComparison",
+  "taxonomy_task": "Quality comparison",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio (2-3 clips, which rated higher)",
+  "qa_dir": "QA/MusicEval/MusicQualityComparison",
+  "test_files": [
+   "QA/MusicEval/MusicQualityComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1201,
+  "test_clips": 842,
+  "test_hours": 6.302,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MusicEval__TextMusicAlignmentComparison",
+  "dataset": "MusicEval",
+  "task": "TextMusicAlignmentComparison",
+  "taxonomy_task": "Text-audio alignment comparison",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio + prompt (which matches better)",
+  "qa_dir": "QA/MusicEval/TextMusicAlignmentComparison",
+  "test_files": [
+   "QA/MusicEval/TextMusicAlignmentComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1126,
+  "test_clips": 768,
+  "test_hours": 5.602,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MusicEval__TextMusicAlignmentEstimation",
+  "dataset": "MusicEval",
+  "task": "TextMusicAlignmentEstimation",
+  "taxonomy_task": "Text-audio alignment rating",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/MusicEval/TextMusicAlignmentEstimation",
+  "test_files": [
+   "QA/MusicEval/TextMusicAlignmentEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 826,
+  "test_clips": 413,
+  "test_hours": 2.467,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MusicEval__TextToMusicRetrieval",
+  "dataset": "MusicEval",
+  "task": "TextToMusicRetrieval",
+  "taxonomy_task": "Text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (clip choice, multi-audio)",
+  "qa_dir": "QA/MusicEval/TextToMusicRetrieval",
+  "test_files": [
+   "QA/MusicEval/TextToMusicRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 244,
+  "test_clips": 238,
+  "test_hours": 4.734,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "MUST-C__LongFormTalkTranslation",
+  "dataset": "MUST-C",
+  "task": "LongFormTalkTranslation",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: long-form speech translation (translation / transcription + translation cascade)",
+  "qa_dir": "QA/MUST-C/LongFormTalkTranslation",
+  "test_files": [
+   "QA/MUST-C/LongFormTalkTranslation/test.jsonl.gz"
+  ],
+  "test_rows": 1095,
+  "test_clips": 1095,
+  "test_hours": 9.25,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MUST-C__SpeechTranslation_en-de",
+  "dataset": "MUST-C",
+  "task": "SpeechTranslation_en-de",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: speech translation",
+  "qa_dir": "QA/MUST-C/SpeechTranslation_en-de",
+  "test_files": [
+   "QA/MUST-C/SpeechTranslation_en-de/test.jsonl.gz"
+  ],
+  "test_rows": 3171,
+  "test_clips": 3171,
+  "test_hours": 5.333,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MUST-C__SpeechTranslation_en-es",
+  "dataset": "MUST-C",
+  "task": "SpeechTranslation_en-es",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: speech translation",
+  "qa_dir": "QA/MUST-C/SpeechTranslation_en-es",
+  "test_files": [
+   "QA/MUST-C/SpeechTranslation_en-es/test.jsonl.gz"
+  ],
+  "test_rows": 3065,
+  "test_clips": 3052,
+  "test_hours": 5.395,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MUST-C__SpeechTranslation_en-zh",
+  "dataset": "MUST-C",
+  "task": "SpeechTranslation_en-zh",
+  "taxonomy_task": "Speech translation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: speech translation",
+  "qa_dir": "QA/MUST-C/SpeechTranslation_en-zh",
+  "test_files": [
+   "QA/MUST-C/SpeechTranslation_en-zh/test.jsonl.gz"
+  ],
+  "test_rows": 1551,
+  "test_clips": 1538,
+  "test_hours": 2.89,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "MUStARD++__EmotionRecognitionInSarcasticSpeech",
+  "dataset": "MUStARD++",
+  "task": "EmotionRecognitionInSarcasticSpeech",
+  "taxonomy_task": "Emotion recognition (single label)",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: single-label, three families (shown emotion 9 labels / felt emotion behind sarcasm 4 labels / sarcasm-shown-felt cascade)",
+  "qa_dir": "QA/MUStARD++/EmotionRecognitionInSarcasticSpeech",
+  "test_files": [
+   "QA/MUStARD++/EmotionRecognitionInSarcasticSpeech/test.jsonl.gz"
+  ],
+  "test_rows": 674,
+  "test_clips": 235,
+  "test_hours": 0.303,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MUStARD++__SarcasmDetection",
+  "dataset": "MUStARD++",
+  "task": "SarcasmDetection",
+  "taxonomy_task": "Sarcasm detection",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/MUStARD++/SarcasmDetection",
+  "test_files": [
+   "QA/MUStARD++/SarcasmDetection/test.jsonl.gz"
+  ],
+  "test_rows": 291,
+  "test_clips": 235,
+  "test_hours": 0.303,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MUStARD++__SarcasmTypeClassification",
+  "dataset": "MUStARD++",
+  "task": "SarcasmTypeClassification",
+  "taxonomy_task": "Sarcasm type",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/MUStARD++/SarcasmTypeClassification",
+  "test_files": [
+   "QA/MUStARD++/SarcasmTypeClassification/test.jsonl.gz"
+  ],
+  "test_rows": 479,
+  "test_clips": 234,
+  "test_hours": 0.302,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "MUStARD++__ValenceAndArousalEstimation",
+  "dataset": "MUStARD++",
+  "task": "ValenceAndArousalEstimation",
+  "taxonomy_task": "Valence and arousal estimation",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "regression: felt valence and arousal ratings 1-9 (single clip, + Stage 2) and within-sarcasm-class pair comparison (gap >= 2)",
+  "qa_dir": "QA/MUStARD++/ValenceAndArousalEstimation",
+  "test_files": [
+   "QA/MUStARD++/ValenceAndArousalEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 1434,
+  "test_clips": 780,
+  "test_hours": 1.749,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "NewSynthetic__ConsonanceDetection",
+  "dataset": "NewSynthetic",
+  "task": "ConsonanceDetection",
+  "taxonomy_task": "Consonance detection",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: pure-tone frequency ratio / interval name from listed candidates + smooth vs clashing dyads + which pair clashes most / is smoothest (Plomp-Levelt / Sethares roughness)",
+  "qa_dir": "QA/NewSynthetic/ConsonanceDetection",
+  "test_files": [
+   "QA/NewSynthetic/ConsonanceDetection/test.jsonl.gz"
+  ],
+  "test_rows": 965,
+  "test_clips": 965,
+  "test_hours": 0.791,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NewSynthetic__MistuningDetection",
+  "dataset": "NewSynthetic",
+  "task": "MistuningDetection",
+  "taxonomy_task": "Mistuning detection",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: mistuned harmonic (shifted? which / how far / which way) + detuned unison or octave (in tune / cents / sharp or flat) + multi-recording out-of-tune comparisons",
+  "qa_dir": "QA/NewSynthetic/MistuningDetection",
+  "test_files": [
+   "QA/NewSynthetic/MistuningDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1249,
+  "test_clips": 1249,
+  "test_hours": 0.986,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NewSynthetic__ReversedAudioDetection",
+  "dataset": "NewSynthetic",
+  "task": "ReversedAudioDetection",
+  "taxonomy_task": "Reversed audio detection",
+  "family": "Recording structure",
+  "domain": "Cross-domain",
+  "task_type": "classification: playback direction / how-played (6 render conditions) + piece length + reversed-stretch times + two-recording which-is-reversed / longer-pieces",
+  "qa_dir": "QA/NewSynthetic/ReversedAudioDetection",
+  "test_files": [
+   "QA/NewSynthetic/ReversedAudioDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1252,
+  "test_clips": 1252,
+  "test_hours": 2.47,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "NMSQA__AnswerSpanLocalization",
+  "dataset": "NMSQA",
+  "task": "AnswerSpanLocalization",
+  "taxonomy_task": "Answer span localization",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: answer time span / answer+span / which answer first",
+  "qa_dir": "QA/NMSQA/AnswerSpanLocalization",
+  "test_files": [
+   "QA/NMSQA/AnswerSpanLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 87,
+  "test_clips": 87,
+  "test_hours": 0.323,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "NMSQA__FullySpokenQA",
+  "dataset": "NMSQA",
+  "task": "FullySpokenQA",
+  "taxonomy_task": "Spoken-question spoken QA",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "open-ended QA (spoken question)",
+  "qa_dir": "QA/NMSQA/FullySpokenQA",
+  "test_files": [
+   "QA/NMSQA/FullySpokenQA/test.jsonl.gz"
+  ],
+  "test_rows": 168,
+  "test_clips": 168,
+  "test_hours": 0.894,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "NMSQA__SpokenQA",
+  "dataset": "NMSQA",
+  "task": "SpokenQA",
+  "taxonomy_task": "Spoken extractive QA",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "open-ended QA",
+  "qa_dir": "QA/NMSQA/SpokenQA",
+  "test_files": [
+   "QA/NMSQA/SpokenQA/test.jsonl.gz"
+  ],
+  "test_rows": 171,
+  "test_clips": 171,
+  "test_hours": 0.634,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "NotSoFar__ConversationDynamics",
+  "dataset": "NotSoFar",
+  "task": "ConversationDynamics",
+  "taxonomy_task": "Conversation dynamics",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "generation: conversation dynamics on 14 s - 3 min meeting windows (talks most/least, turns, questions, chime-ins, backchannels, longest silence, interruptions)",
+  "qa_dir": "QA/NotSoFar/ConversationDynamics",
+  "test_files": [
+   "QA/NotSoFar/ConversationDynamics/test.jsonl.gz"
+  ],
+  "test_rows": 1569,
+  "test_clips": 509,
+  "test_hours": 11.735,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "NotSoFar__LaughterAttribution",
+  "dataset": "NotSoFar",
+  "task": "LaughterAttribution",
+  "taxonomy_task": "Laughter attribution",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: laughter in a meeting segment (yes/no, who laughs first, who laughs, how many laugh)",
+  "qa_dir": "QA/NotSoFar/LaughterAttribution",
+  "test_files": [
+   "QA/NotSoFar/LaughterAttribution/test.jsonl.gz"
+  ],
+  "test_rows": 1085,
+  "test_clips": 1000,
+  "test_hours": 6.16,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "NotSoFar__MeetingTopicClassification",
+  "dataset": "NotSoFar",
+  "task": "MeetingTopicClassification",
+  "taxonomy_task": "Spoken topic identification",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "classification: meeting topic from 2-4 listed candidates or yes/no on one (open label space, test topics unseen); Stage 2 meeting kind / typical outcome",
+  "qa_dir": "QA/NotSoFar/MeetingTopicClassification",
+  "test_files": [
+   "QA/NotSoFar/MeetingTopicClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1875,
+  "test_clips": 1709,
+  "test_hours": 16.801,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "NotSoFar__MultiTalkerASR",
+  "dataset": "NotSoFar",
+  "task": "MultiTalkerASR",
+  "taxonomy_task": "Multi-talker ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: multi-talker ASR",
+  "qa_dir": "QA/NotSoFar/MultiTalkerASR",
+  "test_files": [
+   "QA/NotSoFar/MultiTalkerASR/test.jsonl.gz"
+  ],
+  "test_rows": 2218,
+  "test_clips": 2218,
+  "test_hours": 16.899,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "NotSoFar__SpeakerCounting",
+  "dataset": "NotSoFar",
+  "task": "SpeakerCounting",
+  "taxonomy_task": "Speaker counting",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "regression: count (1-8)",
+  "qa_dir": "QA/NotSoFar/SpeakerCounting",
+  "test_files": [
+   "QA/NotSoFar/SpeakerCounting/test.jsonl.gz"
+  ],
+  "test_rows": 6690,
+  "test_clips": 2230,
+  "test_hours": 16.9,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "NotSoFar__SpokenConversationQuestionAnswering",
+  "dataset": "NotSoFar",
+  "task": "SpokenConversationQuestionAnswering",
+  "taxonomy_task": "Spoken conversation question answering",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: short-answer spoken QA over a far-field meeting excerpt (open answer or 2-3-option MCQ)",
+  "qa_dir": "QA/NotSoFar/SpokenConversationQuestionAnswering",
+  "test_files": [
+   "QA/NotSoFar/SpokenConversationQuestionAnswering/test.jsonl.gz"
+  ],
+  "test_rows": 1284,
+  "test_clips": 730,
+  "test_hours": 5.945,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "NSynth__CompositionalNoteClassification",
+  "dataset": "NSynth",
+  "task": "CompositionalNoteClassification",
+  "taxonomy_task": "Compositional note classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "compositional: single-audio (family + pitch [+ production method] tuple, conditional value, claim yes/no, tuple MCQ)",
+  "qa_dir": "QA/NSynth/CompositionalNoteClassification",
+  "test_files": [
+   "QA/NSynth/CompositionalNoteClassification/test.jsonl.gz"
+  ],
+  "test_rows": 4650,
+  "test_clips": 4092,
+  "test_hours": 4.547,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NSynth__DegradedCopyDetection",
+  "dataset": "NSynth",
+  "task": "DegradedCopyDetection",
+  "taxonomy_task": "Degraded copy detection",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "classification + comparison + templated description over a clean and a degraded copy of one 4 s note (12 types: no thin, flanging, repeating echo, muffled, telephone)",
+  "qa_dir": "QA/NSynth/DegradedCopyDetection",
+  "test_files": [
+   "QA/NSynth/DegradedCopyDetection/test.jsonl.gz"
+  ],
+  "test_rows": 5263,
+  "test_clips": 3263,
+  "test_hours": 5.422,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "NSynth__MelodyExtraction",
+  "dataset": "NSynth",
+  "task": "MelodyExtraction",
+  "taxonomy_task": "Melody extraction (notes)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: rendered 3-5-note melody (sequence, MCQ, n-th note, highest/lowest, contour, leap, distinct pitches, letter names)",
+  "qa_dir": "QA/NSynth/MelodyExtraction",
+  "test_files": [
+   "QA/NSynth/MelodyExtraction/test.jsonl.gz"
+  ],
+  "test_rows": 1250,
+  "test_clips": 1000,
+  "test_hours": 0.771,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NSynth__MultiLabelMusicalNoteClassification",
+  "dataset": "NSynth",
+  "task": "MultiLabelMusicalNoteClassification",
+  "taxonomy_task": "Multi-label musical note classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation + compositional: rendered note mixture (all pitches, triad root/quality, interval, families, count, highest/lowest, membership, pitch-set MCQ)",
+  "qa_dir": "QA/NSynth/MultiLabelMusicalNoteClassification",
+  "test_files": [
+   "QA/NSynth/MultiLabelMusicalNoteClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1136,
+  "test_clips": 1000,
+  "test_hours": 1.111,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NSynth__MusicalInstrumentClassification",
+  "dataset": "NSynth",
+  "task": "MusicalInstrumentClassification",
+  "taxonomy_task": "Instrument classification (single label)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/NSynth/MusicalInstrumentClassification",
+  "test_files": [
+   "QA/NSynth/MusicalInstrumentClassification/test.jsonl.gz"
+  ],
+  "test_rows": 4096,
+  "test_clips": 4096,
+  "test_hours": 4.551,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NSynth__MusicalNoteComparison",
+  "dataset": "NSynth",
+  "task": "MusicalNoteComparison",
+  "taxonomy_task": "Musical note clustering",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "comparison: multi-audio (2 notes: same instrument / same family / different families + yes/no; 3-note odd one out; pick by family or acoustic vs synthesized)",
+  "qa_dir": "QA/NSynth/MusicalNoteComparison",
+  "test_files": [
+   "QA/NSynth/MusicalNoteComparison/test.jsonl.gz"
+  ],
+  "test_rows": 2992,
+  "test_clips": 2630,
+  "test_hours": 6.233,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NSynth__MusicNoteClassification",
+  "dataset": "NSynth",
+  "task": "MusicNoteClassification",
+  "taxonomy_task": "Note classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "regression: symbolic scalar (note name)",
+  "qa_dir": "QA/NSynth/MusicNoteClassification",
+  "test_files": [
+   "QA/NSynth/MusicNoteClassification/test.jsonl.gz"
+  ],
+  "test_rows": 4096,
+  "test_clips": 4096,
+  "test_hours": 4.551,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NSynth__NoteBrightnessComparison",
+  "dataset": "NSynth",
+  "task": "NoteBrightnessComparison",
+  "taxonomy_task": "Note brightness comparison",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "comparison: multi-audio (2-3 pitch-matched notes: brighter/darker, yes/no, brightest of three, rank)",
+  "qa_dir": "QA/NSynth/NoteBrightnessComparison",
+  "test_files": [
+   "QA/NSynth/NoteBrightnessComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1413,
+  "test_clips": 1298,
+  "test_hours": 3.218,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "NSynth__SoundProductionMethodClassification",
+  "dataset": "NSynth",
+  "task": "SoundProductionMethodClassification",
+  "taxonomy_task": "Sound production method",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/NSynth/SoundProductionMethodClassification",
+  "test_files": [
+   "QA/NSynth/SoundProductionMethodClassification/test.jsonl.gz"
+  ],
+  "test_rows": 4096,
+  "test_clips": 4096,
+  "test_hours": 4.551,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "PAM__AudioQualityAndAlignmentEstimation",
+  "dataset": "PAM",
+  "task": "AudioQualityAndAlignmentEstimation",
+  "taxonomy_task": "Quality and alignment estimation",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: two scalars per clip (joint report)",
+  "qa_dir": "QA/PAM/AudioQualityAndAlignmentEstimation",
+  "test_files": [
+   "QA/PAM/AudioQualityAndAlignmentEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 800,
+  "test_clips": 100,
+  "test_hours": 0.178,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "PAM__AudioQualityAssessment",
+  "dataset": "PAM",
+  "task": "AudioQualityAssessment",
+  "taxonomy_task": "Quality rating (MOS)",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/PAM/AudioQualityAssessment",
+  "test_files": [
+   "QA/PAM/AudioQualityAssessment/test.jsonl.gz"
+  ],
+  "test_rows": 800,
+  "test_clips": 100,
+  "test_hours": 0.178,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "PAM__AudioQualityComparison",
+  "dataset": "PAM",
+  "task": "AudioQualityComparison",
+  "taxonomy_task": "Quality comparison",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio (2-3 clips, which rated higher)",
+  "qa_dir": "QA/PAM/AudioQualityComparison",
+  "test_files": [
+   "QA/PAM/AudioQualityComparison/test.jsonl.gz"
+  ],
+  "test_rows": 887,
+  "test_clips": 619,
+  "test_hours": 2.315,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "PAM__TextAudioAlignmentComparison",
+  "dataset": "PAM",
+  "task": "TextAudioAlignmentComparison",
+  "taxonomy_task": "Text-audio alignment comparison",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio + prompt (which matches better)",
+  "qa_dir": "QA/PAM/TextAudioAlignmentComparison",
+  "test_files": [
+   "QA/PAM/TextAudioAlignmentComparison/test.jsonl.gz"
+  ],
+  "test_rows": 876,
+  "test_clips": 617,
+  "test_hours": 2.308,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "PAM__TextAudioAlignmentEstimation",
+  "dataset": "PAM",
+  "task": "TextAudioAlignmentEstimation",
+  "taxonomy_task": "Text-audio alignment rating",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/PAM/TextAudioAlignmentEstimation",
+  "test_files": [
+   "QA/PAM/TextAudioAlignmentEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 800,
+  "test_clips": 100,
+  "test_hours": 0.178,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__AudioCaptionMatching",
+  "dataset": "ParaSpeechCaps",
+  "task": "AudioCaptionMatching",
+  "taxonomy_task": "Audio caption matching",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "verification: speaking-style description vs speaker (yes/no, why, find-and-fix, minimal pair, multi-recording which-or-none)",
+  "qa_dir": "QA/ParaSpeechCaps/AudioCaptionMatching",
+  "test_files": [
+   "QA/ParaSpeechCaps/AudioCaptionMatching/test.jsonl.gz"
+  ],
+  "test_rows": 3177,
+  "test_clips": 2144,
+  "test_hours": 4.669,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "ParaSpeechCaps__AudioToTextRetrieval",
+  "dataset": "ParaSpeechCaps",
+  "task": "AudioToTextRetrieval",
+  "taxonomy_task": "Audio-to-text retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: audio-to-text (caption choice)",
+  "qa_dir": "QA/ParaSpeechCaps/AudioToTextRetrieval",
+  "test_files": [
+   "QA/ParaSpeechCaps/AudioToTextRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 17747,
+  "test_clips": 14682,
+  "test_hours": 33.095,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "ParaSpeechCaps__DegradedCopyDetection",
+  "dataset": "ParaSpeechCaps",
+  "task": "DegradedCopyDetection",
+  "taxonomy_task": "Degraded copy detection",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "classification + comparison + templated description: which of two copies is degraded / untouched / what was done, degraded? yes-no, name the degradation (open or MCQ, 17 types), kind + mild/clear/severe + span",
+  "qa_dir": "QA/ParaSpeechCaps/DegradedCopyDetection",
+  "test_files": [
+   "QA/ParaSpeechCaps/DegradedCopyDetection/test.jsonl.gz"
+  ],
+  "test_rows": 5263,
+  "test_clips": 3263,
+  "test_hours": 9.626,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__DeliveryTaggedASR",
+  "dataset": "ParaSpeechCaps",
+  "task": "DeliveryTaggedASR",
+  "taxonomy_task": "Delivery-tagged ASR",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: delivery-tagged transcript (single take / rendered same-speaker join / multi-audio Recording N lines)",
+  "qa_dir": "QA/ParaSpeechCaps/DeliveryTaggedASR",
+  "test_files": [
+   "QA/ParaSpeechCaps/DeliveryTaggedASR/test.jsonl.gz"
+  ],
+  "test_rows": 3912,
+  "test_clips": 3912,
+  "test_hours": 13.762,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__EmotionAwareASR",
+  "dataset": "ParaSpeechCaps",
+  "task": "EmotionAwareASR",
+  "taxonomy_task": "Emotion-aware transcription",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: emotion-conditioned transcription of acted takes (only the takes of a join said with a named emotion; one take if it sounds X; one named take + its emotion)",
+  "qa_dir": "QA/ParaSpeechCaps/EmotionAwareASR",
+  "test_files": [
+   "QA/ParaSpeechCaps/EmotionAwareASR/test.jsonl.gz"
+  ],
+  "test_rows": 976,
+  "test_clips": 221,
+  "test_hours": 0.338,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__EmotionChangeDetection",
+  "dataset": "ParaSpeechCaps",
+  "task": "EmotionChangeDetection",
+  "taxonomy_task": "Emotion change detection",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "comparison: two acted takes of one speaker (two inputs or a concat join): same emotion? / valence direction / which is negative",
+  "qa_dir": "QA/ParaSpeechCaps/EmotionChangeDetection",
+  "test_files": [
+   "QA/ParaSpeechCaps/EmotionChangeDetection/test.jsonl.gz"
+  ],
+  "test_rows": 2950,
+  "test_clips": 2015,
+  "test_hours": 6.691,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__F0Estimation",
+  "dataset": "ParaSpeechCaps",
+  "task": "F0Estimation",
+  "taxonomy_task": "F0 estimation",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/ParaSpeechCaps/F0Estimation",
+  "test_files": [
+   "QA/ParaSpeechCaps/F0Estimation/test.jsonl.gz"
+  ],
+  "test_rows": 29006,
+  "test_clips": 14503,
+  "test_hours": 32.911,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__PhonemeRecognition_IPA",
+  "dataset": "ParaSpeechCaps",
+  "task": "PhonemeRecognition_IPA",
+  "taxonomy_task": "Phoneme recognition",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: phoneme recognition",
+  "qa_dir": "QA/ParaSpeechCaps/PhonemeRecognition_IPA",
+  "test_files": [
+   "QA/ParaSpeechCaps/PhonemeRecognition_IPA/test.jsonl.gz"
+  ],
+  "test_rows": 14755,
+  "test_clips": 14755,
+  "test_hours": 33.258,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "ParaSpeechCaps__PunctuatedASR",
+  "dataset": "ParaSpeechCaps",
+  "task": "PunctuatedASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: punctuated ASR",
+  "qa_dir": "QA/ParaSpeechCaps/PunctuatedASR",
+  "test_files": [
+   "QA/ParaSpeechCaps/PunctuatedASR/test.jsonl.gz"
+  ],
+  "test_rows": 14756,
+  "test_clips": 14756,
+  "test_hours": 33.259,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "ParaSpeechCaps__SleepySpeechDetection",
+  "dataset": "ParaSpeechCaps",
+  "task": "SleepySpeechDetection",
+  "taxonomy_task": "Sleepiness detection",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/ParaSpeechCaps/SleepySpeechDetection",
+  "test_files": [
+   "QA/ParaSpeechCaps/SleepySpeechDetection/test.jsonl.gz"
+  ],
+  "test_rows": 56,
+  "test_clips": 50,
+  "test_hours": 0.129,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__SpeakerAttributeComparison",
+  "dataset": "ParaSpeechCaps",
+  "task": "SpeakerAttributeComparison",
+  "taxonomy_task": "Speaker attribute comparison",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio (two takes, delivery style)",
+  "qa_dir": "QA/ParaSpeechCaps/SpeakerAttributeComparison",
+  "test_files": [
+   "QA/ParaSpeechCaps/SpeakerAttributeComparison/test.jsonl.gz"
+  ],
+  "test_rows": 2908,
+  "test_clips": 1759,
+  "test_hours": 3.646,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "ParaSpeechCaps__SpeakingStyleCaptioning",
+  "dataset": "ParaSpeechCaps",
+  "task": "SpeakingStyleCaptioning",
+  "taxonomy_task": "Speaking-style captioning",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: captioning",
+  "qa_dir": "QA/ParaSpeechCaps/SpeakingStyleCaptioning",
+  "test_files": [
+   "QA/ParaSpeechCaps/SpeakingStyleCaptioning/test.jsonl.gz"
+  ],
+  "test_rows": 14704,
+  "test_clips": 14704,
+  "test_hours": 33.147,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__SpeechEmotionRecognition",
+  "dataset": "ParaSpeechCaps",
+  "task": "SpeechEmotionRecognition",
+  "taxonomy_task": "Emotion recognition (multi-label)",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/ParaSpeechCaps/SpeechEmotionRecognition",
+  "test_files": [
+   "QA/ParaSpeechCaps/SpeechEmotionRecognition/test.jsonl.gz"
+  ],
+  "test_rows": 2305,
+  "test_clips": 1158,
+  "test_hours": 2.779,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__StressDetectionInSpeech",
+  "dataset": "ParaSpeechCaps",
+  "task": "StressDetectionInSpeech",
+  "taxonomy_task": "Psychological stress detection",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/ParaSpeechCaps/StressDetectionInSpeech",
+  "test_files": [
+   "QA/ParaSpeechCaps/StressDetectionInSpeech/test.jsonl.gz"
+  ],
+  "test_rows": 136,
+  "test_clips": 122,
+  "test_hours": 0.328,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__StressedSpeechASR",
+  "dataset": "ParaSpeechCaps",
+  "task": "StressedSpeechASR",
+  "taxonomy_task": "Stress-marked transcription",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: stress-marked ASR",
+  "qa_dir": "QA/ParaSpeechCaps/StressedSpeechASR",
+  "test_files": [
+   "QA/ParaSpeechCaps/StressedSpeechASR/test.jsonl.gz"
+  ],
+  "test_rows": 276,
+  "test_clips": 138,
+  "test_hours": 0.157,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "ParaSpeechCaps__StressMeaningChoice",
+  "dataset": "ParaSpeechCaps",
+  "task": "StressMeaningChoice",
+  "taxonomy_task": "Stress meaning understanding",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "classification: 2-option MCQ / verification / statements (meaning of an emphasis placement; LLM glosses)",
+  "qa_dir": "QA/ParaSpeechCaps/StressMeaningChoice",
+  "test_files": [
+   "QA/ParaSpeechCaps/StressMeaningChoice/test.jsonl.gz"
+  ],
+  "test_rows": 176,
+  "test_clips": 88,
+  "test_hours": 0.099,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "ParaSpeechCaps__TextToAudioRetrieval",
+  "dataset": "ParaSpeechCaps",
+  "task": "TextToAudioRetrieval",
+  "taxonomy_task": "Text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (clip choice, multi-audio)",
+  "qa_dir": "QA/ParaSpeechCaps/TextToAudioRetrieval",
+  "test_files": [
+   "QA/ParaSpeechCaps/TextToAudioRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 16396,
+  "test_clips": 16396,
+  "test_hours": 100.969,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "ParaSpeechCaps__UtteranceLevelDurationAnalysis",
+  "dataset": "ParaSpeechCaps",
+  "task": "UtteranceLevelDurationAnalysis",
+  "taxonomy_task": "Utterance-level duration analysis",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: sentence duration, relative rate, pauses and slowing",
+  "qa_dir": "QA/ParaSpeechCaps/UtteranceLevelDurationAnalysis",
+  "test_files": [
+   "QA/ParaSpeechCaps/UtteranceLevelDurationAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 2740,
+  "test_clips": 777,
+  "test_hours": 1.937,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__UtteranceLevelLoudnessAnalysis",
+  "dataset": "ParaSpeechCaps",
+  "task": "UtteranceLevelLoudnessAnalysis",
+  "taxonomy_task": "Utterance-level loudness analysis",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: sentence loudness comparison and span patterns (fades, emphasis)",
+  "qa_dir": "QA/ParaSpeechCaps/UtteranceLevelLoudnessAnalysis",
+  "test_files": [
+   "QA/ParaSpeechCaps/UtteranceLevelLoudnessAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 2186,
+  "test_clips": 781,
+  "test_hours": 1.833,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__UtteranceLevelPitchAnalysis",
+  "dataset": "ParaSpeechCaps",
+  "task": "UtteranceLevelPitchAnalysis",
+  "taxonomy_task": "Utterance-level pitch analysis",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: sentence pitch comparison and span contours (question ends, emphasis)",
+  "qa_dir": "QA/ParaSpeechCaps/UtteranceLevelPitchAnalysis",
+  "test_files": [
+   "QA/ParaSpeechCaps/UtteranceLevelPitchAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 2145,
+  "test_clips": 714,
+  "test_hours": 1.667,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__WhisperedASR",
+  "dataset": "ParaSpeechCaps",
+  "task": "WhisperedASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: ASR",
+  "qa_dir": "QA/ParaSpeechCaps/WhisperedASR",
+  "test_files": [
+   "QA/ParaSpeechCaps/WhisperedASR/test.jsonl.gz"
+  ],
+  "test_rows": 1640,
+  "test_clips": 205,
+  "test_hours": 0.278,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "ParaSpeechCaps__WordLevelDurationAnalysis",
+  "dataset": "ParaSpeechCaps",
+  "task": "WordLevelDurationAnalysis",
+  "taxonomy_task": "Word-level duration analysis",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: per-word sequence",
+  "qa_dir": "QA/ParaSpeechCaps/WordLevelDurationAnalysis",
+  "test_files": [
+   "QA/ParaSpeechCaps/WordLevelDurationAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 2393,
+  "test_clips": 1556,
+  "test_hours": 3.212,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__WordLevelLoudnessAnalysis",
+  "dataset": "ParaSpeechCaps",
+  "task": "WordLevelLoudnessAnalysis",
+  "taxonomy_task": "Word-level loudness analysis",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: per-word sequence",
+  "qa_dir": "QA/ParaSpeechCaps/WordLevelLoudnessAnalysis",
+  "test_files": [
+   "QA/ParaSpeechCaps/WordLevelLoudnessAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 2939,
+  "test_clips": 1556,
+  "test_hours": 3.212,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "ParaSpeechCaps__WordLevelPitchAnalysis",
+  "dataset": "ParaSpeechCaps",
+  "task": "WordLevelPitchAnalysis",
+  "taxonomy_task": "Word-level pitch analysis",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: per-word sequence",
+  "qa_dir": "QA/ParaSpeechCaps/WordLevelPitchAnalysis",
+  "test_files": [
+   "QA/ParaSpeechCaps/WordLevelPitchAnalysis/test.jsonl.gz"
+  ],
+  "test_rows": 2966,
+  "test_clips": 1555,
+  "test_hours": 3.21,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "PitchComparison__AudioSegmentLocalization",
+  "dataset": "PitchComparison",
+  "task": "AudioSegmentLocalization",
+  "taxonomy_task": "Audio segment localization",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: segment localisation in a sequence clip",
+  "qa_dir": "QA/PitchComparison/AudioSegmentLocalization",
+  "test_files": [
+   "QA/PitchComparison/AudioSegmentLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 1112,
+  "test_clips": 890,
+  "test_hours": 3.725,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "PitchComparison__MultipleAudio",
+  "dataset": "PitchComparison",
+  "task": "MultipleAudio",
+  "taxonomy_task": "Pitch comparison across clips",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio",
+  "qa_dir": "QA/PitchComparison/MultipleAudio",
+  "test_files": [
+   "QA/PitchComparison/MultipleAudio/test.jsonl.gz"
+  ],
+  "test_rows": 1508,
+  "test_clips": 749,
+  "test_hours": 3.992,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "PitchComparison__PitchLoudnessTempoContourDescription",
+  "dataset": "PitchComparison",
+  "task": "PitchLoudnessTempoContourDescription",
+  "taxonomy_task": "Pitch, loudness and tempo contour description",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: pattern description (pitch + loudness + tempo contours, 7 types each)",
+  "qa_dir": "QA/PitchComparison/PitchLoudnessTempoContourDescription",
+  "test_files": [
+   "QA/PitchComparison/PitchLoudnessTempoContourDescription/test.jsonl.gz"
+  ],
+  "test_rows": 200,
+  "test_clips": 200,
+  "test_hours": 0.564,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "PitchComparison__PitchPattern",
+  "dataset": "PitchComparison",
+  "task": "PitchPattern",
+  "taxonomy_task": "Pitch pattern description",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: pattern description",
+  "qa_dir": "QA/PitchComparison/PitchPattern",
+  "test_files": [
+   "QA/PitchComparison/PitchPattern/test.jsonl.gz"
+  ],
+  "test_rows": 1978,
+  "test_clips": 989,
+  "test_hours": 2.593,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "PitchComparison__SingleAudio",
+  "dataset": "PitchComparison",
+  "task": "SingleAudio",
+  "taxonomy_task": "Pitch comparison within a clip",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "classification: positional (multi-segment)",
+  "qa_dir": "QA/PitchComparison/SingleAudio",
+  "test_files": [
+   "QA/PitchComparison/SingleAudio/test.jsonl.gz"
+  ],
+  "test_rows": 1816,
+  "test_clips": 908,
+  "test_hours": 3.832,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "PodSarc__SarcasmDetection",
+  "dataset": "PodSarc",
+  "task": "SarcasmDetection",
+  "taxonomy_task": "Sarcasm detection",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/PodSarc/SarcasmDetection",
+  "test_files": [
+   "QA/PodSarc/SarcasmDetection/test.jsonl.gz"
+  ],
+  "test_rows": 849,
+  "test_clips": 683,
+  "test_hours": 1.835,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "PodSarc__SarcasmExplanation",
+  "dataset": "PodSarc",
+  "task": "SarcasmExplanation",
+  "taxonomy_task": "Sarcasm explanation",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "generation: explanation",
+  "qa_dir": "QA/PodSarc/SarcasmExplanation",
+  "test_files": [
+   "QA/PodSarc/SarcasmExplanation/test.jsonl.gz"
+  ],
+  "test_rows": 551,
+  "test_clips": 551,
+  "test_hours": 1.523,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "PodSarc__SarcasmLocalization",
+  "dataset": "PodSarc",
+  "task": "SarcasmLocalization",
+  "taxonomy_task": "Sarcasm localization",
+  "family": "Paralinguistics and affect",
+  "domain": "Speech",
+  "task_type": "comparison / positional classification: which of two recordings / which part of a two-part clip is sarcastic, its time span, count 0-2, yes/no probe",
+  "qa_dir": "QA/PodSarc/SarcasmLocalization",
+  "test_files": [
+   "QA/PodSarc/SarcasmLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 721,
+  "test_clips": 441,
+  "test_hours": 2.195,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "QualiSpeech__QualityDescription",
+  "dataset": "QualiSpeech",
+  "task": "QualityDescription",
+  "taxonomy_task": "Quality description",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "generation: quality description",
+  "qa_dir": "QA/QualiSpeech/QualityDescription",
+  "test_files": [
+   "QA/QualiSpeech/QualityDescription/test.jsonl.gz"
+  ],
+  "test_rows": 4178,
+  "test_clips": 1852,
+  "test_hours": 2.813,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "QualiSpeech__QualityDimensionRating",
+  "dataset": "QualiSpeech",
+  "task": "QualityDimensionRating",
+  "taxonomy_task": "Quality aspect rating",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: scalar (per dimension)",
+  "qa_dir": "QA/QualiSpeech/QualityDimensionRating",
+  "test_files": [
+   "QA/QualiSpeech/QualityDimensionRating/test.jsonl.gz"
+  ],
+  "test_rows": 3869,
+  "test_clips": 1852,
+  "test_hours": 2.813,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "QualiSpeech__SpeechQualityAssessment",
+  "dataset": "QualiSpeech",
+  "task": "SpeechQualityAssessment",
+  "taxonomy_task": "Quality rating (MOS)",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "regression: integer rating (1-5)",
+  "qa_dir": "QA/QualiSpeech/SpeechQualityAssessment",
+  "test_files": [
+   "QA/QualiSpeech/SpeechQualityAssessment/test.jsonl.gz"
+  ],
+  "test_rows": 14816,
+  "test_clips": 1852,
+  "test_hours": 2.813,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "QualiSpeech__SpeechQualityDimensionComparison",
+  "dataset": "QualiSpeech",
+  "task": "SpeechQualityDimensionComparison",
+  "taxonomy_task": "Speech quality dimension comparison",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio (2-3 recordings, one named quality aspect)",
+  "qa_dir": "QA/QualiSpeech/SpeechQualityDimensionComparison",
+  "test_files": [
+   "QA/QualiSpeech/SpeechQualityDimensionComparison/test.jsonl.gz"
+  ],
+  "test_rows": 2632,
+  "test_clips": 1308,
+  "test_hours": 4.255,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "REVERB__ClarityIndexEstimation_Music",
+  "dataset": "REVERB",
+  "task": "ClarityIndexEstimation_Music",
+  "taxonomy_task": "Clarity estimation",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/REVERB/ClarityIndexEstimation_Music",
+  "test_files": [
+   "QA/REVERB/ClarityIndexEstimation_Music/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 1.826,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "REVERB__ClarityIndexEstimation_Speech",
+  "dataset": "REVERB",
+  "task": "ClarityIndexEstimation_Speech",
+  "taxonomy_task": "Clarity estimation",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/REVERB/ClarityIndexEstimation_Speech",
+  "test_files": [
+   "QA/REVERB/ClarityIndexEstimation_Speech/test.jsonl.gz"
+  ],
+  "test_rows": 1996,
+  "test_clips": 998,
+  "test_hours": 1.653,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "REVERB__DirectToReverberantRatioEstimation_Music",
+  "dataset": "REVERB",
+  "task": "DirectToReverberantRatioEstimation_Music",
+  "taxonomy_task": "DRR estimation",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/REVERB/DirectToReverberantRatioEstimation_Music",
+  "test_files": [
+   "QA/REVERB/DirectToReverberantRatioEstimation_Music/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 1.826,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "REVERB__DirectToReverberantRatioEstimation_Speech",
+  "dataset": "REVERB",
+  "task": "DirectToReverberantRatioEstimation_Speech",
+  "taxonomy_task": "DRR estimation",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/REVERB/DirectToReverberantRatioEstimation_Speech",
+  "test_files": [
+   "QA/REVERB/DirectToReverberantRatioEstimation_Speech/test.jsonl.gz"
+  ],
+  "test_rows": 1996,
+  "test_clips": 998,
+  "test_hours": 1.653,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "REVERB__ReverberationTimeEstimation_Music",
+  "dataset": "REVERB",
+  "task": "ReverberationTimeEstimation_Music",
+  "taxonomy_task": "RT60 estimation",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/REVERB/ReverberationTimeEstimation_Music",
+  "test_files": [
+   "QA/REVERB/ReverberationTimeEstimation_Music/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 1.826,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "REVERB__ReverberationTimeEstimation_Speech",
+  "dataset": "REVERB",
+  "task": "ReverberationTimeEstimation_Speech",
+  "taxonomy_task": "RT60 estimation",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/REVERB/ReverberationTimeEstimation_Speech",
+  "test_files": [
+   "QA/REVERB/ReverberationTimeEstimation_Speech/test.jsonl.gz"
+  ],
+  "test_rows": 1996,
+  "test_clips": 998,
+  "test_hours": 1.653,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "REVERB__RoomAcousticsComparison",
+  "dataset": "REVERB",
+  "task": "RoomAcousticsComparison",
+  "taxonomy_task": "Room acoustics comparison",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "comparison: multi-audio (2 clips; longer/shorter RT60, higher/lower C50, both at once, equal pairs; Stage 2 gaps / ratio band / thresholds / cutoffs / statements / practical choice)",
+  "qa_dir": "QA/REVERB/RoomAcousticsComparison",
+  "test_files": [
+   "QA/REVERB/RoomAcousticsComparison/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1000,
+  "test_hours": 3.472,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "REVERB__RoomAcousticsVerification",
+  "dataset": "REVERB",
+  "task": "RoomAcousticsVerification",
+  "taxonomy_task": "Room acoustics verification",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "classification: binary (pairwise; same room = same impulse response / different rooms; ss/mm/sm pairs)",
+  "qa_dir": "QA/REVERB/RoomAcousticsVerification",
+  "test_files": [
+   "QA/REVERB/RoomAcousticsVerification/test.jsonl.gz"
+  ],
+  "test_rows": 1158,
+  "test_clips": 1000,
+  "test_hours": 3.47,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "SEP28K__MultiUtteranceStutteringDetection",
+  "dataset": "SEP28K",
+  "task": "MultiUtteranceStutteringDetection",
+  "taxonomy_task": "Single-audio disfluency localisation",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: multi-audio disfluency localisation / comparison / count (separate clips + joined render)",
+  "qa_dir": "QA/SEP28K/MultiUtteranceStutteringDetection",
+  "test_files": [
+   "QA/SEP28K/MultiUtteranceStutteringDetection/test.jsonl.gz"
+  ],
+  "test_rows": 2998,
+  "test_clips": 2237,
+  "test_hours": 5.021,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "SEP28K__StutteringTypeClassification",
+  "dataset": "SEP28K",
+  "task": "StutteringTypeClassification",
+  "taxonomy_task": "Stuttering type (multi-label)",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: multi-label",
+  "qa_dir": "QA/SEP28K/StutteringTypeClassification",
+  "test_files": [
+   "QA/SEP28K/StutteringTypeClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1325,
+  "test_clips": 939,
+  "test_hours": 0.782,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "SEP28K__UtteranceLevelStutteringDetection",
+  "dataset": "SEP28K",
+  "task": "UtteranceLevelStutteringDetection",
+  "taxonomy_task": "Stuttering detection",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/SEP28K/UtteranceLevelStutteringDetection",
+  "test_files": [
+   "QA/SEP28K/UtteranceLevelStutteringDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1043,
+  "test_clips": 939,
+  "test_hours": 0.782,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "Slakh2100__BeatAndDownbeatTracking",
+  "dataset": "Slakh2100",
+  "task": "BeatAndDownbeatTracking",
+  "taxonomy_task": "Beat and downbeat tracking",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: beat / downbeat times, bar positions and bar counts over 10-15 s band excerpts",
+  "qa_dir": "QA/Slakh2100/BeatAndDownbeatTracking",
+  "test_files": [
+   "QA/Slakh2100/BeatAndDownbeatTracking/test.jsonl.gz"
+  ],
+  "test_rows": 1500,
+  "test_clips": 1500,
+  "test_hours": 4.765,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "Slakh2100__ChordTranscription",
+  "dataset": "Slakh2100",
+  "task": "ChordTranscription",
+  "taxonomy_task": "Chord transcription (timed chords)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: timed chord list / chord at a time / chord-change questions over band recordings",
+  "qa_dir": "QA/Slakh2100/ChordTranscription",
+  "test_files": [
+   "QA/Slakh2100/ChordTranscription/test.jsonl.gz"
+  ],
+  "test_rows": 1500,
+  "test_clips": 1500,
+  "test_hours": 4.167,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "Slakh2100__DegradedCopyDetection",
+  "dataset": "Slakh2100",
+  "task": "DegradedCopyDetection",
+  "taxonomy_task": "Degraded copy detection",
+  "family": "Quality",
+  "domain": "Cross-domain",
+  "task_type": "classification + comparison + templated description over 4-10 s Slakh2100 full-mix and single-stem windows (17 types)",
+  "qa_dir": "QA/Slakh2100/DegradedCopyDetection",
+  "test_files": [
+   "QA/Slakh2100/DegradedCopyDetection/test.jsonl.gz"
+  ],
+  "test_rows": 5179,
+  "test_clips": 3211,
+  "test_hours": 9.333,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "Slakh2100__DrumHitDetection",
+  "dataset": "Slakh2100",
+  "task": "DrumHitDetection",
+  "taxonomy_task": "Sound event detection (timestamps)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: kick / snare hit times, counts and order in a 5 s band excerpt",
+  "qa_dir": "QA/Slakh2100/DrumHitDetection",
+  "test_files": [
+   "QA/Slakh2100/DrumHitDetection/test.jsonl.gz"
+  ],
+  "test_rows": 2250,
+  "test_clips": 2250,
+  "test_hours": 3.353,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Slakh2100__InstrumentDominanceComparison",
+  "dataset": "Slakh2100",
+  "task": "InstrumentDominanceComparison",
+  "taxonomy_task": "Sound source dominance comparison",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "comparison: which named instrument is louder / loudest / quietest in a 10 s band excerpt",
+  "qa_dir": "QA/Slakh2100/InstrumentDominanceComparison",
+  "test_files": [
+   "QA/Slakh2100/InstrumentDominanceComparison/test.jsonl.gz"
+  ],
+  "test_rows": 884,
+  "test_clips": 631,
+  "test_hours": 1.507,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Slakh2100__InstrumentQueriedLocalization",
+  "dataset": "Slakh2100",
+  "task": "InstrumentQueriedLocalization",
+  "taxonomy_task": "Audio-queried sound event localization",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: solo stem phrase as the query, find the same kind of instrument in a mix window",
+  "qa_dir": "QA/Slakh2100/InstrumentQueriedLocalization",
+  "test_files": [
+   "QA/Slakh2100/InstrumentQueriedLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 2880,
+  "test_clips": 2880,
+  "test_hours": 14.93,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Slakh2100__KeyDetection",
+  "dataset": "Slakh2100",
+  "task": "KeyDetection",
+  "taxonomy_task": "Key detection",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: 24-key label of a 30 s excerpt + Stage-2 key theory",
+  "qa_dir": "QA/Slakh2100/KeyDetection",
+  "test_files": [
+   "QA/Slakh2100/KeyDetection/test.jsonl.gz"
+  ],
+  "test_rows": 240,
+  "test_clips": 120,
+  "test_hours": 1.0,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "Slakh2100__MelodyExtraction",
+  "dataset": "Slakh2100",
+  "task": "MelodyExtraction",
+  "taxonomy_task": "Melody extraction (notes)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: note sequence / timed notes of the melody, bass line or a named part in a 5 s band excerpt",
+  "qa_dir": "QA/Slakh2100/MelodyExtraction",
+  "test_files": [
+   "QA/Slakh2100/MelodyExtraction/test.jsonl.gz"
+  ],
+  "test_rows": 2250,
+  "test_clips": 2250,
+  "test_hours": 3.647,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "Slakh2100__MusicEventDetection",
+  "dataset": "Slakh2100",
+  "task": "MusicEventDetection",
+  "taxonomy_task": "Sound event detection (timestamps)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: timed instrument list / names / localize / presence",
+  "qa_dir": "QA/Slakh2100/MusicEventDetection",
+  "test_files": [
+   "QA/Slakh2100/MusicEventDetection/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1060,
+  "test_hours": 7.635,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Slakh2100__MusicTemporalUnderstanding",
+  "dataset": "Slakh2100",
+  "task": "MusicTemporalUnderstanding",
+  "taxonomy_task": "Sound event temporal understanding",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: instrument-anchored temporal relations + entry counts",
+  "qa_dir": "QA/Slakh2100/MusicTemporalUnderstanding",
+  "test_files": [
+   "QA/Slakh2100/MusicTemporalUnderstanding/test.jsonl.gz"
+  ],
+  "test_rows": 2000,
+  "test_clips": 1002,
+  "test_hours": 7.197,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Slakh2100__RemovedInstrumentIdentification",
+  "dataset": "Slakh2100",
+  "task": "RemovedInstrumentIdentification",
+  "taxonomy_task": "Removed instrument identification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: name the 1-2 instruments taken out of a full 10 s band mix (2 audios)",
+  "qa_dir": "QA/Slakh2100/RemovedInstrumentIdentification",
+  "test_files": [
+   "QA/Slakh2100/RemovedInstrumentIdentification/test.jsonl.gz"
+  ],
+  "test_rows": 1968,
+  "test_clips": 1247,
+  "test_hours": 6.927,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "Slakh2100__StemMixMatching",
+  "dataset": "Slakh2100",
+  "task": "StemMixMatching",
+  "taxonomy_task": "Exact-part matching in a mix",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: is this exact stem part in the band recording, and where",
+  "qa_dir": "QA/Slakh2100/StemMixMatching",
+  "test_files": [
+   "QA/Slakh2100/StemMixMatching/test.jsonl.gz"
+  ],
+  "test_rows": 2250,
+  "test_clips": 2250,
+  "test_hours": 15.942,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "SpatialAudio__SoundSourceDetection",
+  "dataset": "SpatialAudio",
+  "task": "SoundSourceDetection",
+  "taxonomy_task": "Sound source detection",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "compositional generation on one 15 s binaural scene: every source as 'labels: direction, distance[, start to stop]' nearest first; closer / side / first / solo-window / first-event probes, 2-option named MCQ; times on 0.05 s grid + stated grids",
+  "qa_dir": "QA/SpatialAudio/SoundSourceDetection",
+  "test_files": [
+   "QA/SpatialAudio/SoundSourceDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1705,
+  "test_clips": 1500,
+  "test_hours": 6.25,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "SpatialAudio__SoundSourceLocalization",
+  "dataset": "SpatialAudio",
+  "task": "SoundSourceLocalization",
+  "taxonomy_task": "Sound source localization",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "classification of direction on one binaural scene: azimuth as one of 12 clock hours (+-1 h tolerance; 3-option MCQ), elevation level / well above / well below, hour of each named source, hour of the sound starting at t, start-stop of the sound at an hour, hour after turning",
+  "qa_dir": "QA/SpatialAudio/SoundSourceLocalization",
+  "test_files": [
+   "QA/SpatialAudio/SoundSourceLocalization/test.jsonl.gz"
+  ],
+  "test_rows": 2171,
+  "test_clips": 2000,
+  "test_hours": 8.333,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "SpatialAudio__SpatialAudioComparison",
+  "dataset": "SpatialAudio",
+  "task": "SpatialAudioComparison",
+  "taxonomy_task": "Spatial audio comparison",
+  "family": "Room acoustics and spatial",
+  "domain": "Sound",
+  "task_type": "comparison over two binaural audios (one source each): which recording is closer / behind / above / later (positional, with provably equal answers), same side yes/no, direction (and onset) of each",
+  "qa_dir": "QA/SpatialAudio/SpatialAudioComparison",
+  "test_files": [
+   "QA/SpatialAudio/SpatialAudioComparison/test.jsonl.gz"
+  ],
+  "test_rows": 2273,
+  "test_clips": 2000,
+  "test_hours": 16.667,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "SpatialAudio__SpatialReasoningQA",
+  "dataset": "SpatialAudio",
+  "task": "SpatialReasoningQA",
+  "taxonomy_task": "SpatialAudio SpatialReasoningQA",
+  "family": "Pre-built QA sets",
+  "domain": "Cross-domain",
+  "task_type": "open-ended QA (mixed sub-tasks)",
+  "qa_dir": "QA/SpatialAudio/SpatialReasoningQA",
+  "test_files": [
+   "QA/SpatialAudio/SpatialReasoningQA/test.jsonl.gz"
+  ],
+  "test_rows": 3495,
+  "test_clips": 3495,
+  "test_hours": 9.708,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "SpeakAndImprove2025__ASR",
+  "dataset": "SpeakAndImprove2025",
+  "task": "ASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: verbatim learner ASR (repetitions kept; multi-file pick-one family)",
+  "qa_dir": "QA/SpeakAndImprove2025/ASR",
+  "test_files": [
+   "QA/SpeakAndImprove2025/ASR/test.jsonl.gz"
+  ],
+  "test_rows": 2823,
+  "test_clips": 2820,
+  "test_hours": 27.169,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpeakAndImprove2025__DisfluencyMarkedASR",
+  "dataset": "SpeakAndImprove2025",
+  "task": "DisfluencyMarkedASR",
+  "taxonomy_task": "Disfluency-marked ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: disfluency-marked / clean transcript + hesitation and repeated-word counts",
+  "qa_dir": "QA/SpeakAndImprove2025/DisfluencyMarkedASR",
+  "test_files": [
+   "QA/SpeakAndImprove2025/DisfluencyMarkedASR/test.jsonl.gz"
+  ],
+  "test_rows": 4676,
+  "test_clips": 2823,
+  "test_hours": 19.706,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpeakAndImprove2025__MispronunciationDetection",
+  "dataset": "SpeakAndImprove2025",
+  "task": "MispronunciationDetection",
+  "taxonomy_task": "Mispronunciation detection",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: word-level lexical mispronunciation (any? / which words / named-word probe / word MCQ)",
+  "qa_dir": "QA/SpeakAndImprove2025/MispronunciationDetection",
+  "test_files": [
+   "QA/SpeakAndImprove2025/MispronunciationDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1702,
+  "test_clips": 1566,
+  "test_hours": 11.773,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "SpeakAndImprove2025__ProficiencyComparison",
+  "dataset": "SpeakAndImprove2025",
+  "task": "ProficiencyComparison",
+  "taxonomy_task": "Proficiency comparison",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio (two answers to the same prompt; which rated higher / same level / gap size)",
+  "qa_dir": "QA/SpeakAndImprove2025/ProficiencyComparison",
+  "test_files": [
+   "QA/SpeakAndImprove2025/ProficiencyComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1136,
+  "test_clips": 1136,
+  "test_hours": 37.832,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpeakAndImprove2025__ProficiencyEstimation",
+  "dataset": "SpeakAndImprove2025",
+  "task": "ProficiencyEstimation",
+  "taxonomy_task": "Language proficiency estimation (whole session)",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/SpeakAndImprove2025/ProficiencyEstimation",
+  "test_files": [
+   "QA/SpeakAndImprove2025/ProficiencyEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 600,
+  "test_clips": 300,
+  "test_hours": 22.698,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpeakAndImprove2025__ProficiencyEstimation_ByParts",
+  "dataset": "SpeakAndImprove2025",
+  "task": "ProficiencyEstimation_ByParts",
+  "taxonomy_task": "Language proficiency estimation (one response)",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "regression: scalar",
+  "qa_dir": "QA/SpeakAndImprove2025/ProficiencyEstimation_ByParts",
+  "test_files": [
+   "QA/SpeakAndImprove2025/ProficiencyEstimation_ByParts/test.jsonl.gz"
+  ],
+  "test_rows": 2400,
+  "test_clips": 1200,
+  "test_hours": 22.698,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpeakAndImprove2025__SpokenGrammaticalErrorUnderstanding",
+  "dataset": "SpeakAndImprove2025",
+  "task": "SpokenGrammaticalErrorUnderstanding",
+  "taxonomy_task": "Spoken grammatical error understanding",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "generation: spoken grammatical error correction (corrected text / transcript+correction / ERRANT corrections list / error-type select-all and MCQ)",
+  "qa_dir": "QA/SpeakAndImprove2025/SpokenGrammaticalErrorUnderstanding",
+  "test_files": [
+   "QA/SpeakAndImprove2025/SpokenGrammaticalErrorUnderstanding/test.jsonl.gz"
+  ],
+  "test_rows": 5373,
+  "test_clips": 1554,
+  "test_hours": 9.968,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpeakAndImprove2025__SpokenQuestionMatching",
+  "dataset": "SpeakAndImprove2025",
+  "task": "SpokenQuestionMatching",
+  "taxonomy_task": "Spoken question matching",
+  "family": "Language",
+  "domain": "Speech",
+  "task_type": "classification: which listed question / sub-topic an answer responds to; which recording answers a named question",
+  "qa_dir": "QA/SpeakAndImprove2025/SpokenQuestionMatching",
+  "test_files": [
+   "QA/SpeakAndImprove2025/SpokenQuestionMatching/test.jsonl.gz"
+  ],
+  "test_rows": 2828,
+  "test_clips": 2603,
+  "test_hours": 18.693,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpeechCommands__KeywordSpotting",
+  "dataset": "SpeechCommands",
+  "task": "KeywordSpotting",
+  "taxonomy_task": "Keyword spotting (isolated word)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/SpeechCommands/KeywordSpotting",
+  "test_files": [
+   "QA/SpeechCommands/KeywordSpotting/test.jsonl.gz"
+  ],
+  "test_rows": 8964,
+  "test_clips": 4482,
+  "test_hours": 1.245,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "Spoken-DREAM__MultiTalkerASR",
+  "dataset": "Spoken-DREAM",
+  "task": "MultiTalkerASR",
+  "taxonomy_task": "Multi-talker ASR",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: two-party dialogue ASR (plain / Speaker-N / + turn count / first-two-turns MCQ)",
+  "qa_dir": "QA/Spoken-DREAM/MultiTalkerASR",
+  "test_files": [
+   "QA/Spoken-DREAM/MultiTalkerASR/test.jsonl.gz"
+  ],
+  "test_rows": 1060,
+  "test_clips": 1060,
+  "test_hours": 4.069,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "Spoken-DREAM__ReasoningQA",
+  "dataset": "Spoken-DREAM",
+  "task": "ReasoningQA",
+  "taxonomy_task": "Spoken-DREAM ReasoningQA",
+  "family": "Pre-built QA sets",
+  "domain": "Cross-domain",
+  "task_type": "open-ended QA",
+  "qa_dir": "QA/Spoken-DREAM/ReasoningQA",
+  "test_files": [
+   "QA/Spoken-DREAM/ReasoningQA/test.jsonl.gz"
+  ],
+  "test_rows": 2032,
+  "test_clips": 1286,
+  "test_hours": 7.754,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Spoken-DREAM__SpeechDialogueSummarization",
+  "dataset": "Spoken-DREAM",
+  "task": "SpeechDialogueSummarization",
+  "taxonomy_task": "Speech summarisation",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: summarization",
+  "qa_dir": "QA/Spoken-DREAM/SpeechDialogueSummarization",
+  "test_files": [
+   "QA/Spoken-DREAM/SpeechDialogueSummarization/test.jsonl.gz"
+  ],
+  "test_rows": 1014,
+  "test_clips": 338,
+  "test_hours": 4.385,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "Spoken-DREAM__SummaryDialogueMatching",
+  "dataset": "Spoken-DREAM",
+  "task": "SummaryDialogueMatching",
+  "taxonomy_task": "Summary-to-spoken-dialogue retrieval",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "retrieval: summary <-> conversation (pick recording / pick summary / yes-no)",
+  "qa_dir": "QA/Spoken-DREAM/SummaryDialogueMatching",
+  "test_files": [
+   "QA/Spoken-DREAM/SummaryDialogueMatching/test.jsonl.gz"
+  ],
+  "test_rows": 422,
+  "test_clips": 387,
+  "test_hours": 8.049,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "SpokenSQuAD__InstructionFollowingSpokenQA",
+  "dataset": "SpokenSQuAD",
+  "task": "InstructionFollowingSpokenQA",
+  "taxonomy_task": "Instruction-following spoken QA",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: passage QA under instructions (before/after phrase, compare, conditional)",
+  "qa_dir": "QA/SpokenSQuAD/InstructionFollowingSpokenQA",
+  "test_files": [
+   "QA/SpokenSQuAD/InstructionFollowingSpokenQA/test.jsonl.gz"
+  ],
+  "test_rows": 6772,
+  "test_clips": 1,
+  "test_hours": 0.027,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "SpokenSQuAD__LongFormASR",
+  "dataset": "SpokenSQuAD",
+  "task": "LongFormASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: long-form ASR of 20-90 s passage windows (whole or cut at sentence files) + word count + keyword presence / count",
+  "qa_dir": "QA/SpokenSQuAD/LongFormASR",
+  "test_files": [
+   "QA/SpokenSQuAD/LongFormASR/test.jsonl.gz"
+  ],
+  "test_rows": 2079,
+  "test_clips": 1,
+  "test_hours": 0.014,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "SpokenSQuAD__MultiSpokenQA",
+  "dataset": "SpokenSQuAD",
+  "task": "MultiSpokenQA",
+  "taxonomy_task": "Spoken extractive QA",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: 2-3 answers about one passage in a named format",
+  "qa_dir": "QA/SpokenSQuAD/MultiSpokenQA",
+  "test_files": [
+   "QA/SpokenSQuAD/MultiSpokenQA/test.jsonl.gz"
+  ],
+  "test_rows": 677,
+  "test_clips": 677,
+  "test_hours": 11.462,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "SpokenSQuAD__PassageRoutingSpokenQA",
+  "dataset": "SpokenSQuAD",
+  "task": "PassageRoutingSpokenQA",
+  "taxonomy_task": "Spoken question answerability understanding",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: route two questions to two same-subject passages + answers",
+  "qa_dir": "QA/SpokenSQuAD/PassageRoutingSpokenQA",
+  "test_files": [
+   "QA/SpokenSQuAD/PassageRoutingSpokenQA/test.jsonl.gz"
+  ],
+  "test_rows": 1500,
+  "test_clips": 3,
+  "test_hours": 0.098,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "SpokenSQuAD__SpokenQuestionAnswerabilityUnderstanding",
+  "dataset": "SpokenSQuAD",
+  "task": "SpokenQuestionAnswerabilityUnderstanding",
+  "taxonomy_task": "Spoken question answerability understanding",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: answer or abstain / which of two passages answers",
+  "qa_dir": "QA/SpokenSQuAD/SpokenQuestionAnswerabilityUnderstanding",
+  "test_files": [
+   "QA/SpokenSQuAD/SpokenQuestionAnswerabilityUnderstanding/test.jsonl.gz"
+  ],
+  "test_rows": 1000,
+  "test_clips": 1,
+  "test_hours": 0.012,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "SpokenSQuAD__SpokenReadingComprehensionQA",
+  "dataset": "SpokenSQuAD",
+  "task": "SpokenReadingComprehensionQA",
+  "taxonomy_task": "Spoken extractive QA",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "open-ended QA (text question + spoken passage) + answer verification + adversarial unanswerable",
+  "qa_dir": "QA/SpokenSQuAD/SpokenReadingComprehensionQA",
+  "test_files": [
+   "QA/SpokenSQuAD/SpokenReadingComprehensionQA/test.jsonl.gz"
+  ],
+  "test_rows": 11068,
+  "test_clips": 2,
+  "test_hours": 0.042,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "StreamSegregation__AudioStreamCounting",
+  "dataset": "StreamSegregation",
+  "task": "AudioStreamCounting",
+  "taxonomy_task": "Audio stream counting",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: count (1-5)",
+  "qa_dir": "QA/StreamSegregation/AudioStreamCounting",
+  "test_files": [
+   "QA/StreamSegregation/AudioStreamCounting/test.jsonl.gz"
+  ],
+  "test_rows": 998,
+  "test_clips": 998,
+  "test_hours": 2.501,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "StreamSegregation__SoundSourceDominanceComparison",
+  "dataset": "StreamSegregation",
+  "task": "SoundSourceDominanceComparison",
+  "taxonomy_task": "Sound source dominance comparison",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "comparison: within-mix (2-3 simultaneous sources named by kind or entry order: louder/quieter, yes/no, rank of three, loudest/quietest, loudest kind; Stage-2 mixing consequences)",
+  "qa_dir": "QA/StreamSegregation/SoundSourceDominanceComparison",
+  "test_files": [
+   "QA/StreamSegregation/SoundSourceDominanceComparison/test.jsonl.gz"
+  ],
+  "test_rows": 2589,
+  "test_clips": 1208,
+  "test_hours": 3.0,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "StreamSegregation__TimeLocalizedSoundDominance",
+  "dataset": "StreamSegregation",
+  "task": "TimeLocalizedSoundDominance",
+  "taxonomy_task": "Time-localized sound dominance",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation: which source is loudest when (at t, takeover, share, stretches)",
+  "qa_dir": "QA/StreamSegregation/TimeLocalizedSoundDominance",
+  "test_files": [
+   "QA/StreamSegregation/TimeLocalizedSoundDominance/test.jsonl.gz"
+  ],
+  "test_rows": 1400,
+  "test_clips": 1199,
+  "test_hours": 2.986,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "Stress17K__StressedSpeechASR",
+  "dataset": "Stress17K",
+  "task": "StressedSpeechASR",
+  "taxonomy_task": "Stress-marked transcription",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: stress-marked ASR",
+  "qa_dir": "QA/Stress17K/StressedSpeechASR",
+  "test_files": [
+   "QA/Stress17K/StressedSpeechASR/test.jsonl.gz"
+  ],
+  "test_rows": 800,
+  "test_clips": 400,
+  "test_hours": 0.346,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "Stress17K__StressedSpeechComparison",
+  "dataset": "Stress17K",
+  "task": "StressedSpeechComparison",
+  "taxonomy_task": "Stressed speech comparison",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio (two readings of one sentence, stress placement)",
+  "qa_dir": "QA/Stress17K/StressedSpeechComparison",
+  "test_files": [
+   "QA/Stress17K/StressedSpeechComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1427,
+  "test_clips": 693,
+  "test_hours": 1.371,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "Stress17K__StressedSpeechUnderstanding",
+  "dataset": "Stress17K",
+  "task": "StressedSpeechUnderstanding",
+  "taxonomy_task": "Stress meaning understanding",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "open-ended QA",
+  "qa_dir": "QA/Stress17K/StressedSpeechUnderstanding",
+  "test_files": [
+   "QA/Stress17K/StressedSpeechUnderstanding/test.jsonl.gz"
+  ],
+  "test_rows": 1828,
+  "test_clips": 498,
+  "test_hours": 0.66,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "TempoComparison__MultiAudio",
+  "dataset": "TempoComparison",
+  "task": "MultiAudio",
+  "taxonomy_task": "Tempo comparison across clips",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "classification: positional (multi-audio)",
+  "qa_dir": "QA/TempoComparison/MultiAudio",
+  "test_files": [
+   "QA/TempoComparison/MultiAudio/test.jsonl.gz"
+  ],
+  "test_rows": 1998,
+  "test_clips": 999,
+  "test_hours": 6.148,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "TempoComparison__PitchLoudnessTempoContourDescription",
+  "dataset": "TempoComparison",
+  "task": "PitchLoudnessTempoContourDescription",
+  "taxonomy_task": "Pitch, loudness and tempo contour description",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "generation: tempo pattern of time-warped music (7 types) + beat irregularity (which beat / when / early-late-missing / by how much)",
+  "qa_dir": "QA/TempoComparison/PitchLoudnessTempoContourDescription",
+  "test_files": [
+   "QA/TempoComparison/PitchLoudnessTempoContourDescription/test.jsonl.gz"
+  ],
+  "test_rows": 679,
+  "test_clips": 600,
+  "test_hours": 1.85,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "TempoComparison__SingleAudio",
+  "dataset": "TempoComparison",
+  "task": "SingleAudio",
+  "taxonomy_task": "Tempo comparison within a clip",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "classification: positional (multi-segment)",
+  "qa_dir": "QA/TempoComparison/SingleAudio",
+  "test_files": [
+   "QA/TempoComparison/SingleAudio/test.jsonl.gz"
+  ],
+  "test_rows": 1998,
+  "test_clips": 999,
+  "test_hours": 6.844,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "TempoComparison__TempoLoudnessJointComparison",
+  "dataset": "TempoComparison",
+  "task": "TempoLoudnessJointComparison",
+  "taxonomy_task": "Duration/tempo + loudness joint comparison",
+  "family": "Comparisons",
+  "domain": "Cross-domain",
+  "task_type": "comparison: multi-audio, two quantities (tempo + loudness)",
+  "qa_dir": "QA/TempoComparison/TempoLoudnessJointComparison",
+  "test_files": [
+   "QA/TempoComparison/TempoLoudnessJointComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1116,
+  "test_clips": 984,
+  "test_hours": 5.734,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "TemporalMasking__TemporalMaskingDetection",
+  "dataset": "TemporalMasking",
+  "task": "TemporalMaskingDetection",
+  "taxonomy_task": "Temporal masking – forward/backward target detection",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: multi-class",
+  "qa_dir": "QA/TemporalMasking/TemporalMaskingDetection",
+  "test_files": [
+   "QA/TemporalMasking/TemporalMaskingDetection/test.jsonl.gz"
+  ],
+  "test_rows": 3820,
+  "test_clips": 1500,
+  "test_hours": 0.833,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "TemporalMasking__TransientDetection",
+  "dataset": "TemporalMasking",
+  "task": "TransientDetection",
+  "taxonomy_task": "Simultaneous masking – transient detection",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/TemporalMasking/TransientDetection",
+  "test_files": [
+   "QA/TemporalMasking/TransientDetection/test.jsonl.gz"
+  ],
+  "test_rows": 2198,
+  "test_clips": 1335,
+  "test_hours": 2.507,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "TinyStress__StressedSpeechASR",
+  "dataset": "TinyStress",
+  "task": "StressedSpeechASR",
+  "taxonomy_task": "Stress-marked transcription",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: stress-marked ASR",
+  "qa_dir": "QA/TinyStress/StressedSpeechASR",
+  "test_files": [
+   "QA/TinyStress/StressedSpeechASR/test.jsonl.gz"
+  ],
+  "test_rows": 1000,
+  "test_clips": 1000,
+  "test_hours": 0.975,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "TinyStress__StressMeaningChoice",
+  "dataset": "TinyStress",
+  "task": "StressMeaningChoice",
+  "taxonomy_task": "Stress meaning understanding",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "classification: 2-option MCQ / verification (meaning of a stress placement)",
+  "qa_dir": "QA/TinyStress/StressMeaningChoice",
+  "test_files": [
+   "QA/TinyStress/StressMeaningChoice/test.jsonl.gz"
+  ],
+  "test_rows": 1789,
+  "test_clips": 1002,
+  "test_hours": 1.462,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "TUT2017__AcousticSceneChangeDetection",
+  "dataset": "TUT2017",
+  "task": "AcousticSceneChangeDetection",
+  "taxonomy_task": "Acoustic scene change detection",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation on one rendered clip: does the place change, when (0.05 s grid / stated grids; spans across a silence), places in order, place at start/end/time, sequence MCQ, settings",
+  "qa_dir": "QA/TUT2017/AcousticSceneChangeDetection",
+  "test_files": [
+   "QA/TUT2017/AcousticSceneChangeDetection/test.jsonl.gz"
+  ],
+  "test_rows": 1237,
+  "test_clips": 1000,
+  "test_hours": 2.778,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "TUT2017__AcousticSceneClassification",
+  "dataset": "TUT2017",
+  "task": "AcousticSceneClassification",
+  "taxonomy_task": "Acoustic scene classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/TUT2017/AcousticSceneClassification",
+  "test_files": [
+   "QA/TUT2017/AcousticSceneClassification/test.jsonl.gz"
+  ],
+  "test_rows": 3240,
+  "test_clips": 1620,
+  "test_hours": 4.5,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "TUT2017__AcousticSceneComparison",
+  "dataset": "TUT2017",
+  "task": "AcousticSceneComparison",
+  "taxonomy_task": "Acoustic scene comparison",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: binary (pairwise same / different type of place) + which-setting position, names, pair MCQ",
+  "qa_dir": "QA/TUT2017/AcousticSceneComparison",
+  "test_files": [
+   "QA/TUT2017/AcousticSceneComparison/test.jsonl.gz"
+  ],
+  "test_rows": 3158,
+  "test_clips": 2998,
+  "test_hours": 16.656,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "UASpeech__ASR",
+  "dataset": "UASpeech",
+  "task": "ASR",
+  "taxonomy_task": "ASR (single speaker)",
+  "family": "Speech content",
+  "domain": "Speech",
+  "task_type": "generation: ASR",
+  "qa_dir": "QA/UASpeech/ASR",
+  "test_files": [
+   "QA/UASpeech/ASR/test.jsonl.gz"
+  ],
+  "test_rows": 4600,
+  "test_clips": 4600,
+  "test_hours": 3.406,
+  "status": "pending",
+  "lane": "L1"
+ },
+ {
+  "key": "UASpeech__DysarthriaSeverityComparison",
+  "dataset": "UASpeech",
+  "task": "DysarthriaSeverityComparison",
+  "taxonomy_task": "Dysarthria severity comparison",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "comparison: multi-audio (2-3 speakers, same word; intelligibility-based severity comparison)",
+  "qa_dir": "QA/UASpeech/DysarthriaSeverityComparison",
+  "test_files": [
+   "QA/UASpeech/DysarthriaSeverityComparison/test.jsonl.gz"
+  ],
+  "test_rows": 3799,
+  "test_clips": 3343,
+  "test_hours": 2.484,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "UASpeech__DysarthriaSeverityEstimation",
+  "dataset": "UASpeech",
+  "task": "DysarthriaSeverityEstimation",
+  "taxonomy_task": "Dysarthria severity",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: single-label (ordinal, 5 levels)",
+  "qa_dir": "QA/UASpeech/DysarthriaSeverityEstimation",
+  "test_files": [
+   "QA/UASpeech/DysarthriaSeverityEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 13800,
+  "test_clips": 4600,
+  "test_hours": 3.406,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "UASpeech__DysarthriaTypeClassification",
+  "dataset": "UASpeech",
+  "task": "DysarthriaTypeClassification",
+  "taxonomy_task": "Dysarthria type",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/UASpeech/DysarthriaTypeClassification",
+  "test_files": [
+   "QA/UASpeech/DysarthriaTypeClassification/test.jsonl.gz"
+  ],
+  "test_rows": 13800,
+  "test_clips": 4600,
+  "test_hours": 3.406,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "UASpeech__DysarthricSpeechDetection",
+  "dataset": "UASpeech",
+  "task": "DysarthricSpeechDetection",
+  "taxonomy_task": "Dysarthria detection",
+  "family": "Clinical speech",
+  "domain": "Speech",
+  "task_type": "classification: binary",
+  "qa_dir": "QA/UASpeech/DysarthricSpeechDetection",
+  "test_files": [
+   "QA/UASpeech/DysarthricSpeechDetection/test.jsonl.gz"
+  ],
+  "test_rows": 10222,
+  "test_clips": 4600,
+  "test_hours": 3.406,
+  "status": "pending",
+  "lane": "L3"
+ },
+ {
+  "key": "VggSound__AudioEventClassification",
+  "dataset": "VggSound",
+  "task": "AudioEventClassification",
+  "taxonomy_task": "Sound event classification (single label)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/VggSound/AudioEventClassification",
+  "test_files": [
+   "QA/VggSound/AudioEventClassification/test.jsonl.gz"
+  ],
+  "test_rows": 30592,
+  "test_clips": 15296,
+  "test_hours": 42.274,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "VIMSketch__ImitationClosenessRatingEstimation",
+  "dataset": "VIMSketch",
+  "task": "ImitationClosenessRatingEstimation",
+  "taxonomy_task": "Imitation closeness rating estimation",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "regression: imitation closeness 0-100 on reference + imitation (plus train-only which-is-closer pairs)",
+  "qa_dir": "QA/VIMSketch/ImitationClosenessRatingEstimation",
+  "test_files": [
+   "QA/VIMSketch/ImitationClosenessRatingEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 1632,
+  "test_clips": 680,
+  "test_hours": 2.196,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "VIMSketch__ImitationToRecordingRetrieval",
+  "dataset": "VIMSketch",
+  "task": "ImitationToRecordingRetrieval",
+  "taxonomy_task": "Imitation-to-recording retrieval",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "comparison: query by vocal imitation (imitation + 1-4 real recordings, or recording + 2-3 imitations; positional pick and yes/no)",
+  "qa_dir": "QA/VIMSketch/ImitationToRecordingRetrieval",
+  "test_files": [
+   "QA/VIMSketch/ImitationToRecordingRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 3000,
+  "test_clips": 2989,
+  "test_hours": 14.607,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "VIMSketch__VocalImitationClassification",
+  "dataset": "VIMSketch",
+  "task": "VocalImitationClassification",
+  "taxonomy_task": "Vocal imitation classification",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/VIMSketch/VocalImitationClassification",
+  "test_files": [
+   "QA/VIMSketch/VocalImitationClassification/test.jsonl.gz"
+  ],
+  "test_rows": 2040,
+  "test_clips": 1020,
+  "test_hours": 1.341,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "VocalSet__MelodyExtraction",
+  "dataset": "VocalSet",
+  "task": "MelodyExtraction",
+  "taxonomy_task": "Melody extraction (notes)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: note sequence",
+  "qa_dir": "QA/VocalSet/MelodyExtraction",
+  "test_files": [
+   "QA/VocalSet/MelodyExtraction/test.jsonl.gz"
+  ],
+  "test_rows": 824,
+  "test_clips": 824,
+  "test_hours": 1.935,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "VocalSet__MelodyExtractionFull",
+  "dataset": "VocalSet",
+  "task": "MelodyExtractionFull",
+  "taxonomy_task": "Melody extraction (timed notes)",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "generation: timed note sequence",
+  "qa_dir": "QA/VocalSet/MelodyExtractionFull",
+  "test_files": [
+   "QA/VocalSet/MelodyExtractionFull/test.jsonl.gz"
+  ],
+  "test_rows": 825,
+  "test_clips": 825,
+  "test_hours": 1.847,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "VocalSet__SingerVerification",
+  "dataset": "VocalSet",
+  "task": "SingerVerification",
+  "taxonomy_task": "Speaker verification",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: binary (pairwise, same / different singer)",
+  "qa_dir": "QA/VocalSet/SingerVerification",
+  "test_files": [
+   "QA/VocalSet/SingerVerification/test.jsonl.gz"
+  ],
+  "test_rows": 2250,
+  "test_clips": 2186,
+  "test_hours": 12.847,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "VocalSet__VocalDynamicsClassification",
+  "dataset": "VocalSet",
+  "task": "VocalDynamicsClassification",
+  "taxonomy_task": "Vocal dynamics classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/VocalSet/VocalDynamicsClassification",
+  "test_files": [
+   "QA/VocalSet/VocalDynamicsClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1518,
+  "test_clips": 561,
+  "test_hours": 1.37,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "VocalSet__VocalTechniqueClassification",
+  "dataset": "VocalSet",
+  "task": "VocalTechniqueClassification",
+  "taxonomy_task": "Vocal technique classification",
+  "family": "Music",
+  "domain": "Music",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/VocalSet/VocalTechniqueClassification",
+  "test_files": [
+   "QA/VocalSet/VocalTechniqueClassification/test.jsonl.gz"
+  ],
+  "test_rows": 870,
+  "test_clips": 435,
+  "test_hours": 1.229,
+  "status": "pending",
+  "lane": "L5"
+ },
+ {
+  "key": "VocalSound__MultiLabelVocalSoundClassification",
+  "dataset": "VocalSound",
+  "task": "MultiLabelVocalSoundClassification",
+  "taxonomy_task": "Vocal sound tagging (multi-label)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "generation / multi-label: 2-3 vocal sounds in one rendered clip (joined or partly overlapping): kinds in order, position, which clips, all kinds, presence, distinct count, occurrence, select-all, name one",
+  "qa_dir": "QA/VocalSound/MultiLabelVocalSoundClassification",
+  "test_files": [
+   "QA/VocalSound/MultiLabelVocalSoundClassification/test.jsonl.gz"
+  ],
+  "test_rows": 1000,
+  "test_clips": 1000,
+  "test_hours": 2.463,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "VocalSound__NonSpeechSpeakerVerification",
+  "dataset": "VocalSound",
+  "task": "NonSpeechSpeakerVerification",
+  "taxonomy_task": "Speaker verification",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: binary (pairwise, same / different person) + 3-audio reference pick",
+  "qa_dir": "QA/VocalSound/NonSpeechSpeakerVerification",
+  "test_files": [
+   "QA/VocalSound/NonSpeechSpeakerVerification/test.jsonl.gz"
+  ],
+  "test_rows": 4500,
+  "test_clips": 4495,
+  "test_hours": 12.036,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "VocalSound__TextToVocalSoundRetrieval",
+  "dataset": "VocalSound",
+  "task": "TextToVocalSoundRetrieval",
+  "taxonomy_task": "Text-to-audio retrieval",
+  "family": "Captioning and retrieval",
+  "domain": "Cross-domain",
+  "task_type": "retrieval: text-to-audio (positional pick over 2-4 recordings, odd one out, same-kind pair)",
+  "qa_dir": "QA/VocalSound/TextToVocalSoundRetrieval",
+  "test_files": [
+   "QA/VocalSound/TextToVocalSoundRetrieval/test.jsonl.gz"
+  ],
+  "test_rows": 4000,
+  "test_clips": 3994,
+  "test_hours": 10.333,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "VocalSound__VocalSoundClassification",
+  "dataset": "VocalSound",
+  "task": "VocalSoundClassification",
+  "taxonomy_task": "Vocal sound classification (single label)",
+  "family": "Sound events and scenes",
+  "domain": "Sound",
+  "task_type": "classification: single-label",
+  "qa_dir": "QA/VocalSound/VocalSoundClassification",
+  "test_files": [
+   "QA/VocalSound/VocalSoundClassification/test.jsonl.gz"
+  ],
+  "test_rows": 7182,
+  "test_clips": 3591,
+  "test_hours": 4.148,
+  "status": "pending",
+  "lane": "L4"
+ },
+ {
+  "key": "VoxCeleb1__SpeakerDiscriminability_ABX",
+  "dataset": "VoxCeleb1",
+  "task": "SpeakerDiscriminability_ABX",
+  "taxonomy_task": "Speaker ABX discrimination",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: 3-way positional (A/B/X triplet)",
+  "qa_dir": "QA/VoxCeleb1/SpeakerDiscriminability_ABX",
+  "test_files": [
+   "QA/VoxCeleb1/SpeakerDiscriminability_ABX/test.jsonl.gz"
+  ],
+  "test_rows": 2201,
+  "test_clips": 2000,
+  "test_hours": 13.59,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "VoxCeleb1__SpeakerSimilarityComparison",
+  "dataset": "VoxCeleb1",
+  "task": "SpeakerSimilarityComparison",
+  "taxonomy_task": "Speaker similarity comparison",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: 2-way positional comparison (which pair / which candidate sounds more alike)",
+  "qa_dir": "QA/VoxCeleb1/SpeakerSimilarityComparison",
+  "test_files": [
+   "QA/VoxCeleb1/SpeakerSimilarityComparison/test.jsonl.gz"
+  ],
+  "test_rows": 1580,
+  "test_clips": 1580,
+  "test_hours": 13.002,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "VoxCeleb1__SpeakerSimilarityEstimation",
+  "dataset": "VoxCeleb1",
+  "task": "SpeakerSimilarityEstimation",
+  "taxonomy_task": "Speaker similarity estimation",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "regression: scalar (pairwise)",
+  "qa_dir": "QA/VoxCeleb1/SpeakerSimilarityEstimation",
+  "test_files": [
+   "QA/VoxCeleb1/SpeakerSimilarityEstimation/test.jsonl.gz"
+  ],
+  "test_rows": 2987,
+  "test_clips": 2597,
+  "test_hours": 12.448,
+  "status": "pending",
+  "lane": "L2"
+ },
+ {
+  "key": "VoxCeleb1__SpeakerVerification",
+  "dataset": "VoxCeleb1",
+  "task": "SpeakerVerification",
+  "taxonomy_task": "Speaker verification",
+  "family": "Speaker and conversation",
+  "domain": "Speech",
+  "task_type": "classification: binary (pairwise)",
+  "qa_dir": "QA/VoxCeleb1/SpeakerVerification",
+  "test_files": [
+   "QA/VoxCeleb1/SpeakerVerification/test.jsonl.gz"
+  ],
+  "test_rows": 43373,
+  "test_clips": 39611,
+  "test_hours": 186.247,
+  "status": "pending",
+  "lane": "L2"
+ }
+]

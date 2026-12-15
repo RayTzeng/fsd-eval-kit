@@ -1,0 +1,13 @@
+# FENSE side venv (captioning headline). Kept apart: aac-metrics upgrades torch / torchmetrics.
+# setup.sh:  python3.11 -m venv .venvs/fense
+#            .venvs/fense/bin/pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+#            .venvs/fense/bin/pip install -r requirements-fense.txt
+aac-metrics==0.5.5
+sentence-transformers==5.7.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+torchmetrics==1.9.0
+numpy==1.26.4
+# models: sentence-transformers/paraphrase-TinyBERT-L6-v2 @ 68ed8e61dc7009b863c86c2ea2f748e864cd6b34 and
+# echecker_clotho_audiocaps_base.ckpt (md5 cecb80558f126601b1d502e4d25de0f1); setup.sh downloads both

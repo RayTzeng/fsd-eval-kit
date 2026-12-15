@@ -1,0 +1,5 @@
+# API adapters: gemini.py (Google Gemini) and qwen_api.py (Alibaba Cloud Model Studio, OpenAI-compatible endpoint).
+# Keys are read from files you create yourself (GEMINI_KEY_FILE, default ~/.config/fsd/gemini_key;
+# QWEN_API_KEY_FILE, default ~/.config/fsd/qwen_api_key; mode 600). Never commit keys.
+google-genai==3.7.0
+openai==3.66.0

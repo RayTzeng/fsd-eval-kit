@@ -1,0 +1,931 @@
+<title>FullSpectrum Model Scorecard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --ground:#F2F3EF; --panel:#FFFFFF; --panel-2:#F7F8F5; --ink:#18202B; --ink-2:#4B5563; --ink-3:#7A8492;
+  --rule:#D9DDD5; --accent:#1D5C86; --accent-soft:#E3EEF6; --good:#2F7D4F; --warn:#A8670F; --bad:#B23B3B;
+  --m0:#2E8B57; --m1:#3A6FC4; --m2:#CC6127; --m3:#8E55C2; --m4:#A8821A; --m5:#1C8C93; --m6:#C2406E; --m7:#5B6B7A; --m8:#8A6D3B; --m9:#2F6F5E;
+  --r1:#CFE7D6; --r2:#E3F0E4; --r3:#F2F2EC; --r4:#F6E9DD; --r5:#F3DCD6;
+  --hm-pos:#1F9D55; --hm-neg:#D04545;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#12161B; --panel:#1A2027; --panel-2:#20272F; --ink:#E5E9EE; --ink-2:#A5AFBC; --ink-3:#7C8794;
+    --rule:#2E3641; --accent:#78ADD8; --accent-soft:#1E3344; --good:#6CC08D; --warn:#E0A24A; --bad:#E07B7B;
+    --m0:#5DBB86; --m1:#74A0E6; --m2:#E98A55; --m3:#B48BE0; --m4:#D6B04A; --m5:#4FC3C9; --m6:#E57AA0; --m7:#9AAAB8; --m8:#C9A26B; --m9:#5FB89E;
+    --r1:#1E4130; --r2:#223A2C; --r3:#262C31; --r4:#3D3024; --r5:#45282A;
+    --hm-pos:#3FBF75; --hm-neg:#E06060;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#12161B; --panel:#1A2027; --panel-2:#20272F; --ink:#E5E9EE; --ink-2:#A5AFBC; --ink-3:#7C8794;
+  --rule:#2E3641; --accent:#78ADD8; --accent-soft:#1E3344; --good:#6CC08D; --warn:#E0A24A; --bad:#E07B7B;
+  --m0:#5DBB86; --m1:#74A0E6; --m2:#E98A55; --m3:#B48BE0; --m4:#D6B04A; --m5:#4FC3C9; --m6:#E57AA0; --m7:#9AAAB8; --m8:#C9A26B; --m9:#5FB89E;
+  --r1:#1E4130; --r2:#223A2C; --r3:#262C31; --r4:#3D3024; --r5:#45282A;
+  --hm-pos:#3FBF75; --hm-neg:#E06060;
+}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--font-body);font-size:14px;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:20px;padding-block:28px 64px;display:flex;flex-direction:column;gap:30px}
+h1,h2,h3{font-family:var(--font-head);text-wrap:balance;margin:0;letter-spacing:.005em}
+h1{font-size:30px;font-weight:700}
+h2{font-size:20px;font-weight:600}
+h3{font-size:15px;font-weight:600}
+.eyebrow{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.lede{color:var(--ink-2);max-width:72ch;margin:6px 0 0}
+.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+header{display:flex;flex-direction:column;gap:8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--ink-2);font-size:13px}
+.meta b{color:var(--ink);font-weight:600}
+.note{background:var(--accent-soft);border-radius:6px;padding:10px 14px;color:var(--ink);font-size:13px;max-width:100%}
+.note ul{margin:4px 0 0;padding-left:18px}
+section{display:flex;flex-direction:column;gap:12px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.sub{color:var(--ink-3);font-size:12.5px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:baseline;flex:none}
+/* progress */
+.prog{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.prog-card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.prog-row{display:grid;grid-template-columns:88px 1fr 92px;gap:8px;align-items:center;font-size:12px;color:var(--ink-2)}
+.bar{height:7px;background:var(--panel-2);border-radius:4px;overflow:hidden;border:1px solid var(--rule)}
+.bar i{display:block;height:100%}
+/* leaderboard */
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--c)}
+.card .name{font-family:var(--font-head);font-weight:600;font-size:16px;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.card .pos{font-family:var(--font-mono);font-size:12px;color:var(--ink-3)}
+.kv{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:12.5px;color:var(--ink-2)}
+.kv .num{color:var(--ink);text-align:right}
+.big{font-family:var(--font-mono);font-size:24px;font-weight:500;color:var(--ink)}
+/* heatmap + table */
+.scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:6px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-family:var(--font-head);font-weight:600;font-size:12.5px;color:var(--ink-2);background:var(--panel-2);position:sticky;top:0;z-index:1;white-space:nowrap}
+td.v{font-family:var(--font-mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+td.v small{display:block;color:var(--ink-3);font-size:10.5px}
+.sw.grad{width:120px;background:linear-gradient(90deg, color-mix(in srgb, var(--hm-neg) 55%, var(--panel)), var(--panel), color-mix(in srgb, var(--hm-pos) 55%, var(--panel)))}
+.rk1{background:var(--r1)} .rk2{background:var(--r2)} .rk3{background:var(--r3)} .rk4{background:var(--r4)} .rk5{background:var(--r5)}
+.heat td.v{min-width:76px}
+.heat tr.fam{cursor:pointer}
+.heat tr.fam:hover td:first-child{color:var(--accent);text-decoration:underline}
+.heat tr.fam.on td:first-child{color:var(--accent);font-weight:600}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.controls label{font-size:12.5px;color:var(--ink-2);display:flex;gap:6px;align-items:center}
+select,input[type=search]{font:inherit;font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:5px;padding:5px 8px}
+input[type=search]{min-width:0;width:220px;max-width:100%}
+button.chip{font:inherit;font-size:12px;border:1px solid var(--rule);background:var(--panel);color:var(--ink-2);border-radius:999px;padding:3px 10px;cursor:pointer}
+button.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sets tbody tr.row{cursor:pointer}
+.sets tbody tr.row:hover td{background-image:linear-gradient(var(--accent-soft),var(--accent-soft));background-blend-mode:multiply}
+.set-name{display:flex;flex-direction:column;gap:1px;min-width:220px}
+.set-name .ds{font-size:11.5px;color:var(--ink-3)}
+.metric{font-family:var(--font-mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.arrow{color:var(--ink-3)}
+tr.detail td{background:var(--panel-2);padding:14px}
+.detail-grid{display:flex;flex-direction:column;gap:14px}
+.ex{border:1px solid var(--rule);border-radius:6px;background:var(--panel);padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.ex pre{white-space:pre-wrap;word-break:break-word;margin:0;font-family:var(--font-mono);font-size:12px;line-height:1.45;color:var(--ink)}
+.ex .lbl{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+.out{border-left:3px solid var(--c);padding:4px 8px;background:var(--panel-2);border-radius:0 4px 4px 0;display:flex;flex-direction:column;gap:3px}
+.st{font-family:var(--font-mono);font-size:11px;padding:0 6px;border-radius:3px;align-self:flex-start}
+.st.correct{color:var(--good);border:1px solid var(--good)} .st.incorrect{color:var(--bad);border:1px solid var(--bad)}
+.st.fail{color:var(--warn);border:1px solid var(--warn)} .st.scored{color:var(--ink-2);border:1px solid var(--rule)}
+.muted{color:var(--ink-3)}
+th.refth{font-style:italic;color:var(--ink-3);border-left:1px dashed var(--rule)}
+td.refcell{font-style:italic;border-left:1px dashed var(--rule)}
+.out.refout{border-left-style:dashed;opacity:.9}
+.sets tr.floorrow td{opacity:.55}
+.floortag{font-size:10.5px;color:var(--warn);text-transform:uppercase;letter-spacing:.04em}
+.ref td:first-child{white-space:nowrap}
+.heat tr.top td:first-child{font-weight:600}
+.heat tr.subrow td:first-child{padding-left:26px;color:var(--ink-2)}
+.heat tr.subsubrow td:first-child{padding-left:46px;color:var(--ink-3);font-size:12.5px}
+.heat tr.lvlrow td{border-top:1px solid var(--rule)}
+.heat tr.lvlrow td:first-child{font-style:italic;color:var(--ink-2)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--rule)}
+.tabs button{font:inherit;font-family:var(--font-head);font-weight:600;font-size:14px;background:none;border:0;border-bottom:2px solid transparent;color:var(--ink-3);padding:8px 12px;cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.sc-controls select{max-width:min(320px,100%)}
+.sc-wrap{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:8px;max-width:760px}
+.sc-wrap svg{width:100%;height:auto;display:block}
+.sc-wrap text{fill:var(--ink-2);font-family:var(--font-body);font-size:12px}
+.sc-wrap .lab{fill:var(--ink);font-size:12.5px;font-weight:500}
+.sc-wrap .axis{stroke:var(--ink-3);stroke-width:1}
+.sc-wrap .grid{stroke:var(--rule);stroke-width:1}
+.sc-wrap .fit{stroke:var(--ink-3);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+td.naive{color:var(--ink-3);background:var(--panel-2)}
+td.v small.below{color:var(--bad);font-weight:500}
+.base-note{margin:0;font-size:12.5px;color:var(--ink-2)}
+.ext td.v{min-width:92px}
+.ext td.v small{display:block;color:var(--ink-3);font-size:10.5px}
+.ext td.ours{border-left:1px solid var(--rule)}
+.ext tr.refhead td{font-size:11.5px;color:var(--ink-3);background:var(--panel-2);padding-top:10px}
+.ext tr.refrow td{font-style:italic;color:var(--ink-2)}
+.ext small.delta{color:var(--good);font-style:normal}
+.ext sup{color:var(--warn);font-size:10px;margin-left:1px}
+.ext-src{font-size:12.5px;color:var(--ink-2)}
+.ext-src summary{cursor:pointer;color:var(--accent)}
+.ext-src ul{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:3px}
+.ext-src a{color:var(--accent)}
+td.metric small.also{display:block;color:var(--ink-3);font-size:10.5px}
+td.v small.twin{color:var(--ink-2)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink-2);align-items:center}
+.sw{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle;margin-right:4px;border:1px solid var(--rule)}
+.notes-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.notes-list div{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;font-size:12.5px;color:var(--ink-2);border-left:3px solid var(--c)}
+.mbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ground);padding-block:8px;border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.mbar .lbl{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-right:2px}
+.mbar .grp{display:flex;flex-wrap:wrap;gap:6px}
+.mbar .sep{width:1px;align-self:stretch;background:var(--rule);margin-inline:4px}
+button.mchip{font:inherit;font-size:12.5px;display:inline-flex;align-items:center;gap:0;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:999px;padding:3px 11px 3px 9px;cursor:pointer}
+button.mchip[aria-pressed="false"]{background:transparent;color:var(--ink-3);text-decoration:line-through;border-style:dashed}
+button.mchip[aria-pressed="false"] .dot{opacity:.35}
+button.mchip:hover{border-color:var(--accent)}
+.mbar .hint{font-size:12px;color:var(--ink-3)}
+.notes-list b{color:var(--ink);font-family:var(--font-head);font-size:14px;display:block;margin-bottom:2px}
+@media (max-width:560px){ .wrap{padding-inline:16px} h1{font-size:25px} .prog-row{grid-template-columns:70px 1fr 80px} }
+@media (prefers-reduced-motion:reduce){ *{transition:none!important} }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">FullSpectrum eval suite · model runs from 2026-11-25, 2026-11-29 and 2026-12-07</span>
+    <h1>FullSpectrum Model Scorecard</h1>
+    <p class="lede" id="lede">Audio-language models on the approved FullSpectrum eval sets. Each set is scored with its own headline metric. Models are ranked per set, and the ranks are averaged within each family. Open a row to see every metric and three example answers.</p>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-main" aria-selected="true">Scorecard</button>
+    <button type="button" role="tab" id="tab-scatter" aria-selected="false">Scatter plot</button>
+    <button type="button" role="tab" id="tab-report" aria-selected="false">Model report</button>
+  </nav>
+
+  <div class="note" id="caveats"></div>
+
+  <div class="mbar" id="mbar" role="toolbar" aria-label="Models shown"></div>
+
+  <section id="progress-sec">
+    <div class="sec-head"><h2>Run progress</h2><span class="sub">Items answered per pass. Pass 1 = 100 items per set, pass 2 = the next 100, pass 3 = the rest of the full set.</span></div>
+    <div class="prog" id="prog"></div>
+  </section>
+
+  <section id="board-sec">
+    <div class="sec-head"><h2>Overall</h2><span class="sub" id="board-sub">Mean rank over sets where the model has a headline value (1 = best). Wins = sets where it ranks first, ties included.</span></div>
+    <div class="board" id="board"></div>
+  </section>
+
+  <section id="ref-sec">
+    <div class="sec-head"><h2>No-audio references</h2><span class="sub">Our own runs on all 315 sets: every item of the closed-form and numeric sets, the first 100 items of the open-ended sets. Not ranked. Normalised score (0 = naive baseline, 1 = perfect).</span></div>
+    <div class="scroll"><table class="ref" id="reftab"></table></div>
+  </section>
+
+  <section id="ext-sec">
+    <div class="sec-head"><h2>Published benchmark scores</h2><span class="sub">Numbers reported in papers, model cards and leaderboards, not run by us. Accuracy in %. Hover a value for its source.</span></div>
+    <div class="scroll"><table class="ext" id="ext"></table></div>
+    <details class="ext-src"><summary>Sources and notes</summary><div id="ext-notes"></div></details>
+  </section>
+
+  <section id="heat-sec">
+    <div class="sec-head"><h2 id="heat-title">Mean rank by family</h2><span class="sub" id="heat-sub">Click a row to filter the table below.</span></div>
+    <div class="legend" id="rank-legend"></div>
+    <div class="scroll"><table class="heat" id="heat"></table></div>
+  </section>
+
+  <section id="sets-sec">
+    <div class="sec-head"><h2>Eval sets</h2><span class="sub" id="sets-count"></span></div>
+    <div class="controls">
+      <label for="fam">Family <select id="fam"></select></label>
+      <label for="q">Search <input type="search" id="q" placeholder="dataset, task or metric"></label>
+      <button class="chip" id="only-native" aria-pressed="false" type="button">Multi-audio: joined vs separate clips</button>
+    </div>
+    <div class="scroll"><table class="sets" id="sets"></table></div>
+  </section>
+
+  <section id="scatter-sec" hidden>
+    <div class="sec-head"><h2>Compare any two numbers</h2><span class="sub">One point per shown model. Pick what goes on each axis; the model bar above chooses which models appear.</span></div>
+    <div class="controls sc-controls">
+      <label for="sc-x">X axis <select id="sc-x"></select></label>
+      <button class="chip" id="sc-refs" type="button" aria-pressed="true" title="Show the no-audio reference runs as hollow diamonds where both axes have a value for them">no-audio references</button>
+      <button class="chip" id="sc-swap" type="button" title="Swap axes">\u21c4 swap</button>
+      <label for="sc-y">Y axis <select id="sc-y"></select></label>
+    </div>
+    <div class="sc-wrap"><svg id="sc-svg" viewBox="0 0 680 460" role="img" aria-label="Scatter plot of the two selected numbers"></svg></div>
+    <p class="sub" id="sc-stats"></p>
+  </section>
+
+  <!--MODEL_REPORT-->
+
+  <section id="notes-sec">
+    <div class="sec-head"><h2>How each model was run</h2></div>
+    <div class="notes-list" id="notes"></div>
+  </section>
+</div>
+
+<script id="results-data" type="application/json">/*RESULTS_DATA*/null</script>
+<script>/*AGG_JS*/</script>
+<script>
+(function(){
+  var D = JSON.parse(document.getElementById('results-data').textContent);
+  var ALL = D.models.map(function(m, i){ return {id:m.id, label:m.label, notes:m.notes, c:'var(--m'+i+')', round: i < 5 ? 1 : i < 8 ? 2 : 3}; });
+  var byId = {}; ALL.forEach(function(m){ byId[m.id] = m; });
+  var hidden = {};
+  try { (JSON.parse(localStorage.getItem('fsd-scorecard-hidden') || '[]')).forEach(function(id){ if (byId[id]) hidden[id] = true; }); } catch(e) {}
+  var MODELS = ALL.filter(function(m){ return !hidden[m.id]; });
+  var NATIVE = ['AudioFlamingo3','AudioFlamingo-Next'];
+  var state = {fam:'', q:'', native:false, open:{}, plain:false, aud:'all', grp:'family', view:'ns'};
+  try { var s = JSON.parse(localStorage.getItem('fsd-scorecard') || '{}'); if (s.fam) state.fam = s.fam; if (s.plain) state.plain = true; if (s.aud) state.aud = s.aud; if (s.grp) state.grp = s.grp; if (s.view2) state.view = s.view2; } catch(e) {}
+  if (state.fam && state.fam.indexOf(':') < 0) state.fam = 'f:' + state.fam;   // older saved filter = a family name
+  function save(){ try { localStorage.setItem('fsd-scorecard', JSON.stringify({fam:state.fam, plain:state.plain, aud:state.aud, grp:state.grp, view2:state.view})); } catch(e) {} }
+
+  function el(tag, attrs, kids){
+    var e = document.createElement(tag);
+    if (attrs) for (var k in attrs){ if (k === 'text') e.textContent = attrs[k]; else if (k === 'cls') e.className = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function(c){ if (c != null) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function fmt(v){
+    if (v == null) return '—';
+    var a = Math.abs(v);
+    if (a >= 100) return v.toFixed(1);
+    if (a >= 10) return v.toFixed(2);
+    return v.toFixed(3);
+  }
+  function pct(v){ return v == null ? '—' : (100*v).toFixed(1) + '%'; }
+
+  // the value a set is ranked on: the headline, or for pc_* headlines optionally the plain twin (wer, cer, cpwer, ...)
+  function rv(s, r){ return r == null ? null : (state.plain && s.plain ? r.hl2 : r.hl); }
+  function bv(s){ var b = s.base; if (!b) return null; return state.plain && s.plain ? (b.v2 != null ? b.v2 : null) : b.v; }
+  // majority-class baseline (closed-answer sets only): always giving the set's most common answer
+  // "at baseline" = worse than the baseline, or better by at most 10% of the baseline's value (user 2026-12-02)
+  var TOL = 0.10;
+  function atOrBelow(v, b, hib){ var t = TOL * Math.abs(b) + 1e-12; return hib ? v <= b + t : v >= b - t; }
+  function belowMaj(s, r){ var b = s.base && s.base.maj, v = rv(s, r); if (b == null || v == null || (state.plain && s.plain)) return false; return atOrBelow(v, b, s.hib); }
+  function belowBase(s, r){ var b = bv(s), v = rv(s, r); if (b == null || v == null) return false; return atOrBelow(v, b, s.hib); }
+  function rname(s){ return state.plain && s.plain ? s.plain : s.headline; }
+  // multi-audio filter: a set counts as multi-audio when at least half its items have 2+ clips
+  function isMulti(s){ return (s.multi_frac || 0) >= 0.5; }
+  function aggSets(){ return activeSets().filter(function(s){ return !s.floor; }); }
+  function activeSets(){ return state.aud === 'all' ? D.sets : D.sets.filter(function(s){ return state.aud === 'multi' ? isMulti(s) : !isMulti(s); }); }
+  // per-set ranks over the visible main runs
+  function computeRanks(){ D.sets.forEach(function(s){
+    var vals = MODELS.map(function(m){ var r = s.res[m.id]; var v = rv(s, r); return v != null ? {m:m.id, v:v} : null; }).filter(Boolean);
+    s.rank = {};
+    vals.forEach(function(x){
+      var better = vals.filter(function(y){ return s.hib ? y.v > x.v + 1e-12 : y.v < x.v - 1e-12; }).length;
+      s.rank[x.m] = better + 1;
+    });
+    s.nRanked = vals.length;
+    s.hasNative = NATIVE.some(function(m){ return s.res[m + '|native']; });
+  }); }
+
+  // header meta + caveats
+  var meta = document.getElementById('meta');
+  [['Built', D.built], ['Passes scored', D.passes], ['Approved sets', D.n_approved], ['Sets scored', D.sets.length]]
+    .forEach(function(p){ meta.appendChild(el('span', null, [p[0] + ': ', el('b', {text: String(p[1])})])); });
+  var scoped = D.models.filter(function(m){ return m.scope; });
+  var partial = D.progress.filter(function(p){ return !scoped.some(function(m){ return m.id === p.model; }); }).map(function(p){ var m = p.passes.filter(function(x){ return x.variant === 'main'; }); return {model:p.model, done:m.reduce(function(a,x){ return a + x.done; }, 0), exp:m.reduce(function(a,x){ return a + x.expected; }, 0)}; }).filter(function(p){ return p.done < p.exp; });
+  document.getElementById('lede').textContent = (['Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'][ALL.length - 8] || String(ALL.length)) + ' audio-language models on the approved FullSpectrum eval sets: five from the first round (2026-11-25), three added on 2026-11-29' + (ALL.length > 8 ? ' and ' + (['one', 'two', 'three', 'four'][ALL.length - 9] || String(ALL.length - 8)) + ' in round 3 (2026-12-07)' : '') + '. Each set is scored with its own headline metric. Models are ranked per set, and the ranks are averaged within each family. Open a row to see every metric and three example answers.';
+  var cav = document.getElementById('caveats');
+  cav.appendChild(el('b', {text:'Read with care'}));
+  var ul = el('ul');
+  var lines = [
+    D.common ? ('Every model is scored on the same items: the ' + D.n_common + ' items all of them have answered so far. Sets fill in as the runs progress.') : (partial.length ? ('Still running: ' + partial.map(function(p){ return byId[p.model].label + ' (' + p.done.toLocaleString() + ' of ' + p.exp.toLocaleString() + ' items)'; }).join(', ') + '. These models are scored on the items they have answered so far (the first 100 per set first, in a fixed order), and ranked against the other models\u2019 full-set scores, so their ranks will move as the runs finish.') : (scoped.length ? 'Every other model has answered the full eval set (every item of every approved set), so those are scored on the same items.' : 'Every model has answered the full eval set (every item of every approved set), so all are scored on the same items.')),
+    scoped.length ? ('Scored on part of the set by design: ' + scoped.map(function(m){ return m.label + ' \u2014 ' + m.scope; }).join('; ') + '. Its ranks compare those items with the other models\u2019 full-set scores.') : null,
+    'Only sets you verified on the atlas Evaluation tab at their current build are scored (' + D.n_approved + '). ' + D.n_stale + ' verified sets changed after verification and wait for a fresh look; unreviewed sets come later.',
+    D.model_metrics ? 'Model-based headlines are computed: COMET-22 for translation, G-Eval (local Qwen3.5-27B judge, 1-5) for summaries, FENSE for captions.' : 'Model-based headlines (COMET-22 for translation, G-Eval for summaries) show — until those metrics are computed; their rule-based secondaries are in each row’s detail.',
+    'Decoding follows each model card: greedy for every model except MOSS-Audio, which samples (temperature 1.0, top-k 50, seeded per item). Questions are sent verbatim. Covo-Audio gets the system prompt \u201cYou are a helpful assistant.\u201d (smoke-tested against its card prompt); the others get no extra system prompt.'
+  ];
+  lines.push('ASR sets scored with punctuation- and case-sensitive error rates (pc_wer, pc_cer, pc_cpwer, pc_sa_wer, pc_sa_cer, pc_mer; ' + D.sets.filter(function(s){ return s.plain; }).length + ' sets) also show the plain rate on lowercased, punctuation-free text (wer, cer, ...) under each value. The switch in the model bar picks which one the ranks use.');
+  lines.push('The Naive column is a no-audio answer scored with the set\u2019s own metric: an empty transcript for error rates (WER 1.0), a uniform random choice among each question\u2019s allowed answers for accuracy, the set\u2019s median for regression error, another item\u2019s reference for captions, translations and ratings. Hover it for the exact rule; \u201cmajority\u201d is what always giving the set\u2019s most common answer scores. A red \u201c\u2264 naive\u201d marks a model that is worse than the baseline or within 10% of its value (e.g. accuracy \u2264 0.55 against a 0.50 baseline, WER \u2265 0.90 against 1.0); the leaderboard counts use the same rule for the naive and majority baselines. Baselines are not ranked.');
+  (D.notes_extra || []).forEach(function(t){ lines.push(t); });
+  lines.forEach(function(t){ if (t) ul.appendChild(el('li', {text:t})); });
+  cav.appendChild(ul);
+
+  // progress
+  var prog = document.getElementById('prog');
+  function drawProg(){ prog.textContent = '';
+  D.progress.forEach(function(p){
+    if (hidden[p.model]) return;
+    var m = byId[p.model]; var card = el('div', {cls:'prog-card'});
+    card.appendChild(el('h3', null, [el('span', {cls:'dot', style:'background:'+m.c}), m.label]));
+    p.passes.forEach(function(x){
+      var f = Math.min(1, x.done / x.expected);
+      var row = el('div', {cls:'prog-row'}, [
+        el('span', {text:(x.pass_no === 3 ? 'full set' : 'pass ' + x.pass_no) + (x.variant === 'native' ? ' · separate' : '')}),
+        el('div', {cls:'bar', role:'img', 'aria-label': Math.round(100*f) + '% done'}, [el('i', {style:'width:' + (100*f).toFixed(1) + '%;background:' + m.c})]),
+        el('span', {cls:'num', text: x.done.toLocaleString() + ' / ' + x.expected.toLocaleString()})
+      ]);
+      card.appendChild(row);
+      if (x.errors) card.appendChild(el('span', {cls:'sub', text: x.errors + ' items errored (retried on restart)'}));
+    });
+    prog.appendChild(card);
+  }); }
+
+  // leaderboard
+  function summary(sets){
+    return MODELS.map(function(m){
+      var rs = sets.filter(function(s){ return s.rank[m.id] != null && s.nRanked > 1; });
+      var mean = rs.length ? rs.reduce(function(a, s){ return a + s.rank[m.id]; }, 0) / rs.length : null;
+      var wins = rs.filter(function(s){ return s.rank[m.id] === 1; }).length;
+      var fr = sets.map(function(s){ return s.res[m.id] && s.res[m.id].fail; }).filter(function(v){ return v != null; });
+      var nb = sets.filter(function(s){ return s.res[m.id] && rv(s, s.res[m.id]) != null && bv(s) != null; });
+      var below = nb.filter(function(s){ return belowBase(s, s.res[m.id]); }).length;
+      var nm = sets.filter(function(s){ return s.res[m.id] && rv(s, s.res[m.id]) != null && s.base && s.base.maj != null; });
+      var belowM = nm.filter(function(s){ return belowMaj(s, s.res[m.id]); }).length;
+      return {m:m, mean:mean, n:rs.length, wins:wins, below:below, nb:nb.length, belowM:belowM, nm:nm.length, fail: fr.length ? fr.reduce(function(a,b){return a+b;},0)/fr.length : null};
+    });
+  }
+  var board = document.getElementById('board');
+  function drawBoard(){ board.textContent = '';
+  var bv_ = viewVals(aggSets()), hibv = viewDef().higherIsBetter;
+  document.getElementById('board-sub').textContent = viewDef().name + ': ' + viewDef().desc + (viewDef().id === 'rank' ? ' Wins = sets where it ranks first, ties included.' : '');
+  summary(aggSets()).sort(function(a, b){ var x = bv_[a.m.id], y = bv_[b.m.id]; return (x == null) - (y == null) || (hibv ? y - x : x - y); }).forEach(function(r, i){
+    var c = el('div', {cls:'card', style:'--c:' + r.m.c + ';cursor:pointer', title:'Open the model report for ' + r.m.label});
+    c.addEventListener('click', function(){ showView('report', r.m.id); });
+    c.appendChild(el('div', {cls:'name'}, [el('span', null, [el('span', {cls:'dot', style:'background:'+r.m.c}), r.m.label]), el('span', {cls:'pos', text:'#' + (i+1)})]));
+    c.appendChild(el('div', null, [el('span', {cls:'big', text: fmtView(bv_[r.m.id])}), el('span', {cls:'sub', text:' ' + viewDef().name.toLowerCase()})]));
+    if (viewDef().id !== 'rank') c.appendChild(el('div', {cls:'sub', text:'Mean rank ' + (r.mean == null ? '\u2014' : r.mean.toFixed(2))}));
+    c.appendChild(el('div', {cls:'kv'}, [
+      el('span', {text:'Sets ranked'}), el('span', {cls:'num', text:String(r.n)}),
+      el('span', {text:'Wins'}), el('span', {cls:'num', text:String(r.wins)}),
+      el('span', {text:'Mean failure rate'}), el('span', {cls:'num', text:pct(r.fail)}),
+      el('span', {text:'At or below naive baseline', title:'Sets where this model is worse than the naive baseline or within 10% of it (see the Naive column)'}), el('span', {cls:'num', text: r.below + ' / ' + r.nb}),
+      el('span', {text:'At or below majority baseline', title:'Closed-answer sets where this model is worse than, or within 10% of, always giving the set\u2019s most common answer (the \u201cmajority\u201d value under the Naive column)'}), el('span', {cls:'num', text: r.belowM + ' / ' + r.nm})
+    ]));
+    board.appendChild(c);
+  }); }
+
+  // no-audio reference runs (text-only Gemma, 30 s silence): NS over the shown sets they cover, and the audio contribution
+  var REFORDER = ['gemma_text', 'qwen_silent', 'kimi_silent'];
+  var REFSHORT = {gemma_text:'Text only (Gemma-3-12B)', qwen_silent:'Silent audio (Qwen2.5-Omni)', kimi_silent:'Silent audio (Kimi-Audio)'};
+  var PUBREF = {gemma_text:'Gemma-3-12B-it (text-only)', qwen_silent:'Qwen2.5-Omni-7B (silent audio)', kimi_silent:'Kimi-Audio (silent audio)'};
+  function refIds(){ return REFORDER.filter(function(r){ return D.refs && D.refs[r]; }); }
+  function refNS(rid, sets){ var R = D.refs[rid], a = 0, n = 0; sets.forEach(function(s){ var x = R.sets[s.key]; if (!x || x.hl == null) return; var v = nsOf(s, x.hl); if (v == null) return; a += v; n++; }); return n ? a / n : null; }
+  function refAbove(rid, sets){ var R = D.refs[rid], a = 0, n = 0; sets.forEach(function(s){ var x = R.sets[s.key]; if (!x || x.hl == null || !s.base || s.base.v == null) return; n++; if (!atOrBelow(x.hl, s.base.v, s.hib)) a++; }); return n ? a / n : null; }
+  function refCovered(sets){ var g = D.refs && D.refs.gemma_text; return g ? sets.filter(function(s){ return g.sets[s.key]; }) : []; }
+  function nsOf(s, v){ if (v == null || !FSAgg.normScore) return null; var tmp = {key:s.key, headline:s.headline, hib:s.hib, base:s.base, plain:null, res:{x:{hl:v}}}; return FSAgg.normScore(tmp, 'x', {}); }
+  function drawRefs(){
+    var t = document.getElementById('reftab'); if (!t) return; t.textContent = '';
+    var R = D.refs || {}, ids = Object.keys(R);
+    if (!ids.length){ document.getElementById('ref-sec').hidden = true; return; }
+    t.appendChild(el('thead', null, [el('tr', null, [el('th', {text:'Run'}), el('th', {style:'text-align:right', text:'Sets'}), el('th', {style:'text-align:right', text:'NS without audio'}), el('th', {style:'text-align:right', text:'NS with audio (same items)'}), el('th', {style:'text-align:right', text:'Audio contribution'}), el('th', {style:'text-align:right', text:'Sets at or below naive'})])]));
+    var tb = el('tbody');
+    ids.forEach(function(rid){
+      var r = R[rid], a = 0, b = 0, na = 0, nb = 0, below = 0, n = 0;
+      aggSets().forEach(function(s){ var x = r.sets[s.key]; if (!x || x.hl == null) return; var v = nsOf(s, x.hl); if (v == null) return;
+        n++; a += v; na++; if (s.base && s.base.v != null && atOrBelow(x.hl, s.base.v, s.hib)) below++;
+        if (x.normal != null){ var w = nsOf(s, x.normal); if (w != null){ b += w; nb++; } } });
+      var mA = na ? a / na : null, mB = nb ? b / nb : null;
+      tb.appendChild(el('tr', null, [el('td', {text:r.label}), el('td', {cls:'v', text:String(n)}), el('td', {cls:'v', style:hmStyle(mA), text: mA == null ? '\u2014' : mA.toFixed(3)}),
+        el('td', {cls:'v', text: mB == null ? '\u2014' : mB.toFixed(3)}), el('td', {cls:'v', text: (mA != null && mB != null) ? ((mB - mA >= 0 ? '+' : '') + (mB - mA).toFixed(3)) : '\u2014'}), el('td', {cls:'v', text: below + ' / ' + n})]));
+    });
+    t.appendChild(tb);
+  }
+
+  // published benchmarks
+  var EXT = D.external || {};
+  var BENCH = ['MMAU', 'MMAU-Pro', 'MMSU', 'MMAR', 'MuChoMusic'];
+  function drawExt(){
+    var t = document.getElementById('ext'); t.textContent = '';
+    var hr = el('tr', null, [el('th', {text:'Model'})]);
+    BENCH.forEach(function(b){ hr.appendChild(el('th', {style:'text-align:right', text:b})); });
+    hr.appendChild(el('th', {style:'text-align:right', text:'Our ' + viewDef().name.toLowerCase()}));
+    t.appendChild(el('thead', null, [hr]));
+    var ours = viewVals(aggSets()), oursS = viewScale(MODELS.map(function(m){ return ours[m.id]; }));
+    // rank colours per column over the shown models, only among values from the same split/version (c.group)
+    var rk = {};
+    BENCH.forEach(function(b){
+      var vals = MODELS.map(function(m){ var c = (EXT[m.id] || {})[b]; return c && c.value != null ? {m:m.id, v:c.value, g:c.group || ''} : null; }).filter(Boolean);
+      rk[b] = {};
+      vals.forEach(function(x){
+        var same = vals.filter(function(y){ return y.g === x.g; });
+        rk[b][x.m] = {r: 1 + same.filter(function(y){ return y.v > x.v + 1e-9; }).length, n: same.length};
+      });
+    });
+    var tb = el('tbody');
+    MODELS.forEach(function(m){
+      var tr = el('tr', null, [el('td', null, [el('span', {cls:'dot', style:'background:' + m.c}), m.label])]);
+      BENCH.forEach(function(b){
+        var c = (EXT[m.id] || {})[b];
+        if (!c || c.value == null){ tr.appendChild(el('td', {cls:'v muted', text:'—', title: c && c.note ? c.note : 'no published number found'})); return; }
+        var r = rk[b][m.id], cls = 'v';
+        var grpVals = MODELS.map(function(x){ var cc = (EXT[x.id] || {})[b]; return cc && cc.value != null && (cc.group || '') === (c.group || '') ? cc.value : null; }).filter(function(x){ return x != null; });
+        var glo = Math.min.apply(null, grpVals), ghi = Math.max.apply(null, grpVals);
+        var td = el('td', {cls:cls, style: r.n > 1 && ghi > glo ? hmStyle((c.value - glo) / (ghi - glo)) : '', title: (c.source_label || '') + (c.split ? ' · ' + c.split : '') + (c.version ? ' ' + c.version : '') + (c.note ? ' · ' + c.note : '')},
+                    [c.value.toFixed(1), c.source_kind && c.source_kind !== 'self' ? el('sup', {text:'†'}) : null]);
+        if (c.tag) td.appendChild(el('small', {text: c.tag}));
+        tr.appendChild(td);
+      });
+      tr.appendChild(el('td', {cls:'v ours', style: hmStyle(oursS(ours[m.id])), text: fmtView(ours[m.id])}));
+      tb.appendChild(tr);
+    });
+    // published no-audio references (not ranked): text-only LLM and silent-audio runs
+    var REF = D.external_ref || {};
+    var refKeys = Object.keys(REF);
+    if (refKeys.length){
+      tb.appendChild(el('tr', {cls:'refhead'}, [el('td', {colspan:String(BENCH.length + 2), text:'Published no-audio references (not ranked): text only, or the audio replaced by 30 s of silence. \u0394 = our normal-audio value \u2212 the silent value (the audio\u2019s contribution).'})]));
+      refKeys.forEach(function(rk_){
+        var row = REF[rk_];
+        var tr = el('tr', {cls:'refrow'}, [el('td', {text: rk_})]);
+        BENCH.forEach(function(b){
+          var c = row[b];
+          if (!c || c.value == null){ tr.appendChild(el('td', {cls:'v muted', text:'\u2014', title: c && c.note ? c.note : ''})); return; }
+          var td = el('td', {cls:'v', title: (c.source_label || '') + (c.note ? ' \u00b7 ' + c.note : '')}, [c.value.toFixed(1)]);
+          if (c.tag) td.appendChild(el('small', {text:c.tag}));
+          var mr = c.model_ref && EXT[c.model_ref] && EXT[c.model_ref][b];
+          if (c.setting === 'silent_audio' && mr && mr.value != null && (mr.group || '') === (c.group || ''))
+            td.appendChild(el('small', {cls:'delta', text:'\u0394 ' + (mr.value - c.value >= 0 ? '+' : '') + (mr.value - c.value).toFixed(1)}));
+          tr.appendChild(td);
+        });
+        var ourRid = null; Object.keys(PUBREF).forEach(function(k){ if (PUBREF[k] === rk_) ourRid = k; });
+        var ourNS = ourRid && D.refs && D.refs[ourRid] ? refNS(ourRid, aggSets()) : null;
+        tr.appendChild(el('td', {cls:'v ours', style: hmStyle(ourNS), title:'Our own run of this no-audio setting (all sets; open-ended sets first 100 items): mean normalised score'},
+          [ourNS == null ? '\u2014' : ourNS.toFixed(3), ourNS == null ? null : el('small', {text:'our NS (no audio)'})]));
+        tb.appendChild(tr);
+      });
+    }
+    t.appendChild(tb);
+    var nb = document.getElementById('ext-notes'); nb.textContent = '';
+    nb.appendChild(el('p', {text:'† = reported by a third party (benchmark leaderboard or another paper), not by the model\u2019s authors. MMAU numbers differ between test-mini and test and between the v05.15.24 and v05.15.25 releases, so compare within the same split/version. Colours shade each value from the lowest (neutral) to the highest (green) within its column, only among values measured on the same split/version (the grey label under each value); a value with no same-version peer is left uncoloured. Qwen2.5-Omni\u2019s MMAU is the v05.15.25 test-mini leaderboard value (its model card reports 65.6 on the original release). MMSU here is the 5,000-item MMSU benchmark, not VoiceBench\u2019s spoken-MMLU subset of the same name.'}));
+    var ul = el('ul');
+    MODELS.forEach(function(m){
+      BENCH.forEach(function(b){
+        var c = (EXT[m.id] || {})[b]; if (!c || (c.value == null && !c.note)) return;
+        var li = el('li', null, [el('b', {text: m.label + ' · ' + b + ': '}), c.value == null ? '— ' : c.value.toFixed(1) + ' ']);
+        if (c.source) li.appendChild(el('a', {href:c.source, target:'_blank', rel:'noopener', text: c.source_label || c.source}));
+        else if (c.source_label) li.appendChild(document.createTextNode(c.source_label));
+        if (c.note) li.appendChild(document.createTextNode(' — ' + c.note));
+        (c.alts || []).forEach(function(x){ li.appendChild(document.createTextNode(' · also ' + x.value + (x.split ? ' (' + x.split + ')' : ''))); });
+        ul.appendChild(li);
+      });
+    });
+    nb.appendChild(ul);
+  }
+  if (!Object.keys(EXT).length) document.getElementById('ext-sec').hidden = true;
+
+  // heatmap
+  var fams = Array.from(new Set(D.sets.map(function(s){ return s.family; }))).sort();
+  // grouping: task family, or audio domain then processing level (a set can sit in several rows; user 2026-12-02)
+  var DOMS = [['speech', 'Speech'], ['environmental', 'Environmental sounds'], ['music', 'Music']];
+  var LVS = [['low', 'Low (perceptual)'], ['mid', 'Mid (recognition)'], ['high', 'High (reasoning)']];
+  function has(a, x){ return (a || []).indexOf(x) >= 0; }
+  var SUBS = {speech:[['linguistic','Linguistic content'],['paralinguistic','Paralinguistic'],['speaker','Speaker'],['conversation','Conversation'],['signal','Signal & quality'],['in-mixture','In a mixture']],
+              environmental:[['sound-events','Sound events'],['vocalisations','Vocalisations'],['acoustic-environment','Acoustic environment'],['spatial','Spatial'],['signal','Signal & psychoacoustics']],
+              music:[['theory','Theory'],['instrumentation','Instrumentation'],['style-mood','Style & mood'],['singing','Singing'],['signal','Signal & quality'],['in-mixture','In a mixture']]};
+  function lvOf(s, sub){ return (s.lvsub && s.lvsub[sub]) || s.lv || []; }
+  function rowDefs(){
+    if (state.grp === 'domsub'){
+      var o2 = [];
+      DOMS.forEach(function(d){
+        o2.push({key:'d:' + d[0], name:d[1], top:true, test:function(s){ return has(s.dom, d[0]); }});
+        SUBS[d[0]].forEach(function(sb){
+          var id = d[0] + '/' + sb[0];
+          o2.push({key:'s:' + id, name:d[1] + ' \u00b7 ' + sb[1], short:sb[1], sub:true, test:function(s){ return has(s.sub, id); }});
+          LVS.forEach(function(l){ o2.push({key:'sl:' + id + ':' + l[0], name:d[1] + ' \u00b7 ' + sb[1] + ' \u00b7 ' + l[1], short:l[1], subsub:true, test:function(s){ return has(s.sub, id) && has(lvOf(s, id), l[0]); }}); });
+        });
+      });
+      LVS.forEach(function(l){ o2.push({key:'l:' + l[0], name:'All domains \u00b7 ' + l[1], short:'All domains \u00b7 ' + l[1], lvl:true, test:function(s){ return has(s.lv, l[0]); }}); });
+      return o2;
+    }
+    if (state.grp !== 'domlev') return fams.map(function(f){ return {key:'f:' + f, name:f, test:function(s){ return s.family === f; }}; });
+    var out = [];
+    DOMS.forEach(function(d){
+      out.push({key:'d:' + d[0], name:d[1], top:true, test:function(s){ return has(s.dom, d[0]); }});
+      LVS.forEach(function(l){ out.push({key:'dl:' + d[0] + ':' + l[0], name:d[1] + ' \u00b7 ' + l[1], short:l[1], sub:true, test:function(s){ return has(s.dom, d[0]) && has(s.lv, l[0]); }}); });
+    });
+    LVS.forEach(function(l){ out.push({key:'l:' + l[0], name:'All domains \u00b7 ' + l[1], short:'All domains \u00b7 ' + l[1], lvl:true, test:function(s){ return has(s.lv, l[0]); }}); });
+    return out;
+  }
+  function rowByKey(k){ var r = null; rowDefs().forEach(function(x){ if (x.key === k) r = x; }); return r; }
+  // performance view: mean rank (as before) or one of the alternative aggregates in FSAgg
+  function viewDef(){ var v = null; (FSAgg.VIEWS || []).forEach(function(x){ if (x.id === state.view) v = x; }); return v || {id:'rank', name:'Mean rank', higherIsBetter:false, format:'num2', desc:'Average place among the shown models per set (1 = best).'}; }
+  function viewVals(sets){
+    var o = {};
+    if (viewDef().id === 'rank'){ summary(sets).forEach(function(r){ o[r.m.id] = r.mean; }); return o; }
+    var res = viewDef().fn(sets, MODELS.map(function(m){ return m.id; }), {plain: state.plain});
+    MODELS.forEach(function(m){ var x = res.overall[m.id]; o[m.id] = x ? x.value : null; });
+    return o;
+  }
+  function fmtView(v){ if (v == null || isNaN(v)) return '\u2014'; return viewDef().format === 'pct' ? (100 * v).toFixed(1) + '%' : v.toFixed(2); }
+  function placeOf(o){ var hib = viewDef().higherIsBetter, r = {};
+    MODELS.forEach(function(m){ var v = o[m.id]; if (v == null || isNaN(v)) return;
+      r[m.id] = 1 + MODELS.filter(function(x){ var w = o[x.id]; return w != null && !isNaN(w) && (hib ? w > v + 1e-12 : w < v - 1e-12); }).length; });
+    return r; }
+  // heatmap colouring by value (user 2026-12-02: "heatmap-style instead of ranking"): t in [-1, 1] -> red .. neutral .. green
+  function hmStyle(t){ if (t == null || isNaN(t)) return ''; t = Math.max(-1, Math.min(1, t)); var p = Math.round(Math.abs(t) * 55);
+    return p < 2 ? '' : 'background:color-mix(in srgb, var(' + (t < 0 ? '--hm-neg' : '--hm-pos') + ') ' + p + '%, var(--panel))'; }
+  // t for one value of the current view, scaled over all values shown in that table (vals = array of numbers)
+  function viewScale(vals){
+    var xs = vals.filter(function(x){ return x != null && !isNaN(x); });
+    var lo = Math.min.apply(null, xs), hi = Math.max.apply(null, xs), id = viewDef().id;
+    if (id === 'ns' || id === 'z'){ var mp = Math.max(1e-9, hi), mn = Math.max(1e-9, -lo); return function(v){ return v == null ? null : v >= 0 ? v / mp : v / mn; }; }
+    var sp = Math.max(1e-9, hi - lo), hib = viewDef().higherIsBetter;
+    return function(v){ return v == null ? null : (hib ? (v - lo) : (hi - v)) / sp; };   // sequential: worst neutral, best full green
+  }
+  var leg = document.getElementById('rank-legend');
+  function drawLegend(){
+    leg.textContent = '';
+    var id = viewDef().id;
+    leg.appendChild(el('span', {text:'Cell colour by value:'}));
+    if (id === 'ns' || id === 'z') leg.appendChild(el('span', null, [el('span', {cls:'sw grad'}), ' below naive baseline \u2190 0 \u2192 above (scaled to the largest value shown)']));
+    else leg.appendChild(el('span', null, [el('span', {cls:'sw grad', style:'background:linear-gradient(90deg, var(--panel), color-mix(in srgb, var(--hm-pos) 55%, var(--panel)))'}), ' worst \u2192 best shown']));
+    leg.appendChild(el('span', {cls:'muted', text:'\u00b7 eval-set cells: normalised score (0 = naive baseline, 1 = perfect)'}));
+  }
+  // ranks 1..N map onto the five colour steps
+  function bin(v){ var n = Math.max(2, MODELS.length); return Math.max(1, Math.min(5, 1 + Math.round((v - 1) / (n - 1) * 4))); }
+  function rkClass(v){ return v == null ? '' : 'rk' + bin(v); }
+  function drawHeat(){
+    var t = document.getElementById('heat'); t.textContent = '';
+    document.getElementById('heat-title').textContent = viewDef().name + (state.grp === 'domlev' ? ' by audio domain and level' : state.grp === 'domsub' ? ' by audio domain, subdomain and level' : ' by family');
+    document.getElementById('heat-sub').textContent = state.grp === 'family' ? 'Click a row to filter the table below.' :
+      'A set tagged with several domains, subdomains or levels counts in every one of them, so rows overlap and their set counts add up to more than the total. Click a row to filter the table below.';
+    var hr = el('tr', null, [el('th', {text: state.grp === 'domlev' ? 'Domain \u00b7 level' : state.grp === 'domsub' ? 'Domain \u00b7 subdomain \u00b7 level' : 'Family'}), el('th', {text:'Sets'})]);
+    MODELS.forEach(function(m){ hr.appendChild(el('th', {style:'text-align:right'}, [el('span', {cls:'dot', style:'background:'+m.c}), m.label])); });
+    t.appendChild(el('thead', null, [hr]));
+    var tb = el('tbody');
+    var allCells = [];
+    rowDefs().forEach(function(row){ var ss0 = aggSets().filter(row.test); if (!ss0.length) return; var o0 = viewVals(ss0); MODELS.forEach(function(m){ allCells.push(o0[m.id]); }); });
+    var heatScale = viewScale(allCells);
+    drawLegend();
+    rowDefs().forEach(function(row){
+      var f = row.key;
+      var ss = aggSets().filter(row.test);
+      if (!ss.length) return;
+      var vv = viewVals(ss), sc = heatScale;
+      var tr = el('tr', {cls:'fam' + (state.fam === f ? ' on' : '') + (row.top ? ' top' : '') + (row.sub ? ' subrow' : '') + (row.subsub ? ' subsubrow' : '') + (row.lvl ? ' lvlrow' : ''), tabindex:'0', role:'button', 'aria-label':'Filter table to ' + row.name});
+      tr.appendChild(el('td', {text: (row.sub || row.subsub || row.lvl) ? row.short : row.name}));
+      tr.appendChild(el('td', {cls:'v', text:String(ss.length)}));
+      MODELS.forEach(function(m){ tr.appendChild(el('td', {cls:'v', style: hmStyle(sc(vv[m.id])), text: fmtView(vv[m.id])})); });
+      function pick(){ state.fam = state.fam === f ? '' : f; document.getElementById('fam').value = state.fam; save(); drawHeat(); drawSets(); }
+      tr.addEventListener('click', pick);
+      tr.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); pick(); } });
+      tb.appendChild(tr);
+    });
+    var allv = viewVals(aggSets());
+    var tot = el('tr', null, [el('td', null, [el('b', {text: state.aud === 'all' ? 'All sets' : state.aud === 'multi' ? 'All multi-audio sets' : 'All single-audio sets'})]), el('td', {cls:'v', text:String(aggSets().length)})]);
+    MODELS.forEach(function(m){ tot.appendChild(el('td', {cls:'v', style: hmStyle(heatScale(allv[m.id]))}, [el('b', {text: fmtView(allv[m.id])})])); });
+    tb.appendChild(tot);
+    t.appendChild(tb);
+  }
+
+  // sets table
+  var famSel = document.getElementById('fam');
+  function drawFamSel(){
+    famSel.textContent = '';
+    famSel.appendChild(el('option', {value:'', text: state.grp === 'family' ? 'All families' : 'All domains and levels'}));
+    rowDefs().forEach(function(r){ famSel.appendChild(el('option', {value:r.key, text:r.name})); });
+    if (state.fam && !rowByKey(state.fam)) state.fam = '';
+    famSel.value = state.fam;
+  }
+  drawFamSel();
+  famSel.addEventListener('change', function(){ state.fam = famSel.value; save(); drawHeat(); drawSets(); });
+  var q = document.getElementById('q');
+  q.addEventListener('input', function(){ state.q = q.value.trim().toLowerCase(); drawSets(); });
+  var nb = document.getElementById('only-native');
+  nb.addEventListener('click', function(){ state.native = !state.native; nb.setAttribute('aria-pressed', String(state.native)); drawSets(); });
+
+  function cols(){
+    if (!state.native) return MODELS.map(function(m){ return {key:m.id, m:m, label:m.label}; });
+    var c = [];
+    NATIVE.forEach(function(id){ if (hidden[id]) return; var m = byId[id]; c.push({key:id, m:m, label:m.label + ' joined'}); c.push({key:id + '|native', m:m, label:m.label + ' separate'}); });
+    return c;
+  }
+  function detail(s, ncol){
+    var box = el('div', {cls:'detail-grid'});
+    var keys = Array.from(new Set([].concat.apply([], Object.keys(s.res).map(function(k){ return Object.keys(s.res[k].metrics); })))).sort();
+    var runs = Object.keys(s.res).filter(function(r){ return !hidden[r.split('|')[0]]; }).sort(function(a, b){
+      var ia = MODELS.findIndex(function(m){ return a.indexOf(m.id) === 0; }), ib = MODELS.findIndex(function(m){ return b.indexOf(m.id) === 0; });
+      return ia - ib || a.length - b.length; });
+    var mt = el('table');
+    var hr = el('tr', null, [el('th', {text:'Metric'})]);
+    runs.forEach(function(r){ var id = r.split('|')[0]; hr.appendChild(el('th', {style:'text-align:right'}, [el('span', {cls:'dot', style:'background:' + byId[id].c}), byId[id].label + (r.indexOf('|native') > 0 ? ' separate' : '')])); });
+    mt.appendChild(el('thead', null, [hr]));
+    var tb = el('tbody');
+    var nrow = el('tr', null, [el('td', {cls:'metric', text:'items · failure rate'})]);
+    runs.forEach(function(r){ nrow.appendChild(el('td', {cls:'v', text: s.res[r].n + ' · ' + pct(s.res[r].fail)})); });
+    tb.appendChild(nrow);
+    keys.forEach(function(k){
+      var tr = el('tr', null, [el('td', {cls:'metric', text: k + (k === s.headline ? '  (headline)' : k === s.plain ? '  (plain twin)' : '')})]);
+      runs.forEach(function(r){ var v = s.res[r].metrics[k]; tr.appendChild(el('td', {cls:'v', text: fmt(v == null ? null : v)})); });
+      tb.appendChild(tr);
+    });
+    mt.appendChild(tb);
+    box.appendChild(el('div', {cls:'scroll'}, [mt]));
+    var rl = [];
+    Object.keys(D.refs || {}).forEach(function(rid){ var R = D.refs[rid], x = R.sets[s.key]; if (!x || x.hl == null) return;
+      rl.push(R.label + ' ' + fmt(x.hl) + (x.normal != null ? ' (with audio ' + fmt(x.normal) + ' on the same ' + x.n + ' items)' : ' (' + x.n + ' items)')); });
+    if (rl.length) box.appendChild(el('p', {cls:'base-note'}, [el('b', {text:'No-audio references: '}), rl.join(' \u00b7 ')]));
+    if (s.base) box.appendChild(el('p', {cls:'base-note'}, [el('b', {text:'Naive baseline: '}),
+      (s.base.v == null ? '— ' : s.headline + ' ' + fmt(s.base.v) + (s.base.v2 != null ? ' (' + s.plain + ' ' + fmt(s.base.v2) + ')' : '') + ' — '),
+      s.base.desc || '', s.base.maj != null ? '. Always answering the set\u2019s most common answer would score ' + fmt(s.base.maj) + '.' : '']));
+    (s.examples || []).forEach(function(x, i){
+      var ex = el('div', {cls:'ex'});
+      ex.appendChild(el('span', {cls:'lbl', text:'Example ' + (i+1) + ' · ' + x.id + ' · ' + x.n_audio + ' clip' + (x.n_audio > 1 ? 's' : '') + ', ' + x.sec + ' s'}));
+      ex.appendChild(el('pre', {text: x.q}));
+      ex.appendChild(el('span', {cls:'lbl', text:'Gold'}));
+      ex.appendChild(el('pre', {text: x.gold}));
+      var outs = el('div', {cls:'outs'});
+      MODELS.forEach(function(m){
+        var o = x.out[m.id]; if (!o) return;
+        var st = o.st || 'scored';
+        outs.appendChild(el('div', {cls:'out', style:'--c:' + m.c}, [
+          el('span', {cls:'lbl'}, [m.label + ' ', el('span', {cls:'st ' + st, text: st})]),
+          el('pre', {text: o.p == null ? '(no output)' : o.p}),
+          o.d ? el('span', {cls:'sub', text:o.d}) : null
+        ]));
+      });
+      refIds().forEach(function(rid){
+        var o = x.ref_out && x.ref_out[rid]; if (!o) return;
+        var st = o.st || 'scored';
+        outs.appendChild(el('div', {cls:'out refout', style:'--c:var(--ink-3)'}, [
+          el('span', {cls:'lbl'}, [REFSHORT[rid] + ' ', el('span', {cls:'st ' + st, text: st})]),
+          el('pre', {text: o.p == null ? '(no output)' : o.p}),
+          o.d ? el('span', {cls:'sub', text:o.d}) : null
+        ]));
+      });
+      ex.appendChild(outs);
+      box.appendChild(ex);
+    });
+    if (!(s.examples || []).length) box.appendChild(el('p', {cls:'muted', text:'No answered items yet.'}));
+    return el('tr', {cls:'detail'}, [el('td', {colspan:String(ncol)}, [box])]);
+  }
+  function drawSets(){
+    var t = document.getElementById('sets'); t.textContent = '';
+    var C = cols();
+    var hr = el('tr', null, [el('th', {text:'Eval set'}), el('th', {text:'Headline'}), el('th', {style:'text-align:right', title:'Naive baseline: a no-audio answer scored with the same metric', text:'Naive'})]);
+    C.forEach(function(c){ hr.appendChild(el('th', {style:'text-align:right'}, [el('span', {cls:'dot', style:'background:' + c.m.c}), c.label])); });
+    var RI = state.native ? [] : refIds();
+    RI.forEach(function(rid){ hr.appendChild(el('th', {cls:'refth', style:'text-align:right', title:'No-audio reference run (not ranked): ' + D.refs[rid].label}, [REFSHORT[rid]])); });
+    t.appendChild(el('thead', null, [hr]));
+    var tb = el('tbody');
+    var shown = activeSets().filter(function(s){
+      if (state.fam){ var rw = rowByKey(state.fam); if (rw && !rw.test(s)) return false; }
+      if (state.native && !s.hasNative) return false;
+      if (state.q){ var h = (s.dataset + ' ' + s.task + ' ' + s.taxonomy_task + ' ' + s.headline + ' ' + (s.plain || '')).toLowerCase(); if (h.indexOf(state.q) < 0) return false; }
+      return true;
+    });
+    shown.forEach(function(s){
+      var tr = el('tr', {cls:'row' + (s.floor ? ' floorrow' : ''), tabindex:'0', 'aria-expanded': String(!!state.open[s.key]), title: s.floor ? 'Every model scores the same here (all at the metric floor), so the set carries no signal: it is left out of ranks and all aggregate views.' : ''});
+      tr.appendChild(el('td', null, [el('div', {cls:'set-name'}, [el('span', {text:s.task}), (s.floor ? el('span', {cls:'floortag', text:'all models at floor \u00b7 not ranked'}) : null), el('span', {cls:'ds', text:s.dataset + ' · ' + s.family + (s.sub ? ' · ' + s.sub.join(', ') + ' \u00b7 ' + (s.lv || []).join('+') : s.dom ? ' · ' + s.dom.join('/') + ' \u00b7 ' + (s.lv || []).join('+') : '') + (s.multi_frac ? ' · 2+ clips in ' + Math.round(100 * s.multi_frac) + '% of items' : '')})])]));
+      var hc = el('td', {cls:'metric'}, [rname(s) + ' ', el('span', {cls:'arrow', text: s.hib ? '↑' : '↓', title: s.hib ? 'higher is better' : 'lower is better'})]);
+      if (s.plain) hc.appendChild(el('small', {cls:'also', text: 'also ' + (state.plain ? s.headline : s.plain)}));
+      tr.appendChild(hc);
+      var b = bv(s);
+      var bc = el('td', {cls:'v naive', title: s.base ? (s.base.desc || '') + (s.base.maj != null ? ' · majority class: ' + fmt(s.base.maj) : '') : 'no baseline'}, [b == null ? '—' : fmt(b)]);
+      if (s.base && s.base.maj != null) bc.appendChild(el('small', {text:'majority ' + fmt(s.base.maj)}));
+      tr.appendChild(bc);
+      var localVals = C.map(function(c){ return rv(s, s.res[c.key]); });
+      C.forEach(function(c, i){
+        var r = s.res[c.key];
+        var rk = null;
+        if (!state.native){ rk = s.rank[c.key]; }
+        else if (localVals[i] != null){ rk = 1 + localVals.filter(function(v){ return v != null && (s.hib ? v > localVals[i] + 1e-12 : v < localVals[i] - 1e-12); }).length; }
+        var nsc = r && FSAgg.normScore ? FSAgg.normScore(s, c.key, {plain: state.plain}) : null;
+        var td = el('td', {cls:'v', style: hmStyle(nsc), title: nsc == null ? '' : 'normalised score ' + nsc.toFixed(2)}, [r ? fmt(rv(s, r)) : '—']);
+        if (r && s.plain) td.appendChild(el('small', {cls:'twin', text: (state.plain ? s.headline : s.plain) + ' ' + fmt(state.plain ? r.hl : r.hl2)}));
+        if (r && !(state.native && c.key.indexOf('|') > 0) && belowBase(s, r)) td.appendChild(el('small', {cls:'below', text:'≤ naive'}));
+        if (r) td.appendChild(el('small', {text: 'fail ' + pct(r.fail) + ' · n ' + r.n}));
+        tr.appendChild(td);
+      });
+      RI.forEach(function(rid){
+        var x = D.refs[rid].sets[s.key];
+        if (!x || x.hl == null){ tr.appendChild(el('td', {cls:'v refcell muted', text:'\u2014'})); return; }
+        var nsr = nsOf(s, x.hl);
+        var td = el('td', {cls:'v refcell', style: hmStyle(nsr), title: nsr == null ? '' : 'normalised score ' + nsr.toFixed(2)}, [fmt(x.hl)]);
+        if (x.normal != null) td.appendChild(el('small', {text:'with audio ' + fmt(x.normal)}));
+        td.appendChild(el('small', {text:'fail ' + pct(x.fail) + ' \u00b7 n ' + x.n}));
+        tr.appendChild(td);
+      });
+      function toggle(){ state.open[s.key] = !state.open[s.key]; drawSets(); }
+      tr.addEventListener('click', toggle);
+      tr.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(); } });
+      tb.appendChild(tr);
+      if (state.open[s.key]) tb.appendChild(detail(s, C.length + 3 + RI.length));
+    });
+    t.appendChild(tb);
+    document.getElementById('sets-count').textContent = shown.length + ' of ' + D.sets.length + ' sets' + (state.aud === 'all' ? '' : state.aud === 'multi' ? ' (multi-audio only)' : ' (single-audio only)') + (state.native ? ' with multi-audio items' : '') + '. Click a row for metrics and examples.';
+  }
+
+  // notes
+  var notes = document.getElementById('notes');
+  function drawNotes(){ notes.textContent = '';
+  MODELS.forEach(function(m){ notes.appendChild(el('div', {style:'--c:' + m.c}, [el('b', {text:m.label}), m.notes])); }); }
+
+  // scatter view: any two per-model numbers
+  var SC = {x:'rank:all', y:'ext:MMAU', refs:true};
+  try { var sc0 = JSON.parse(localStorage.getItem('fsd-scatter') || '{}'); if (sc0.x) SC.x = sc0.x; if (sc0.y) SC.y = sc0.y; } catch(e) {}
+  function metricDefs(){
+    var defs = [], fams = Array.from(new Set(D.sets.map(function(s){ return s.family; }))).sort();
+    var DS = D.sets.filter(function(s){ return !s.floor; });
+    function ranks(sets){ var o = {}; summary(sets).forEach(function(r){ o[r.m.id] = r; }); return o; }
+    defs.push({g:'Our ranking', id:'rank:all', name:'Our mean rank (all sets)', low:true, f:function(){ var o = ranks(DS); return function(m){ return o[m] && o[m].mean; }; }});
+    defs.push({g:'Our ranking', id:'rank:multi', name:'Our mean rank (multi-audio sets)', low:true, f:function(){ var o = ranks(DS.filter(isMulti)); return function(m){ return o[m] && o[m].mean; }; }});
+    defs.push({g:'Our ranking', id:'rank:single', name:'Our mean rank (single-audio sets)', low:true, f:function(){ var o = ranks(DS.filter(function(s){ return !isMulti(s); })); return function(m){ return o[m] && o[m].mean; }; }});
+    defs.push({g:'Our ranking', id:'wins', name:'Wins (sets ranked first)', low:false, f:function(){ var o = ranks(DS); return function(m){ return o[m] && o[m].wins; }; }});
+    defs.push({g:'Our ranking', id:'below:naive', name:'Sets at/below naive baseline', low:true, f:function(){ var o = ranks(DS); return function(m){ return o[m] && o[m].below; }; }});
+    defs.push({g:'Our ranking', id:'below:maj', name:'Sets at/below majority baseline', low:true, f:function(){ var o = ranks(DS); return function(m){ return o[m] && o[m].belowM; }; }});
+    fams.forEach(function(fm){ defs.push({g:'Mean rank by family', id:'fam:' + fm, name:'Mean rank: ' + fm, low:true, f:function(){ var o = ranks(DS.filter(function(s){ return s.family === fm; })); return function(m){ return o[m] && o[m].mean; }; }}); });
+    var gsave = state.grp; state.grp = 'domlev';
+    rowDefs().forEach(function(rw){ defs.push({g:'Mean rank by domain \u00b7 level', id:'dl:' + rw.key, name:'Mean rank: ' + rw.name, low:true, f:function(){ var o = ranks(DS.filter(rw.test)); return function(m){ return o[m] && o[m].mean; }; }}); });
+    state.grp = 'domsub';
+    rowDefs().forEach(function(rw){ if (rw.key.indexOf('s:') !== 0) return; defs.push({g:'Mean rank by subdomain', id:'sd:' + rw.key, name:'Mean rank: ' + rw.name, low:true, f:function(){ var o = ranks(DS.filter(rw.test)); return function(m){ return o[m] && o[m].mean; }; }}); });
+    state.grp = gsave;
+    (FSAgg.VIEWS || []).forEach(function(v){ if (v.id === 'rank') return; defs.push({g:'Performance views (all sets)', id:'view:' + v.id, name:v.name, low:!v.higherIsBetter, f:function(){
+      var res = v.fn(DS, MODELS.map(function(m){ return m.id; }), {plain: state.plain}); return function(m){ var x = res.overall[m]; return x ? x.value : null; }; },
+      rf: v.id === 'ns' ? function(rid){ return refNS(rid, DS); } : v.id === 'above' ? function(rid){ return refAbove(rid, DS); } : null}); });
+    BENCH.forEach(function(b){ defs.push({g:'Published benchmarks', id:'ext:' + b, name:b + ' (published, %)', low:false, f:function(){ return function(m){ var c = (EXT[m] || {})[b]; return c && c.value; }; },
+      rf:function(rid){ var c = ((D.external_ref || {})[PUBREF[rid]] || {})[b]; return c && c.value != null ? c.value : null; }}); });
+    var COV = refCovered(DS);
+    if (refIds().length){
+      defs.push({g:'No-audio references', id:'na:ns', name:'NS on the sets the no-audio runs cover (with audio for models; no audio for references)', low:false,
+        f:function(){ var res = FSAgg.normalised ? FSAgg.normalised(COV, MODELS.map(function(m){ return m.id; }), {plain: state.plain}) : {overall:{}}; return function(m){ var x = res.overall[m]; return x ? x.value : null; }; },
+        rf:function(rid){ return refNS(rid, COV); }});
+      defs.push({g:'No-audio references', id:'na:silent', name:'NS with 30 s silence (Qwen2.5-Omni, Kimi-Audio)', low:false,
+        f:function(){ var o = {}; refIds().forEach(function(rid){ var R = D.refs[rid]; if (R.normal_model) o[R.normal_model] = refNS(rid, COV); }); return function(m){ return o[m]; }; }});
+      defs.push({g:'No-audio references', id:'na:contrib', name:'Audio contribution: NS with audio \u2212 NS with silence (same items)', low:false,
+        f:function(){ var o = {}; refIds().forEach(function(rid){ var R = D.refs[rid]; if (!R.normal_model) return; var a = 0, b = 0, n = 0;
+          COV.forEach(function(s){ var x = R.sets[s.key]; if (!x || x.hl == null || x.normal == null) return; var u = nsOf(s, x.normal), v = nsOf(s, x.hl); if (u == null || v == null) return; a += u; b += v; n++; });
+          o[R.normal_model] = n ? (a - b) / n : null; }); return function(m){ return o[m]; }; }});
+    }
+    D.sets.slice().sort(function(a, b){ return (a.dataset + a.task).localeCompare(b.dataset + b.task); }).forEach(function(st){
+      defs.push({g:'Eval set headline', id:'set:' + st.key, name:st.dataset + ' \u00b7 ' + st.task + ' (' + rname(st) + ')', low:!st.hib, f:function(){ return function(m){ return rv(st, st.res[m]); }; },
+        rf:function(rid){ var x = D.refs && D.refs[rid] && D.refs[rid].sets[st.key]; return x && x.hl != null && !(state.plain && st.plain) ? x.hl : null; }});
+    });
+    return defs;
+  }
+  function pearson(xs, ys){ var n = xs.length; if (n < 3) return null; var mx = xs.reduce(function(a,b){return a+b;},0)/n, my = ys.reduce(function(a,b){return a+b;},0)/n;
+    var sxy = 0, sxx = 0, syy = 0; for (var i = 0; i < n; i++){ sxy += (xs[i]-mx)*(ys[i]-my); sxx += (xs[i]-mx)*(xs[i]-mx); syy += (ys[i]-my)*(ys[i]-my); }
+    return sxx > 0 && syy > 0 ? sxy / Math.sqrt(sxx * syy) : null; }
+  function rankOf(v){ return v.map(function(x){ return 0.5 * (v.filter(function(y){ return y < x; }).length * 2 + v.filter(function(y){ return y === x; }).length + 1) ; }); }
+  function niceTicks(lo, hi, n){ var span = hi - lo || 1, step = Math.pow(10, Math.floor(Math.log10(span / n))), err = span / n / step;
+    step *= err >= 7.5 ? 10 : err >= 3.5 ? 5 : err >= 1.5 ? 2 : 1; var t = [], v = Math.ceil(lo / step) * step; for (; v <= hi + 1e-9; v += step) t.push(+v.toFixed(10)); return t; }
+  var NS = 'http://www.w3.org/2000/svg';
+  function sv(tag, attrs, txt){ var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (txt != null) e.textContent = txt; return e; }
+  function drawScatter(){
+    var defs = metricDefs(), byIdDef = {}; defs.forEach(function(d){ byIdDef[d.id] = d; });
+    if (!byIdDef[SC.x]) SC.x = 'rank:all'; if (!byIdDef[SC.y]) SC.y = 'ext:MMAU';
+    ['x', 'y'].forEach(function(ax){
+      var sel = document.getElementById('sc-' + ax); sel.textContent = ''; var groups = {};
+      defs.forEach(function(d){ if (!groups[d.g]){ groups[d.g] = document.createElement('optgroup'); groups[d.g].label = d.g; sel.appendChild(groups[d.g]); }
+        var o = document.createElement('option'); o.value = d.id; o.textContent = d.name; groups[d.g].appendChild(o); });
+      sel.value = SC[ax];
+    });
+    var dx = byIdDef[SC.x], dy = byIdDef[SC.y], fx = dx.f(), fy = dy.f();
+    var pts = MODELS.map(function(m){ var x = fx(m.id), y = fy(m.id); return (x == null || y == null || isNaN(x) || isNaN(y)) ? null : {m:m, x:x, y:y}; }).filter(Boolean);
+    var miss = MODELS.filter(function(m){ return !pts.some(function(p){ return p.m === m; }); }).map(function(m){ return m.label; });
+    var rpts = !SC.refs ? [] : refIds().map(function(rid){ var x = dx.rf ? dx.rf(rid) : null, y = dy.rf ? dy.rf(rid) : null;
+      return (x == null || y == null || isNaN(x) || isNaN(y)) ? null : {rid:rid, x:x, y:y}; }).filter(Boolean);
+    var svg = document.getElementById('sc-svg'); svg.textContent = '';
+    var W = 680, H = 460, L = 64, R = 24, T = 20, B = 56;
+    if (!pts.length){ svg.appendChild(sv('text', {x:W/2, y:H/2, 'text-anchor':'middle'}, 'No shown model has both numbers.')); document.getElementById('sc-stats').textContent = ''; return; }
+    function ext(a){ var lo = Math.min.apply(null, a), hi = Math.max.apply(null, a), pad = (hi - lo) * 0.08 || Math.abs(hi) * 0.05 || 1; return [lo - pad, hi + pad]; }
+    var ex = ext(pts.concat(rpts).map(function(p){ return p.x; })), ey = ext(pts.concat(rpts).map(function(p){ return p.y; }));
+    function X(v){ return L + (v - ex[0]) / (ex[1] - ex[0]) * (W - L - R); }
+    function Y(v){ return H - B - (v - ey[0]) / (ey[1] - ey[0]) * (H - T - B); }
+    niceTicks(ex[0], ex[1], 6).forEach(function(t){ svg.appendChild(sv('line', {x1:X(t), x2:X(t), y1:T, y2:H-B, 'class':'grid'})); svg.appendChild(sv('text', {x:X(t), y:H-B+16, 'text-anchor':'middle'}, fmt(t))); });
+    niceTicks(ey[0], ey[1], 6).forEach(function(t){ svg.appendChild(sv('line', {x1:L, x2:W-R, y1:Y(t), y2:Y(t), 'class':'grid'})); svg.appendChild(sv('text', {x:L-8, y:Y(t)+4, 'text-anchor':'end'}, fmt(t))); });
+    svg.appendChild(sv('line', {x1:L, x2:W-R, y1:H-B, y2:H-B, 'class':'axis'})); svg.appendChild(sv('line', {x1:L, x2:L, y1:T, y2:H-B, 'class':'axis'}));
+    svg.appendChild(sv('text', {x:(L + W - R) / 2, y:H - 14, 'text-anchor':'middle', 'class':'lab'}, dx.name + (dx.low ? '  (lower is better)' : '')));
+    svg.appendChild(sv('text', {x:16, y:(T + H - B) / 2, 'text-anchor':'middle', 'class':'lab', transform:'rotate(-90 16 ' + ((T + H - B) / 2) + ')'}, dy.name + (dy.low ? '  (lower is better)' : '')));
+    var xs = pts.map(function(p){ return p.x; }), ys = pts.map(function(p){ return p.y; });
+    var r = pearson(xs, ys), rho = pearson(rankOf(xs), rankOf(ys));
+    if (r != null){ var mx = xs.reduce(function(a,b){return a+b;},0)/xs.length, my = ys.reduce(function(a,b){return a+b;},0)/ys.length, sxx = 0, sxy = 0;
+      xs.forEach(function(x, i){ sxx += (x-mx)*(x-mx); sxy += (x-mx)*(ys[i]-my); }); var k = sxy / sxx;
+      svg.appendChild(sv('line', {x1:X(ex[0]), y1:Y(my + k*(ex[0]-mx)), x2:X(ex[1]), y2:Y(my + k*(ex[1]-mx)), 'class':'fit', 'clip-path':'url(#sc-clip)'}));
+      var cp = sv('clipPath', {id:'sc-clip'}); cp.appendChild(sv('rect', {x:L, y:T, width:W-L-R, height:H-T-B})); svg.insertBefore(cp, svg.firstChild); }
+    pts.forEach(function(p){
+      var cx = X(p.x), cy = Y(p.y), right = cx < W - 170;
+      var g = sv('g', {}); var c = sv('circle', {cx:cx, cy:cy, r:7, style:'fill:' + p.m.c + ';stroke:var(--panel);stroke-width:2'});
+      c.appendChild(sv('title', {}, p.m.label + ': ' + fmt(p.x) + ', ' + fmt(p.y))); g.appendChild(c);
+      g.appendChild(sv('text', {x:cx + (right ? 11 : -11), y:cy + 4, 'text-anchor': right ? 'start' : 'end', 'class':'lab'}, p.m.label));
+      svg.appendChild(g);
+    });
+    rpts.forEach(function(p){
+      var cx = X(p.x), cy = Y(p.y), right = cx < W - 200;
+      var g = sv('g', {}); var c = sv('rect', {x:cx - 6, y:cy - 6, width:12, height:12, transform:'rotate(45 ' + cx + ' ' + cy + ')', style:'fill:var(--panel);stroke:var(--ink-2);stroke-width:2;stroke-dasharray:3 2'});
+      c.appendChild(sv('title', {}, REFSHORT[p.rid] + ' (no-audio reference): ' + fmt(p.x) + ', ' + fmt(p.y))); g.appendChild(c);
+      g.appendChild(sv('text', {x:cx + (right ? 11 : -11), y:cy + 4, 'text-anchor': right ? 'start' : 'end', 'class':'lab', style:'font-style:italic'}, REFSHORT[p.rid]));
+      svg.appendChild(g);
+    });
+    document.getElementById('sc-stats').textContent = pts.length + ' model' + (pts.length === 1 ? '' : 's') + ' plotted' + (rpts.length ? ' + ' + rpts.length + ' no-audio reference' + (rpts.length > 1 ? 's' : '') + ' (\u25c7, not in the correlation)' : '') +
+      (r != null ? ' \u00b7 Pearson r = ' + r.toFixed(2) + ' \u00b7 Spearman \u03c1 = ' + rho.toFixed(2) : ' \u00b7 correlation needs 3+ models') +
+      (miss.length ? ' \u00b7 not plotted (no value): ' + miss.join(', ') : '') +
+      ((dx.low !== dy.low) ? ' \u00b7 one axis is lower-is-better, so agreement shows as a negative correlation' : '') +
+      (SC.x.indexOf('ext:') === 0 || SC.y.indexOf('ext:') === 0 ? ' \u00b7 published numbers mix splits/versions; see the published-scores notes' : '') + '.';
+    try { localStorage.setItem('fsd-scatter', JSON.stringify(SC)); } catch(e) {}
+  }
+  ['x', 'y'].forEach(function(ax){ document.getElementById('sc-' + ax).addEventListener('change', function(e){ SC[ax] = e.target.value; drawScatter(); }); });
+  var scRefBtn = document.getElementById('sc-refs');
+  scRefBtn.setAttribute('aria-pressed', String(SC.refs !== false));
+  scRefBtn.addEventListener('click', function(){ SC.refs = SC.refs === false; scRefBtn.setAttribute('aria-pressed', String(SC.refs)); drawScatter(); });
+  document.getElementById('sc-swap').addEventListener('click', function(){ var t = SC.x; SC.x = SC.y; SC.y = t; drawScatter(); });
+  // views: scorecard / scatter / model report (#scatter, #report and #report-<model> deep-link the tabs)
+  var VIEW = location.hash === '#scatter' ? 'scatter' : (location.hash === '#report' || location.hash.indexOf('#report-') === 0) ? 'report' : 'main';
+  var REPORT = null;   // the per-model report is built on first open (model_report/make_part.py)
+  function showView(v, run){
+    VIEW = v;
+    ['caveats', 'progress-sec', 'board-sec', 'ref-sec', 'ext-sec', 'heat-sec', 'sets-sec', 'notes-sec'].forEach(function(id){ var e = document.getElementById(id); if (e) e.hidden = v !== 'main' || (id === 'ext-sec' && !Object.keys(EXT).length); });
+    document.getElementById('scatter-sec').hidden = v !== 'scatter';
+    var rs = document.getElementById('report-sec'); if (rs) rs.hidden = v !== 'report';
+    document.getElementById('mbar').hidden = v === 'report';
+    ['main', 'scatter', 'report'].forEach(function(x){ var t = document.getElementById('tab-' + x); if (t) t.setAttribute('aria-selected', String(v === x)); });
+    if (v === 'scatter') drawScatter();
+    if (v === 'report' && typeof initModelReport === 'function'){
+      if (!REPORT) REPORT = initModelReport(D);
+      REPORT.show(run);
+      if (run) window.scrollTo(0, document.getElementById('report-sec').offsetTop - 8);
+    }
+  }
+  document.getElementById('tab-main').addEventListener('click', function(){ showView('main'); });
+  document.getElementById('tab-scatter').addEventListener('click', function(){ showView('scatter'); });
+  document.getElementById('tab-report').addEventListener('click', function(){ showView('report'); });
+
+  // model toggle bar
+  var mbar = document.getElementById('mbar');
+  var nPlain = D.sets.filter(function(s){ return s.plain; }).length;
+  function renderAll(){
+    MODELS = ALL.filter(function(m){ return !hidden[m.id]; });
+    try { localStorage.setItem('fsd-scorecard-hidden', JSON.stringify(Object.keys(hidden))); } catch(e) {}
+    computeRanks(); drawBar(); drawProg(); drawBoard(); drawRefs(); if (Object.keys(EXT).length) drawExt(); drawHeat(); drawSets(); drawNotes();
+    if (VIEW === 'scatter') drawScatter();
+  }
+  function setShown(pred){ hidden = {}; ALL.forEach(function(m){ if (!pred(m)) hidden[m.id] = true; }); renderAll(); }
+  function drawBar(){
+    mbar.textContent = '';
+    mbar.appendChild(el('span', {cls:'lbl', text:'Models'}));
+    var g = el('div', {cls:'grp'});
+    ALL.forEach(function(m){
+      var on = !hidden[m.id];
+      var b = el('button', {cls:'mchip', type:'button', 'aria-pressed':String(on), title:(on ? 'Hide ' : 'Show ') + m.label}, [el('span', {cls:'dot', style:'background:' + m.c}), m.label]);
+      b.addEventListener('click', function(){
+        if (on && MODELS.length <= 1) return;   // keep at least one model
+        if (on) hidden[m.id] = true; else delete hidden[m.id];
+        renderAll();
+      });
+      g.appendChild(b);
+    });
+    mbar.appendChild(g);
+    mbar.appendChild(el('span', {cls:'sep'}));
+    var q = el('div', {cls:'grp'});
+    [['All', function(){ return true; }], ['Round 1', function(m){ return m.round === 1; }], ['Round 2', function(m){ return m.round === 2; }], ['Round 3', function(m){ return m.round === 3; }]].forEach(function(x){
+      var b = el('button', {cls:'chip', type:'button', text:x[0]});
+      b.addEventListener('click', function(){ setShown(x[1]); });
+      q.appendChild(b);
+    });
+    mbar.appendChild(q);
+    mbar.appendChild(el('span', {cls:'sep'}));
+    mbar.appendChild(el('span', {cls:'lbl', text:'ASR sets ranked by'}));
+    var a = el('div', {cls:'grp', role:'group', 'aria-label':'Metric used to rank ASR sets'});
+    [[false, 'PC-WER'], [true, 'WER']].forEach(function(x){
+      var b = el('button', {cls:'chip', type:'button', 'aria-pressed': String(state.plain === x[0]), title: x[0] ? 'Rank the ' + nPlain + ' punctuation- and case-sensitive ASR sets by their plain twin (wer, cer, cpwer, ...)' : 'Rank them by the punctuation- and case-sensitive headline (pc_wer, pc_cer, pc_cpwer, ...)', text:x[1]});
+      b.addEventListener('click', function(){ state.plain = x[0]; save(); renderAll(); });
+      a.appendChild(b);
+    });
+    mbar.appendChild(a);
+    mbar.appendChild(el('span', {cls:'sep'}));
+    mbar.appendChild(el('span', {cls:'lbl', text:'View'}));
+    var vg = el('div', {cls:'grp', role:'group', 'aria-label':'Performance view'});
+    var vlist = (FSAgg.VIEWS || []).filter(function(v){ return v.recommended; });
+    if (!vlist.some(function(v){ return v.id === 'rank'; })) vlist.push(viewDef());
+    vlist.forEach(function(v){
+      var b = el('button', {cls:'chip', type:'button', 'aria-pressed': String(state.view === v.id), title: v.desc, text: v.name});
+      b.addEventListener('click', function(){ state.view = v.id; save(); renderAll(); });
+      vg.appendChild(b);
+    });
+    mbar.appendChild(vg);
+    mbar.appendChild(el('span', {cls:'sep'}));
+    mbar.appendChild(el('span', {cls:'lbl', text:'Group by'}));
+    var gg = el('div', {cls:'grp', role:'group', 'aria-label':'Group sets by'});
+    [['family', 'Task family'], ['domlev', 'Audio domain \u2192 level'], ['domsub', 'Domain \u2192 subdomain \u2192 level']].forEach(function(x){
+      var b = el('button', {cls:'chip', type:'button', 'aria-pressed': String(state.grp === x[0]), title: x[0] === 'domlev' ? 'Speech / environmental sounds / music, each split into low (perceptual), mid (recognition) and high (reasoning) per the task-level criteria doc; a set can sit in several rows' : x[0] === 'domsub' ? 'Each domain split into subdomains (e.g. speech: linguistic content, paralinguistic, speaker, conversation, signal), then levels' : 'The predefined task families', text: x[1]});
+      b.addEventListener('click', function(){ state.grp = x[0]; state.fam = ''; save(); drawFamSel(); renderAll(); });
+      gg.appendChild(b);
+    });
+    mbar.appendChild(gg);
+    mbar.appendChild(el('span', {cls:'sep'}));
+    mbar.appendChild(el('span', {cls:'lbl', text:'Tasks'}));
+    var tg = el('div', {cls:'grp', role:'group', 'aria-label':'Filter sets by number of audio clips'});
+    var nm = D.sets.filter(isMulti).length;
+    [['all', 'All (' + D.sets.length + ')'], ['multi', 'Multi-audio only (' + nm + ')'], ['single', 'Exclude multi-audio (' + (D.sets.length - nm) + ')']].forEach(function(x){
+      var b = el('button', {cls:'chip', type:'button', 'aria-pressed': String(state.aud === x[0]), title: x[0] === 'all' ? 'All scored sets' : 'A set counts as multi-audio when at least half its questions have 2+ clips', text:x[1]});
+      b.addEventListener('click', function(){ state.aud = x[0]; save(); renderAll(); });
+      tg.appendChild(b);
+    });
+    mbar.appendChild(tg);
+    mbar.appendChild(el('span', {cls:'hint', text: MODELS.length + ' of ' + ALL.length + ' shown · ranks count shown models only'}));
+  }
+  renderAll();
+  showView(VIEW);
+})();
+</script>

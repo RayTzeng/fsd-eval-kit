@@ -1,0 +1,13 @@
+# Model runner (models/harness/run.py) for the adapters that run in the main venv:
+# qwen.py (Qwen2.5-Omni-7B), qwen3omni.py, af3.py (AudioFlamingo3), afn.py (AudioFlamingo-Next), covo.py, audiorubrics.py.
+# Install on top of requirements-core.txt. torch from the CUDA 12.4 wheel index:
+#   pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+torchaudio==2.5.1
+transformers==5.18.0
+accelerate==1.15.0
+safetensors==0.8.0
+tokenizers==0.23.2
+sentencepiece==0.2.3
+Jinja2==3.1.5
+# local G-Eval judge (Qwen/Qwen3.5-27B, run_eval --llm-judge) uses the same torch + transformers
