@@ -1,0 +1,12 @@
+fsd-eval-kit
+Copyright 2026 Ray Tseng
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes third-party code:
+- fsd_eval/textnorm/whisper_english.py and fsd_eval/textnorm/english.json: the English text normaliser and
+  spelling map of OpenAI Whisper (https://github.com/openai/whisper), Copyright (c) 2022 OpenAI, MIT License,
+  as shipped in Hugging Face transformers (Apache License 2.0).
+
+This kit contains no audio, datasets or model weights. Eval data and audio are distributed separately under the
+licences of their upstream datasets; model weights are subject to their authors' licences.

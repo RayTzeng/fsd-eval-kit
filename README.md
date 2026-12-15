@@ -3,7 +3,7 @@
 This kit scores model answers on the FullSpectrum eval sets and runs audio-language models over them. It is the code
 behind the published results: the same scorer (`fsd_eval`), the same runner and adapters, the same frozen list of
 **315 approved eval sets** (`approved_sets.txt`). It ships no audio, data or model weights. The eval items and audio
-are in the Hugging Face test release ({HF_REPO}).
+are distributed separately as the FullSpectrum test release (Hugging Face link to follow).
 
 ## Run this, then this
 
@@ -19,8 +19,8 @@ source .venvs/main/bin/activate
 **2. Get the eval items and audio.** Download the release into `./release` (or anywhere, and point the variables at it):
 
 ```bash
-FSD_HF_REPO={HF_REPO} ./setup.sh --release            # everything, about 119 GiB
-FSD_HF_REPO={HF_REPO} FSD_RELEASE_ROWS_ONLY=1 ./setup.sh --release   # eval items + tools only (enough to score)
+FSD_HF_REPO=<org>/<repo> ./setup.sh --release            # everything
+FSD_HF_REPO=<org>/<repo> FSD_RELEASE_ROWS_ONLY=1 ./setup.sh --release   # eval items + tools only (enough to score)
 ```
 
 **3. Check the install** (re-scores published answers of Qwen2.5-Omni-7B; needs no audio):
@@ -94,8 +94,9 @@ requirements-*.txt     core, models, api, comet, fense
 
 ## Licence
 
-{CODE_LICENCE}. The eval data and audio have their own licences (see the Hugging Face release).
+Apache License 2.0 (see `LICENSE` and `NOTICE`). The eval data and audio have their own licences, set by their
+upstream datasets.
 
 ## Citation
 
-{FSD_CITATION}
+A citation for the FullSpectrum benchmark will be added here.
